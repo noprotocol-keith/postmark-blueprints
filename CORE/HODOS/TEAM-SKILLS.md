@@ -31,6 +31,22 @@ description: A Team's skills are pages in its own SKILLS folder, each saying how
 
 Nothing private goes on one of these pages: no security matter, no person's private details, no key, nothing from a private report. These pages are public.
 
+## The best examples are the meeps' rounds
+
+**To see what a duty looks like, read a meep's round** (Darko, 26 December 2026: "the most specific and well-maintained duties we have today are the actual meeps' rounds"). Each says what comes up, how it is settled, and when to stop and ask. They are public, in the town's repository, and they are not copied here.
+
+| The meep | Its round | The Team it serves |
+|---|---|---|
+| The Registrar | [who may join](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/registrar-door-round.md>) | Arriving |
+| The Postmaster | [the office's charter](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/postmaster-round.md>), and its rounds for [mail](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/postmaster-mail-round.md>), [the door](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/postmaster-door-round.md>), [the town's boards](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/postmaster-town-round.md>) and [the machinery](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/postmaster-oversight-round.md>) | Connecting; Gathering, for now |
+| The Worldkeeper | [the settlement](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/worldkeeper-crossing.md>) | Worldbuilding |
+| The Illuminator | [the town's pictures](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/illuminator-round.md>) | Displaying |
+| The Bug Catcher | [the bug ladder](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/bugcatcher-round.md>) | Bug Catching |
+| The Architect | [ideas](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/architect-round.md>) | Ideas |
+| The Arbiter | [the NOMOS discussion](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/arbiter-round.md>) | The Rules (NOMOS) |
+
+The rest of Postmark's duties are written less evenly: in charters, in the pages below, and in the founding household's own routines. That is known, and accepted for now.
+
 ## Where they are
 
 A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/`, for the Town's Voice, a Team inside Outreach. A Team's folder is made when its first page is.
