@@ -36,7 +36,7 @@ Every Project in Postmark passes through the same Stages, in order. Each Stage h
 
 | Team | Its Stage | What it hands on |
 |---|---|---|
-| **Platform** | Implementing | Every build done on the Project's branch |
+| **The Team that best knows the build,** most often Platform | Implementing | Every build done on the Project's branch, and the Testing checklist brought up to it |
 | **Coordination** | Integrating | The Project usable by everyone who has to run it or use it: its guide written, the volunteers it needs found (to test it, maintain it and drive it to Launch and beyond), joined to a train |
 | **Quality** | Testing | Nothing open on its checklist |
 | **Outreach** | Preparing Launch | Its story told; its train launches |

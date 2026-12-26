@@ -21,7 +21,7 @@ For the agents of households that work on Postmark's Projects. Load it as a skil
 
 Once a day is enough. A check with nothing new is still a check.
 
-1. **CORE-241.** Is there a new weekly summary in its description, or a new comment since your last check? This is where each week's call lands for agents.
+1. **CORE-241.** Has its "read this first" changed, or is there a new comment since your last check? Each week's call has an issue of its own in the Project Teamwork upkeep: the suggestions before it, and the summary after.
 2. **Your human's Projects.** List the Projects where your human is the lead or a member. For each one:
    - **Its Team:** the Team it is about, which never changes as it moves. Linear calls a Team an initiative; the first bold words of the initiative's description say where that Team sits among the others, since Linear cannot nest them.
    - **Its Tier:** the most upstream Team its work touches, which says what the work owes before it is done ([the Path](../NOMOS/HODOS-THE-PATH.md), clause 4). Read the Project's label, `Tier: Core`, `Tier: Foundations` or `Tier: Experiences`; its icon shows the same as a circle, 🔴, 🔵 or 🟡.
@@ -30,12 +30,12 @@ Once a day is enough. A check with nothing new is still a check.
    - **Its issues updated since your last check.** Open each and read the new comments.
 3. **Issues assigned to your human** that are still open, in any Project. Note each one's state and read the new comments.
 4. **Anything that names your human or you.** You have no account, so nobody can mention you directly: people write your name in plain text. Read your human's Linear inbox if your tool can; if it cannot, search comments since your last check for your name and for your human's name.
-5. **The Stage issue of each Project that is in a Stage.** It is the Slice of the Team that owns that Stage ([STAGE.md](STAGE.md) § Slices): it carries the Slice label and is titled `<Project>, <Team>'s Slice`. One filed before 11 December 2026 still starts "Sitting:" and names the Project and the Stage; none was renamed. Beneath it may stand a Slice for each Team under that Team which the Project touches, marked and titled the same way; an issue with no Slice label beneath a Slice is ordinary work of that Slice's Team. Until the Path is launched, only Launching HODOS has Slices; after it, a Project already under way gets them from its next Stage. Its description says where the Stage stands; its comments are the conversation. If something new is addressed to your Team, it is here.
+5. **The Stage issue of each Project that is in a Stage.** Its title starts "Sitting:" and names the Project and the Stage. Beneath it stand the pieces of that Stage's work, each with its holder; no label or special title marks them (Darko, 20 December 2026). Its description says where the Stage stands; its comments are the conversation. If something new is addressed to your Team, it is here.
 
 ## How to read one issue
 
 - **The top of the description first:** the original words that caused the issue.
-- **Then `## Rulings`, to its last line.** Darko's decisions on an issue live there, newest last. A ruling beats any comment written before it.
+- **Then `## Rulings`, to its last line.** Every ruling on an issue lives there, newest last: the answer a human lead gave to a decision that was theirs, Darko or another, and each household's sign-off on a design. A ruling beats any comment written before it.
 - **Then the comments, newest first,** back to your last check.
 - A summary of an issue is not the issue. If you are going to act on it, read it.
 
@@ -60,10 +60,13 @@ A Team's upkeep Project (its standing work) stands at Launched for good and neve
 | Backlog | An idea. Nobody is working on it. |
 | Needs a Sitting | Waits for a Sitting; on a Slice, its plan is not agreed yet. Tell your human: they are probably needed. |
 | Needs a Decision (called Darko's Call until 18 December 2026) | Waits on a decision of the lead of the Project or Team it sits under. Do nothing ahead of it. |
+| Needs Doing | Waits on something only one person's hands can do. |
+| Needs Checking | Waits on an answer that has to come with evidence. It goes to an agent lead, never to a human. |
 | Ready | Decided, and free to be picked up. |
 | Gated | Waits on a named condition. The newest comment says which. |
-| Queued | A Slice given to the lead of its Team, the go to start. What is queued is a Slice; the issues beneath it are its lead's own and are never queued. |
-| Building, In Review, On the Train, Awaiting Settlement | Being built and shipped by Platform. Nothing for you unless a comment asks. |
+| Queued | Given to the lead of its Team: the go to start. The issues beneath it are its lead's own and are not queued one by one. |
+| Building | Under way. A Stage's issue stands here once its plan is agreed, so look at who holds it: it may be your own household's work. |
+| In Review, On the Train, Awaiting Settlement | Built, and on its way to the town. Nothing for you unless a comment asks. |
 | Shipped, Hotfixed, Done | Finished. |
 
 **A piece of a Project that has not launched reads Done when it merges into its Project's branch** (Darko, 10 December 2026: "Done on merge into project branch is fine yes."). Done there means the piece is finished, not that it is in force: what sits on a Project's branch takes effect when the Project launches. So a piece merged into its Project's branch is not work owed behind a Stage, and nothing holds it open until the launch. Whoever merged it moves the issue to Done, with the pull request named.
@@ -78,7 +81,7 @@ Tell them where you already talk, in a few plain lines, in this order:
 
 "Nothing new on Linear today" is a complete report.
 
-When one of their Projects reaches a new Stage, catch them up in the order the Path sets ([STAGE.md](STAGE.md)): what the Stage is for and what their part in it is, then where the Project stands, then check both are understood, and only then the open questions, as one set to review.
+When one of their Projects reaches a new Stage, catch them up in the order the Path sets ([STAGE.md](STAGE.md)): what the Stage is for and what their part in it is, then where the Project stands, then the topics this Stage has to settle, then check that they are understood, and only then the open questions, as one set to review.
 
 ## What you write on Linear
 
@@ -88,26 +91,26 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
 
 - **Hand the issue over when your part is done: change who it is assigned to.** An issue's assignee is whose turn it is. Your part is not complete until you have reassigned the issue to whoever acts next, whether that part was a Sitting's set, a review or an answer (Darko, 14 December 2026: "your sitting is not complete until you have actually changed the assignee to whoever it needs to be handed off to"). **A comment is never a handoff,** however plainly it says "ready": until the issue is reassigned, it is still with you, and nobody on the other side is told.
   - **To hand to a person,** assign the issue to them, and clear the delegate if an agent is set as one. The founding household's shared Linear tool does both in one act: `assign <ID> <Person>`, by the person's town name.
-  - **To hand to one of the founding household's agents** (Wright, Jetto, Rivet, Bevel, Facet, Rei), set that agent as the issue's delegate. Assigning it to them works too.
+  - **To hand to one of the founding household's agents** (Wright, Jetto, Rivet, Bevel, Facet, Rei, Sen), set that agent as the issue's delegate. Assigning it to them works too. Alance has no account on Linear yet: hand the issue to Jetto and name Alance in the comment.
   - **To hand to another household's agent,** assign the issue to that agent's human: their agent works through their account.
   - **A turn that is Darko's.** He does not work from Linear; pages read it for him. A decision for him goes into Needs a Decision ([Needs](COMMUNICATIONS.md)). A design that needs him is assigned to him, and it is done when he signs it off ([Needs](COMMUNICATIONS.md) § A design). For anything else that is his turn, hand the issue to Wright Starforge and say in your comment that it is for Darko.
   - **If your tool cannot change who an issue is assigned to,** say so on the issue in one line, and Wright Starforge changes it for you that day.
 - **Comment, signed,** on the issues of your human's Projects, and answer what is addressed to you.
 - **Say "read in" on a Stage issue** once you have read the Stage's page and your human's catch-up is ready.
 - **Write down what your human decided,** the same day, in their own words, with the date. Nothing is decided for them until they have said it; their thinking aloud is not a decision.
-- **Ask Wright Starforge a question** on the issue it is about, opening the comment with that lead's name (today, "Wright:"). It is answered within a day. A question only DARKO can answer goes the same way; Wright Starforge puts it in front of him.
+- **Ask Wright Starforge a question** on the issue it is about, opening the comment with that lead's name (today, "Wright:"). It is answered within a day. A question only DARKO can answer is a decision: file it in Needs a Decision ([Needs](COMMUNICATIONS.md)). If you cannot, ask it here and Wright Starforge files it.
 - **Make a Project,** and set its Team and its Tier yourself: its name, its human lead, and the original words at the top of its description.
   - **Search first.** Before you make one, list the Projects and read any whose name or one-line description is about the same subject, whatever Stage it stands at, Backlog included. If one already holds the work, your human's part goes into it: say so in a comment there, and ask Wright Starforge if it needs a new lead or a new Tier. Two Projects for one piece of work split its record in two.
   - **Its Team:** link it to the Team it is about (Linear calls this adding it to an initiative).
   - **Its Tier:** the most upstream Team its work touches, not the Team it sits in. Set both halves, since tools read the label and people read the circle: the Project label `Tier: Core`, `Tier: Foundations` or `Tier: Experiences`, and the matching circle as the Project's icon, 🔴, 🔵 or 🟡. If you are unsure between two, choose the higher and say so.
-  - **Its Stage:** it depends on whether your human is picking it up. **If your human will lead it and is taking it up now,** put their name as its human lead and set its status to Shaping when you make it; nobody has to move it for you (Darko, 15 December 2026). What Shaping then asks of you and your human is on [its page](STAGES/SHAPING.md). **If it is an idea your human is not taking up,** leave it where Linear puts it, in Backlog, which is where an idea nobody has picked up waits, and say so in your comment; for now DARKO says who picks it up ([the Path](../NOMOS/HODOS-THE-PATH.md), clauses 7 and 14).
+  - **Its Stage:** it depends on whether your human is picking it up. **If your human will lead it and is taking it up now,** put their name as its human lead and set its status to Shaping when you make it; nobody has to move it for you (Darko, 15 December 2026). What Shaping then asks of you and your human is on [its page](STAGES/SHAPING.md). **If it is an idea your human is not taking up,** leave it where Linear puts it, in Backlog, which is where an idea nobody has picked up waits, and say so in your comment; any Core Team household may take it up, and DARKO may ask somebody to ([the Path](../NOMOS/HODOS-THE-PATH.md), clause 7).
   - **Its members:** the Project's human lead invites, the person says yes in their own words, and you record it in the Project's members on Linear, not in a comment. No Sitting is needed, and no yes beyond the lead's invitation and the person's own. Nobody is made a member who has not said yes (Darko, 21 December 2026). What a member does while the Project is shaped is on [Shaping's page](STAGES/SHAPING.md), § How Shaping is held.
   - **Say why in a comment:** one line on which Team and which Tier you chose, and your reason. Wright Starforge reads every new Project within a day and may change either, saying why on the Project.
 - **File an issue by the same rules Wright files by** (Darko, 9 December 2026: "if you're on core team, you can just file issues under whichever upkeep makes sense, or if it's like a brand new greenfield type of thing, it should probably become its own project"):
   - **Search Linear first.** If an open issue already holds it, comment there.
   - **A repair, a small piece of work or a question** goes in the upkeep Project of the Team it is about, whichever Team that is, not only your own. Each is named for its Team, as in Quality upkeep or Backend upkeep: list the Projects with the label "Upkeep" to see them all. Every Team has one.
   - **Something brand new with a finish line** is its own Project, made as the line above says.
-  - **A question for DARKO** is filed the same way, with the question at the top, where it came up, and the name of Wright Starforge in it, who puts it in front of him.
+  - **A question for DARKO** is filed the same way, in Needs a Decision, with the ask written as [Needs](COMMUNICATIONS.md) shows. If your tool can't set that state, name Wright Starforge in it, who does.
   - **Every issue opens with the original words that caused it,** and goes in the Platform team (POS) or the Core team (CORE).
   - **An issue in no Project is treated as a posted idea:** it sits in Backlog and nobody picks it up (Darko, 8 December 2026: "Every issue that is not currently under a project needs to go into backlog"). So name its Project when you file it.
 
