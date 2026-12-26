@@ -10,6 +10,7 @@ description: The Preparing Launch Stage, whatever the Project. Outreach gives th
 Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Preparing Launch's own.
 
 - **What it is for.** The new thing is given its story, so that "not only does everyone know that it exists, but like everyone knows what it's for and like why it's cool and why you would want to like … participate" (Darko, 6 December 2026). The story is begun when the Project's train opens and finished here.
+- **Its work starts the day Testing opens** (Darko, 26 December 2026), so telling the town has a week. The Stage's issue goes to the Project's human lead that day, as at every Stage, then to Outreach's. What Testing changes is brought into the story as it happens. A Project taken out of its train keeps what was written for the next one.
 - **The Stage Team is Outreach, and the split is by its Teams:**
   - **The Town's Voice:** what goes out in Postmark's name. DARKO reads the big announcements first (Darko, 22 December 2026).
   - **Word of Mouth:** households telling it in their own words, which needs no one's yes.

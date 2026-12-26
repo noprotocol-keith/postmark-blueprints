@@ -18,10 +18,10 @@ The names are ruled: the Testing site, the Integrating cutoff, the Testing cutof
 
 1. **The train opens** (a Saturday, 06:00 UTC, as the one before it closes). Projects join it as each finishes Integrating.
 2. **The Integrating cutoff:** the next Saturday, 06:00 UTC. It closes to new Projects; a later one rides the next train. **Fixes may still join** until the train freezes, once the train before it has launched (Darko, 26 December 2026).
-3. **Testing opens** on the Testing site the next day, once the train before it has launched and freed the site.
+3. **Testing opens** on the Testing site the next day, once the train before it has launched and freed the site. **Preparing Launch's work starts the same day** ([PREPARING-LAUNCH.md](STAGES/PREPARING-LAUNCH.md)).
 4. **Testing Last Call** (the Friday): a finding after it may not be fixed in time. It "gives the Quality lead time to escalate any incomplete project test checklists for projects that need to be launched that week" (Darko, 5 December 2026).
 5. **The Testing cutoff:** Saturday, 06:00 UTC. For each thing still open on a Project's checklist there is one question: can it launch with this fault? If it can, the release notes name it as a known problem. If it cannot, that is put to DARKO, and a Project left out rides the next week's train as no new Project (Darko, 5 and 15 December 2026; the second "all tentative", to become clearer from real weeks).
-6. **The launch,** on the Sunday between 00:00 and 06:00 UTC, before that day's first settlement (ruled 5 December 2026).
+6. **The launch,** on the Sunday between 00:00 and 06:00 UTC, before that day's first settlement (ruled 5 December 2026). **Each Project the train carried is named that night, and moved to Launched the same day** (Darko, 26 December 2026).
 
 So anything new reaches the live town no sooner than about eight days after it is ready (Darko, 5 December 2026: "get merged to the train before Saturday 6 UTC, and potentially ship after just 8 days").
 
