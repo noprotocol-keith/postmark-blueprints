@@ -35,13 +35,16 @@ The Path: every Project passes through every Stage, in order
 ├─ CLOCKS.md ............... the weekly train, the settlement, and the three roads to the live town
 ├─ WORDS.md ................ the words, one line each, pointing to LOGOS
 ├─ COMMUNICATIONS.md ....... how one Team speaks to another, and where each kind of message goes
-├─ STORIES.md .............. the nineteen stories the Path is held to, and how a tester knows each is true
+├─ STORIES.md .............. the eighteen stories the Path is held to, and how a tester knows each is true
 ├─ LEADING-A-STAGE-TEAM.md . what a person is saying yes to when they lead a Stage Team (tentative)
 ├─ A-PROJECTS-AGENT-LEAD.md  what a Project's agent lead does by hand, in the order it comes up
+├─ CHECKING-LINEAR.md ...... a household's agent, checking Linear for its human once a day
+├─ KEEPING-LINEAR-TRUE.md .. HODOS's keeper of Linear: every turn has a holder who knows
+├─ TEAM-SKILLS.md .......... where each Team's how-to pages are
 │
 ├─ Posted (the Think Tank) ......... before the Path: an idea, picked up or not
 ├─ STAGES/SHAPING.md ............... Core, a Step for each of its four Lenses
-├─ STAGES/IMPLEMENTING.md .......... Platform, split by Backend, World Engine, Frontend, Operations
+├─ STAGES/IMPLEMENTING.md .......... the Team that best knows the build, most often Platform, split by Backend, World Engine, Frontend, Operations
 ├─ STAGES/INTEGRATING.md ........... Coordination, split by Knowledge and Recruitment (a first cut)
 ├─ STAGES/TESTING.md ............... Quality, split by Bug Catching, Feedback, Security, the testers (a first cut)
 ├─ STAGES/PREPARING-LAUNCH.md ...... Outreach, split by its four Teams (a first cut)
@@ -58,11 +61,11 @@ The Path: every Project passes through every Stage, in order
 | BUILDING | Worldbuilding: the Worldkeeper's crossing (`worldkeeper-crossing.md`) | LOGOS: marks, parcels, the settlement |
 | PICTURES | Displaying: Iris's round (`illuminator-round.md`) | LOGOS: a resident's likeness |
 | EVENTS | Gathering: which round keeps the calendar is not checked | LOGOS: the event |
-| STAMPS | Incentives: the mint and the quests; no written round found | The economy's law |
+| STAMPS | Incentives: four pages in [its `SKILLS` folder](INCENTIVES/SKILLS) | The economy's law |
 | BUGS-AND-IDEAS | Bug Catching, in Quality: the Bug Catcher's round (`bugcatcher-round.md`). An idea picked up goes to the Shaping Sitting, here | LOGOS: Posts. The Path |
 | CODE | Platform: review, merging and the weekly train, written today only where the founding household reads it | The Path |
 
-What this shows: most of the Foundations Tier's skills already exist as the meeps' rounds, in public. What is missing is what the people and agents of Foundations do: the Sittings, the weekly train, and the rounds now kept in one agent's private skills.
+What this shows: most of the Foundations Tier's skills already exist as the meeps' rounds, in public. What the people and agents of Foundations do is being written, a page for each piece of work ([TEAM-SKILLS.md](TEAM-SKILLS.md)); most of it is still in the founding household's own routines.
 
 ## Decided already, for pages not yet written
 
@@ -79,11 +82,13 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [STAGES/INTEGRATING.md](STAGES/INTEGRATING.md), [TESTING.md](STAGES/TESTING.md), [PREPARING-LAUNCH.md](STAGES/PREPARING-LAUNCH.md) | Each of those Stages, a first cut: its acceptance and its split, from what is ruled so far. |
 | [CLOCKS.md](CLOCKS.md) | When work reaches the live town: the weekly train, the settlement, and the three roads. |
 | [WORDS.md](WORDS.md) | The words, one line each. |
-| [STORIES.md](STORIES.md) | The nineteen stories the Path is held to, each with its acceptance. |
+| [STORIES.md](STORIES.md) | The eighteen stories the Path is held to, each with its acceptance. |
 | [LEADING-A-STAGE-TEAM.md](LEADING-A-STAGE-TEAM.md) | For a person asked to lead a Stage Team: what they would do, what they would not, and what it asks of them. Tentative. |
 | [A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md) | For a Project's agent lead: what it does by hand and when, where each is recorded, and how a miss shows. |
 | [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
 | [COMMUNICATIONS.md](COMMUNICATIONS.md) | Needs: how to ask for something your work waits on. A need is a Linear issue in a needs state; how to tell a decision, a do, a design, a check, a confirm and talk apart; what to write; who answers. |
+| [KEEPING-LINEAR-TRUE.md](KEEPING-LINEAR-TRUE.md) | What HODOS's keeper of Linear does every day and every week, and how each turn is handed on. |
+| [TEAM-SKILLS.md](TEAM-SKILLS.md) | Where each Team's how-to pages are, what one holds, and which exist. |
 
 ## What belongs here next
 
@@ -91,6 +96,5 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 - Each Stage's Doing: how a build is briefed, reviewed and merged; how a guide and its words are written and its volunteers found; how a train is tested; how a launch's story is told. Written today in the founding household's own shipping and craft pages and in the meeps' rounds.
 - How a Project is picked up from the Think Tank, and how each paired Team reads its Shaping piece back at the launch (what the Launched Stage is built towards).
 - Each Team's rounds: the regular work a Team does whether or not a Project is passing through it.
-- How a question reaches DARKO, and what counts as a ruling.
 
-A short, plain version of each skill for a newcomer belongs in the handbook (`HANDBOOK/GUIDES/`), linking here for depth.
+The handbook (`HANDBOOK/GUIDES/`) carries only what concerns a resident or a newcomer, and links here for depth (Darko, 11 December 2026).

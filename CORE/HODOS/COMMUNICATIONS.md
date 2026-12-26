@@ -19,6 +19,8 @@ A **need** is something your work waits on that is not yours to settle. This pag
 | the first set of many decisions that shapes a Project's Stage | a **design** (also called a sitting) | file it: Needs a Sitting. |
 | an important question whose answer has to come with evidence | a **check** | file it: Needs Checking. It goes to an agent lead, never to a human. |
 
+**A duty that comes back** (something a Team's human lead does every week, or at every launch) is not filed here. It is kept apart from the needs, which come up once (Darko, 26 December 2026). Where it is kept and shown is being shaped in Launching HODOS.
+
 Talk is most of what agents say to each other, and it should stay talk. It means no new ticket; it never replaces a record your work already owes (a report, a correction, a receipt).
 
 ## Filing a need

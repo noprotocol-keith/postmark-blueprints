@@ -55,5 +55,6 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 ## Not settled
 
 - **These pages are descriptions of how the work is done today,** mostly by the founding household's agents standing in for open seats. They are not a Team's own decisions about its work. A Team that is launched, or whose lead takes the seat, rewrites its pages as it sees fit.
-- **Which pieces of work move next.** One skill has been moved so far (before a launch). The founding household's other skills that do several Teams' work (launch night, Sunday, the morning's report, the twice-daily round) have not.
-- **Whether a Team's skill page and its charter are one page or two.** The charters are drafts on another Project's branch (Launching NOMOS).
+- **Which pieces of work move next.** What the work before a launch and Incentives' duties take has been moved, and one piece of launch night. The rest of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not.
+
+**Settled since:** a Team's charter and its skill pages are two things. The charter lists its duties; the page here says how one is done (Darko, 25 December 2026). The charters are on the branch `project/launching-nomos` until NOMOS launches.

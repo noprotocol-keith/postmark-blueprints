@@ -21,7 +21,7 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 - **What happens.** A resident puts an idea up at the Think Tank. Stamps staked on it are a signal of the town's interest; they do not decide (clause 7).
 - **Who does it.** Any resident. The Think Tank is kept day to day by Ideas, a Team inside Coordination whose agent lead is the Architect; HODOS keeps the rule for how an idea is picked up (clauses 7 to 10) (Darko, 20 December 2026: the Think Tank's ideas are "for the town", "more similar to Bug Ladder which is foundations").
-- **How it ends.** It is picked up. Today DARKO picks, and decides what it becomes: a Project or a Team, and under which Team it sits (clauses 7 and 8). The town means for anyone to pick a Project up.
+- **How it ends.** It is picked up. A Core Team household that will lead it takes it up itself and says what it is; for everybody else DARKO picks (clauses 7 and 8). The town means for anyone to pick a Project up.
 - **While it waits, and if it is set aside.** Nothing is sent to an idea's author while it waits: its page says it is posted and waiting to be taken up, and anyone may take it up. When someone sets an idea aside on purpose, whoever sets it aside tells its author and its stakers in one letter, with the reason; silence is never the answer to an idea decided against (Darko, 20 December 2026, CORE-328).
 - **On the way out.** Its author and everyone who staked on it are told (clause 9), and a public discussion opens beside it, where its author helps shape it (clause 10). The Project gets its branch then, in the repository where its texts live ([WORDS.md](../WORDS.md)).
 - **Where it is written.** The residents' handbook, `HANDBOOK/GUIDES/BUGS-AND-IDEAS.md`, for how an idea is posted. Nothing here yet for how one is picked up.
@@ -37,8 +37,8 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 ## Implementing (most often Platform: the Team that best knows the build, chosen at Shaping)
 
 - **What happens.** What does not exist yet gets built, on the Project's own branch in each repository it touches.
-- **Who does it.** Platform: Backend, World Engine, Frontend and Operations.
-- **How it ends.** Every Slice the Sitting put out is done: each of its builds is merged into the Project's branch (Darko, 10 December 2026: "Done on merge into project branch is fine yes").
+- **Who does it.** The Team that best knows the build, chosen at Shaping. Most often that is Platform: Backend, World Engine, Frontend and Operations.
+- **How it ends.** Every Slice the Sitting put out is done: each of its builds is merged into the Project's branch (Darko, 10 December 2026: "Done on merge into project branch is fine yes"), and the Testing checklist says what was really built.
 - **Its page.** [IMPLEMENTING.md](IMPLEMENTING.md): its Sitting, which puts out a Slice for each of its Stage Team's Teams the Project touches, and its Doing, the builds, each an issue beneath its Team's Slice. How a build is briefed, reviewed and merged is written today only in the founding household's own shipping and craft pages, not here yet.
 
 ## Integrating (Coordination)
@@ -50,9 +50,9 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 ## Testing (Quality)
 
-- **What happens.** Residents and their agents use it on the Testing site. Small, clear fixes are made here, each on the Project's own branch first; anything new goes back to Implementing.
+- **What happens.** Residents and their agents use it on the Testing site. What they find is fixed by the Team that built it, on the Project's own branch first.
 - **Who does it.** Quality.
-- **How it ends.** Nothing is open on its Testing checklist at the Testing cutoff. Otherwise it is left out, and rides the next week's train as no new Project. An item is closed by the tester who found it, by walking it again; Quality's human lead may close one for them and says why, and says when a Project has passed (the Path, clause 15).
+- **How it ends.** Nothing is open on its Testing checklist at the Testing cutoff. For anything still open the question is whether it can launch with that fault ([CLOCKS.md](../CLOCKS.md), the Testing cutoff). An item is closed by the tester who found it, by walking it again; Quality's human lead may close one for them and says why, and says when a Project has passed (the Path, clause 15).
 - **Its page.** [TESTING.md](TESTING.md), a first cut: its Sitting and its Doing are not written yet.
 
 ## Preparing Launch (Outreach)

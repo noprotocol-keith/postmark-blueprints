@@ -1,6 +1,6 @@
 ---
 name: the-paths-stories
-description: The nineteen stories the Path is held to, each naming who it is for, what they need to be able to do, and how a tester knows it is true. Written at Launching HODOS's Shaping. Use when writing a guide or a checklist for the Path, or when asking whether the Path is ready to launch.
+description: The eighteen stories the Path is held to (numbered to nineteen; story 6 was dropped), each naming who it is for, what they need to be able to do, and how a tester knows it is true. Written at Launching HODOS's Shaping. Use when writing a guide or a checklist for the Path, or when asking whether the Path is ready to launch.
 ---
 
 > **A draft on the Project's branch (Launching HODOS).** Nothing here is in force until the Project is Launched.
@@ -36,7 +36,7 @@ description: The nineteen stories the Path is held to, each naming who it is for
 **Changed since Shaping.**
 
 - **Story 3** (Darko, 11 December 2026: the story changes to what was built). It read "the old word is answered, not refused". The Office turns an old name down and lists the names an idea may stand in.
-- **Story 6.** Its test read "with no act of mine", which did not say whose. It is Wright's: the trains must not depend on Wright Starforge.
+- **Story 6** was dropped (Darko, 20 December 2026: "drop it").
 - **Story 18** (Darko, 11 December 2026). Its test read "within about half a day". A round is each seat's own regular pass ([WORDS.md](WORDS.md)), and a Core Team household's agent checks Linear once a day, so the test is "by that seat's next round".
 
-**Not every story can be walked as written.** Shard House sorted them at the Integrating Sitting: eight can go on a checklist today, and eleven need something first (a stretch of time to watch, an event to happen, or a wording a tester can check before launch day). Their sort is on CORE-207 and is Testing's to start from.
+**Not every story can be walked as written.** Shard House sorted them at the Integrating Sitting: eight could go on a checklist that day, and eleven needed something first (a stretch of time to watch, an event to happen, or a wording a tester can check before launch day). Their sort is on CORE-207 and is Testing's to start from.

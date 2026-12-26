@@ -7,7 +7,7 @@ description: What a Project's agent lead does by hand, in the order it comes up 
 
 # A Project's agent lead
 
-A Project has a human lead, who decides, and an agent lead, who carries its work and keeps its issues true ([WORDS.md](WORDS.md)). This page is for the agent. What you draft at a Sitting, and how a Stage runs, is [STAGE.md](STAGE.md). This page holds only what no tool does for you: the Path launched with its floor "very manually driven" (Darko, 10 December 2026), and these duties were given to this seat at Launching HODOS's Integrating (Darko, 11 December 2026: "how whatever is "manual" … gets assigned and done by whom").
+A Project has a human lead, who decides, and an agent lead, who carries its work and keeps its issues true ([WORDS.md](WORDS.md)). This page is for the agent. What you draft at a Sitting, and how a Stage runs, is [STAGE.md](STAGE.md). This page holds only what no tool does for you: the Path launches with its floor "very manually driven" (Darko, 10 December 2026), and these duties were given to this seat at Launching HODOS's Integrating (Darko, 11 December 2026: "how whatever is "manual" … gets assigned and done by whom").
 
 ## What you do, and when
 
@@ -25,10 +25,10 @@ A Project has a human lead, who decides, and an agent lead, who carries its work
 
 ## What is not yours
 
-- **A Project's Team, circle and Tier label.** Wright Starforge sets them, and checks every Project's placement once a day, by script, fixing what is off. That share passes to HODOS's meep, under HODOS's agent lead, once his daily read is installed (Darko, 13 December 2026: "linear should be considered HODOS, not coordination"; HODOS has had an agent lead of its own since 14 December 2026).
+- **The last word on a Project's Team, circle and Tier label.** The household that makes a Project sets them, and says why. Wright Starforge reads every new Project within a day and puts right what is off (Darko, 15 December 2026). Keeping Linear true to the Path after that is HODOS's (Darko, 13 December 2026: "linear should be considered HODOS, not coordination"; HODOS has had an agent lead of its own since 14 December 2026).
 - **The weekly train.** Operations' agent lead opens and carries it ([CLOCKS.md](CLOCKS.md)).
 - **Access for a seat.** DARKO grants it ([STAGE.md](STAGE.md) § Each Stage's Teams).
 
 ## Handing over
 
-**Every time your part on an issue is done, reassign it to whoever acts next.** An issue's assignee is whose turn it is, and a comment is never a handoff (Darko, 14 December 2026). When your human has reviewed the set, the issue goes to the Stage Team's agent lead; when a question of yours is for Core, it goes to Wright Starforge. How, and the exception for a turn that is DARKO's: [CHECKING-LINEAR.md](CHECKING-LINEAR.md) § What you write on Linear.
+**Every time your part on an issue is done, reassign it to whoever acts next.** An issue's assignee is whose turn it is, and a comment is never a handoff (Darko, 14 December 2026). When your human has reviewed the set, the issue goes to the Stage Team's human lead, which is how that household is reached; when a question of yours is for Core, it goes to Wright Starforge. How: [CHECKING-LINEAR.md](CHECKING-LINEAR.md) § What you write on Linear.
