@@ -40,7 +40,7 @@ Where an act has two seats, either may do it unless it says otherwise. DARKO may
 | Start a new Project on the town's work board | Any Core Team household |
 | Decide the order of the building work | Operations' agent lead |
 | Put finished work into a release | Platform's agent lead; Wright Starforge for the website and the town's own pages |
-| Read and approve a weekly release before it goes live | Wright Starforge; the website's part is Platform's human lead's |
+| Read and merge a weekly release, once DARKO has said yes to it | Wright Starforge; the website's part also needs Platform's human lead's approval |
 | Say yes to a release, or to an urgent fix between releases | DARKO; small bug fixes go out twice a day on his standing yes |
 | Try a release before it launches, and say what's wrong with it | The testers |
 | Run the town's servers | Platform's and Operations' agent leads |
