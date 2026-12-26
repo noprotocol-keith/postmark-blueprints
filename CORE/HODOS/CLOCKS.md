@@ -14,7 +14,7 @@ description: The two clocks that move work into the live town (the weekly train 
 
 ## One train's life
 
-The names are ruled: the Testing site, the Integrating cutoff, the Testing cutoff and Testing Last Call (5 December 2026). The days below hold for any week's train. **They are in force now,** ahead of this Project's launch, by his word of 26 December 2026.
+The names are ruled: the Testing site, the Integrating cutoff, the Testing cutoff and Testing Last Call (5 December 2026). The days below hold for any week's train. **They are in force now,** ahead of this Project's launch, by Darko's word of 26 December 2026.
 
 1. **The train opens** (a Saturday). Projects join it as each finishes Integrating.
 2. **The Integrating cutoff:** the next Saturday, 06:00 UTC. It closes to new Projects; a later one rides the next train. **Fixes may still join** until the train freezes, once the train before it has launched (Darko, 26 December 2026).
