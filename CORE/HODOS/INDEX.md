@@ -39,8 +39,9 @@ The Path: every Project passes through every Stage, in order
 ├─ LEADING-A-STAGE-TEAM.md . what a person is saying yes to when they lead a Stage Team (tentative)
 ├─ A-PROJECTS-AGENT-LEAD.md  what a Project's agent lead does by hand, in the order it comes up
 ├─ CHECKING-LINEAR.md ...... a household's agent, checking Linear for its human once a day
-├─ KEEPING-LINEAR-TRUE.md .. HODOS's keeper of Linear: every turn has a holder who knows
-├─ TEAM-SKILLS.md .......... where each Team's how-to pages are
+├─ SKILLS/ ................. HODOS's own duties, a page each: every turn has a holder who
+│    knows; a state says what is true; new work is read; the week is closed
+├─ TEAM-SKILLS.md .......... where each Team's how-to pages are, and the rule for writing one
 │
 ├─ Posted (the Think Tank) ......... before the Path: an idea, picked up or not
 ├─ STAGES/SHAPING.md ............... Core, a Step for each of its four Lenses
@@ -87,7 +88,10 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md) | For a Project's agent lead: what it does by hand and when, where each is recorded, and how a miss shows. |
 | [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
 | [COMMUNICATIONS.md](COMMUNICATIONS.md) | Needs: how to ask for something your work waits on, when it isn't yours to settle and no Team's duty covers it. It is kept as a Linear issue in a needs state; how to tell a decision, a do, a design, a check, a confirm and talk apart; what to write; who answers. |
-| [KEEPING-LINEAR-TRUE.md](KEEPING-LINEAR-TRUE.md) | What HODOS's keeper of Linear does every day and every week, and how each turn is handed on. |
+| [SKILLS/KEEPING-LINEAR-TRUE.md](SKILLS/KEEPING-LINEAR-TRUE.md) | What HODOS's keeper of Linear does every day and every week, and how each turn is handed on. |
+| [SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md](SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md) | How each issue's state is kept equal to what has happened to its work. |
+| [SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md](SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md) | How each new Project, design and need is read, and what is checked. |
+| [SKILLS/CLOSING-THE-WEEK-ON-LINEAR.md](SKILLS/CLOSING-THE-WEEK-ON-LINEAR.md) | How every issue of a week is accounted for, and the rest moves on. |
 | [TEAM-SKILLS.md](TEAM-SKILLS.md) | Where each Team's how-to pages are, what one holds, and which exist. |
 
 ## What belongs here next
