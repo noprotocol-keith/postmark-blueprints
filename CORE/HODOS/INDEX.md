@@ -88,6 +88,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md) | For a Project's agent lead: what it does by hand and when, where each is recorded, and how a miss shows. |
 | [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
 | [COMMUNICATIONS.md](COMMUNICATIONS.md) | Needs: how to ask for something your work waits on, when it isn't yours to settle and no Team's duty covers it. It is kept as a Linear issue in a needs state; how to tell a decision, a do, a design, a check, a confirm and talk apart; what to write; who answers. |
+| [SKILLS/HODOS-AGENT-LEADS-DAY-TO-DAY.md](SKILLS/HODOS-AGENT-LEADS-DAY-TO-DAY.md) | What HODOS's agent lead reads, settles and hands on each day. |
 | [SKILLS/KEEPING-LINEAR-TRUE.md](SKILLS/KEEPING-LINEAR-TRUE.md) | What HODOS's keeper of Linear does every day and every week, and how each turn is handed on. |
 | [SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md](SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md) | How each issue's state is kept equal to what has happened to its work. |
 | [SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md](SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md) | How each new Project, design and need is read, and what is checked. |
