@@ -83,11 +83,16 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 | Before a launch: the release notes' first draft, the page of what changes, and the walk sheets | [Shipping](../../FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/BEFORE-A-LAUNCH.md) |
 | The release notes' wording, read before they go out | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/RELEASE-NOTES.md) |
 | The week's letter | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/THE-WEEKS-LETTER.md) |
+| Checking a bug's cause, its fix brief or the size of its fix | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-A-CAUSE-A-BRIEF-OR-A-SIZE.md) |
+| When a bug is told to us, or its work changes hands | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/A-REPORTER-CAN-SEE-WHERE-THEIR-BUG-IS.md) |
+| Twice a day: checking who the bug ladder paid | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-THE-CREDIT.md) |
+| Each week: running a testing week | [Feedback](../../FOUNDATIONS/QUALITY/FEEDBACK/SKILLS/RUNNING-A-TESTING-WEEK.md) |
+| When a security problem is reported in private | [Security](../../FOUNDATIONS/QUALITY/SECURITY/SKILLS/A-PRIVATE-REPORT.md) |
 | Asking a train's testers | [Recruitment](../../FOUNDATIONS/COORDINATION/RECRUITMENT/SKILLS/ASKING-A-TRAINS-TESTERS.md) |
 
 ## Not settled
 
 - **These pages are descriptions of how the work is done today,** mostly by the founding household's agents standing in for open seats. They are not a Team's own decisions about its work. A Team that is launched, or whose lead takes the seat, rewrites its pages as it sees fit.
-- **Which pieces of work move next.** HODOS's duties have been moved, but for what its agent lead does from day to day, which its agent lead is asked to write. So have the work before a launch, Incentives' duties, and one piece of launch night. The other Teams' parts of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not, and move one Team at a time.
+- **Which pieces of work move next.** HODOS's duties have been moved, but for what its agent lead does from day to day, which its agent lead is asked to write. So have Bug Catching's, Feedback's and Security's, the work before a launch, Incentives' duties, and one piece of launch night. The other Teams' parts of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not, and move one Team at a time.
 
 **Settled since:** a Team's charter and its skill pages are two things. The charter lists its duties; the page here says how one is done (Darko, 25 December 2026). The charters are on the branch `project/launching-nomos` until NOMOS launches.
