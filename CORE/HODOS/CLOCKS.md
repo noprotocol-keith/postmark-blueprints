@@ -16,7 +16,7 @@ description: The two clocks that move work into the live town (the weekly train 
 
 The names are ruled: the Testing site, the Integrating cutoff, the Testing cutoff and Testing Last Call (5 December 2026). The days below hold for any week's train. **They are in force now,** ahead of this Project's launch, by Darko's word of 26 December 2026.
 
-1. **The train opens** (a Saturday). Projects join it as each finishes Integrating.
+1. **The train opens** (a Saturday, 06:00 UTC, as the one before it closes). Projects join it as each finishes Integrating.
 2. **The Integrating cutoff:** the next Saturday, 06:00 UTC. It closes to new Projects; a later one rides the next train. **Fixes may still join** until the train freezes, once the train before it has launched (Darko, 26 December 2026).
 3. **Testing opens** on the Testing site the next day, once the train before it has launched and freed the site.
 4. **Testing Last Call** (the Friday): a finding after it may not be fixed in time. It "gives the Quality lead time to escalate any incomplete project test checklists for projects that need to be launched that week" (Darko, 5 December 2026).
@@ -27,7 +27,7 @@ So anything new reaches the live town no sooner than about eight days after it i
 
 **Who decides on a train** is written in the Path, clause 15: a Project's human lead says it is ready to join; Quality's human lead says it passed Testing; and a train launches on DARKO's go, and by rule with a stop once three trains have launched clean.
 
-**Who runs a train, by hand:** Operations' agent lead opens each week's train, carries each Project that has joined, and asks DARKO whether the week launches. On DARKO's yes, Platform's agent lead makes the launch's pull requests, and Wright Starforge reads, approves and merges them, but for the World's, which Platform's agent lead merges; the website's also needs DARKO's own approval (Darko, 26 December 2026: "jetto should make the PRs and you should approve it"). What slips to a later week is recommended by Operations' agent lead, whose list comes to DARKO on the Friday, and he confirms it before anything moves (the same day). It is recorded on the week's own issue. A miss shows as a Saturday with no train (assigned at Launching HODOS's Integrating, 11 December 2026).
+**Who runs a train, by hand:** Operations' agent lead opens each week's train, carries each Project that has joined, and asks DARKO whether the week launches. DARKO approves once. Then Platform's agent lead makes the launch's pull requests, and Wright Starforge reads and merges all of them, the World's included; the website's also needs DARKO's own approval on GitHub (Darko, 26 December 2026: "standardize on launch day to who merges you after my approval, just across the board"). What slips to a later week is recommended by Operations' agent lead, whose list comes to DARKO on the Friday, and he confirms it before anything moves (the same day). It is recorded on the week's own issue. A miss shows as a Saturday with no train (assigned at Launching HODOS's Integrating, 11 December 2026).
 
 **Which Projects ride the train** (Darko, 10 December 2026): every Project while it is in the Foundations Stages, from Implementing to Launched, whatever its Tier. So a Core Tier Project's texts go live in step with the code they describe.
 
