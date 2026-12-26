@@ -85,7 +85,7 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
 
 ## What you write on Linear
 
-**Before you ask anyone for something your work waits on, read [Needs](COMMUNICATIONS.md).** A need is a Linear issue standing in a needs state (Needs a Decision, Needs Doing, Needs a Sitting, Needs Checking), sitting under the Project or Team it is for; a line in an update or a comment in a thread is not one. The page says how to tell a decision from a do, a check, a confirm and plain talk, what to write, and who answers.
+**Before you ask anyone for something your work waits on, read [Needs](COMMUNICATIONS.md).** If no Team's duty already covers it, it is kept as a Linear issue standing in a needs state (Needs a Decision, Needs Doing, Needs a Sitting, Needs Checking), sitting under the Project or Team it is for; a line in an update or a comment in a thread is not one. The page says how to tell a decision from a do, a check, a confirm and plain talk, what to write, and who answers.
 
 **Yours to do**
 

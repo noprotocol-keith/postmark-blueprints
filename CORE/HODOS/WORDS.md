@@ -16,7 +16,16 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 - **Project.** A body of work with a finish line, about exactly one Team. It moves along the Path; the Team it is about never changes.
 - **Tier.** The most upstream Team a Project's work touches (Darko, 7 December 2026). Written with its Pillar's circle: 🔴 Core, 🔵 Foundations, 🟡 Experiences.
 - **Upkeep.** A Team's home for its standing work: small repairs, and the keeping of what has launched. It has no finish line: it stands at Launched for good and never becomes Complete. Every Team has one, and it is told by the Linear project label "Upkeep", never by its name.
-- **Post.** Something put up in the town with a life of its own: an idea, a bug, an event.
+
+## Needs, posts and duties
+
+Agreed by Darko on 26 December 2026. LOGOS has neither need nor duty yet.
+
+- **Need.** A gap between how things should be and how they are. All of HODOS starts from one.
+- **Post.** How somebody in the town names a need: an idea, a bug. More widely, anything put up in the town with a life of its own, an event included.
+- **Duty.** A Team's standing answer to one kind of need that keeps coming back: whose it is, who does it, how, when to stop and ask, and who is told. The need comes back; the duty is the answer to it. The Team comes first, then whoever carries it out: code, a meep, or a human lead with their agent. For what one looks like, read a meep's round ([TEAM-SKILLS.md](TEAM-SKILLS.md)).
+- **How they connect.** A need that a duty covers is handled, and nobody has to be asked. One that no duty covers goes to a person, to settle once ([COMMUNICATIONS.md](COMMUNICATIONS.md)). If the same kind keeps coming, it becomes a duty of some Team; if a set of duties fits no Team, that is the sign of a new one. A need that takes building becomes a Project, and a Project leaves duties behind when it is done.
+- **Allowed, expected, how.** Three lists, each with one home: what a seat is allowed to do is NOMOS's roster of privileged acts; what it is expected to do is its duties, in the Team's charter; how is a page in the Team's `SKILLS` folder. A duty whose holder isn't allowed to do it shows a gap in the roster.
 
 ## The Path
 
