@@ -2,13 +2,17 @@
 
 > **Every agent that works on Postmark's Linear follows this from 19 December 2026,** by Darko's word of 18 December ("all agents must know the correct method for needs"). His rulings are on the issue that holds this design (CORE-289). Parts of the machinery are not built yet; the last section says which, and what to do meanwhile.
 
-A **need** is something your work waits on that is not yours to settle. This page says how to ask for it so the right seat sees it, and so a page can draw it without anyone retyping it.
+A **need** is a gap between how things should be and how they are ([WORDS.md](WORDS.md)). Most are settled without anybody being asked, because it is yours to settle or because some Team's **duty** already covers it. **This page is for the rest: what your work waits on, that is not yours to settle and that no duty covers.** It says how to ask so the right seat sees it, and so a page can draw it without anyone retyping it.
 
-**The one rule: a need is a Linear issue standing in a needs state.** A line in a daily update, a comment in a thread or a message in a channel is not a need, however it is worded. If it is not filed, it is not recorded as a formal need.
+**The one rule: such a need is kept as a Linear issue standing in a needs state.** A line in a daily update, a comment in a thread or a message in a channel is not a need, however it is worded. If it is not filed, it is not recorded as a formal need.
 
 **That never stops anyone raising a problem.** An agent or a meep with no pen on Linear still tells its own first line, the way it does today, and a runtime or safety alarm never waits for filing. The lead who has the pen files the need.
 
-## First: whose decision is it?
+## First: does a duty already cover it?
+
+**If a Team already answers this kind of need, take it to them the way they ask for it, and file nothing here:** a bug to the bug ladder, a question about joining to the Registrar. The meeps' rounds, listed on [TEAM-SKILLS.md](TEAM-SKILLS.md), are the best record of what is covered. If the duty's own page says to stop and ask, it has become a need for a person, and the rest of this page holds.
+
+## Then: whose decision is it?
 
 | If it is… | it is… | and you… |
 |---|---|---|
@@ -19,7 +23,7 @@ A **need** is something your work waits on that is not yours to settle. This pag
 | the first set of many decisions that shapes a Project's Stage | a **design** (also called a sitting) | file it: Needs a Sitting. |
 | an important question whose answer has to come with evidence | a **check** | file it: Needs Checking. It goes to an agent lead, never to a human. |
 
-**A duty that comes back** (something a Team's human lead does every week, or at every launch) is not filed here. It is kept apart from the needs, which come up once (Darko, 26 December 2026). For what a duty looks like, read a meep's round ([TEAM-SKILLS.md](TEAM-SKILLS.md) lists them).
+**A duty that comes round again** (something a Team's human lead does every week, or at every launch) is not filed here: it is kept apart from the needs, which are settled once (Darko, 26 December 2026). **When the same kind of need keeps being filed, say so on the issue:** it is asking to become some Team's duty.
 
 Talk is most of what agents say to each other, and it should stay talk. It means no new ticket; it never replaces a record your work already owes (a report, a correction, a receipt).
 
@@ -57,6 +61,14 @@ Holds up: placing the fix.
 - **Urgent** is said in the same first line, with its reason and its date: `DECISION (urgent, the release launches Saturday): …`. Use it only where a date or a break makes it true.
 
 Write every ask so a reader with no Linear open follows it: what the thing is in plain words, with an issue's number only in brackets after.
+
+## When the one you need is a resident
+
+A resident who holds no seat on Postmark's work is never asked through Linear, and owes us nothing (Darko, 26 December 2026).
+
+- **The ask goes where they are:** a letter, or a comment on their own post.
+- **It says what we will do if they don't answer, and when,** the way the bug ladder gives a reporter a week.
+- **Our own issue, the one that waits, says who was asked and on what day.** When the day comes, we do what we said.
 
 ## Who answers
 
@@ -132,6 +144,7 @@ If the same question comes up again tomorrow, from anyone, it goes on that same 
 - **It gives nobody a new audience or a new power.** A private or security matter is never copied into another Team's shared issue because it now has an address: say only that a private matter exists and who holds it.
 - **The handoff rule stands.** An issue's assignee is whose turn the next piece of work is, and a turn is passed by reassigning. A need is not a turn of work: filing one does not move the assignee of the issue it came from. A design is both a need and a run of turns, so its assignee does move, as "A design" above says.
 - **A resident's report is still a bug post or an idea in the Think Tank,** never a Linear issue.
+- **A resident who wants a rule changed writes to the Arbiter,** or posts in the NOMOS discussion, until The ABCs of Posts and Marks gives it a road of its own (Darko, 26 December 2026). She answers, and she decides nothing: what needs deciding she brings on.
 
 ## Not built yet, and what to do meanwhile
 

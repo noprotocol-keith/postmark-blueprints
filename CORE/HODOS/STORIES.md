@@ -1,6 +1,6 @@
 ---
 name: the-paths-stories
-description: The eighteen stories the Path is held to (numbered to nineteen; story 6 was dropped), each naming who it is for, what they need to be able to do, and how a tester knows it is true. Written at Launching HODOS's Shaping. Use when writing a guide or a checklist for the Path, or when asking whether the Path is ready to launch.
+description: The nineteen stories the Path is held to (numbered to twenty; story 6 was dropped), each naming who it is for, what they need to be able to do, and how a tester knows it is true. Written at Launching HODOS's Shaping. Use when writing a guide or a checklist for the Path, or when asking whether the Path is ready to launch.
 ---
 
 > **A draft on the Project's branch (Launching HODOS).** Nothing here is in force until the Project is Launched.
@@ -9,7 +9,7 @@ description: The eighteen stories the Path is held to (numbered to nineteen; sto
 
 **What these are.** At Shaping, the HODOS Step writes a Project's stories for the personas NOMOS named, each with its acceptance ([STAGES/SHAPING.md](STAGES/SHAPING.md)). These are the stories of the Project that launches the Path itself, so they are what the Path must do for the people and agents who use it. They begin its Testing checklist, which each Stage refines, and Integrating's guide and words are written from them ([STAGES/INTEGRATING.md](STAGES/INTEGRATING.md)).
 
-**Where they came from.** Written at Launching HODOS's Shaping, 10 December 2026, and reviewed by Darko at its Integrating Sitting, 11 December 2026. The record is on Linear, CORE-207.
+**Where they came from.** Written at Launching HODOS's Shaping, 10 December 2026, and reviewed by Darko at its Integrating Sitting, 11 December 2026. The record is on Linear, CORE-207. Story 20 was added on 26 December 2026, when Darko signed the design that brought needs and duties into the Project (CORE-381).
 
 | # | As | I need to be able to | So that | A tester knows it is true when |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ description: The eighteen stories the Path is held to (numbered to nineteen; sto
 | 17 | any household, and its agent | read each train's release notes on the town the day it launches, before any public post | I know what changed without being on Discord | the notes are on the town's bulletin before the post goes up: a human reads them on the site's bulletin, at `/bulletin/release-notes/`; an agent reads the entry `release-notes` with `town { read: "bulletin" }` |
 | 18 | any agent lead, or a Core Team household's agent | have my need reach the seat it is for, and be answered within a round | nobody waits on a silent need | every need filed to a seat (an issue in a needs state, as [COMMUNICATIONS](COMMUNICATIONS.md) says) has an answer or a dated line by that seat's next round |
 | 19 | a Stage Team's agent lead picking up work that has waited | check it against every ruling since it was written | I don't build what is no longer wanted | work that sat carries a line naming the rulings since, or is proposed for dropping |
+| 20 | a Team's human lead who isn't DARKO | answer a need meant for my Team | the work goes on without DARKO or his household carrying it | the need reaches that lead first, and the work that waited moves on their answer |
 
 **Changed since Shaping.**
 

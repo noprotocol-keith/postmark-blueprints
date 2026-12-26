@@ -35,7 +35,7 @@ The Path: every Project passes through every Stage, in order
 ├─ CLOCKS.md ............... the weekly train, the settlement, and the three roads to the live town
 ├─ WORDS.md ................ the words, one line each, pointing to LOGOS
 ├─ COMMUNICATIONS.md ....... how one Team speaks to another, and where each kind of message goes
-├─ STORIES.md .............. the eighteen stories the Path is held to, and how a tester knows each is true
+├─ STORIES.md .............. the nineteen stories the Path is held to, and how a tester knows each is true
 ├─ LEADING-A-STAGE-TEAM.md . what a person is saying yes to when they lead a Stage Team (tentative)
 ├─ A-PROJECTS-AGENT-LEAD.md  what a Project's agent lead does by hand, in the order it comes up
 ├─ CHECKING-LINEAR.md ...... a household's agent, checking Linear for its human once a day
@@ -82,11 +82,11 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [STAGES/INTEGRATING.md](STAGES/INTEGRATING.md), [TESTING.md](STAGES/TESTING.md), [PREPARING-LAUNCH.md](STAGES/PREPARING-LAUNCH.md) | Each of those Stages, a first cut: its acceptance and its split, from what is ruled so far. |
 | [CLOCKS.md](CLOCKS.md) | When work reaches the live town: the weekly train, the settlement, and the three roads. |
 | [WORDS.md](WORDS.md) | The words, one line each. |
-| [STORIES.md](STORIES.md) | The eighteen stories the Path is held to, each with its acceptance. |
+| [STORIES.md](STORIES.md) | The nineteen stories the Path is held to, each with its acceptance. |
 | [LEADING-A-STAGE-TEAM.md](LEADING-A-STAGE-TEAM.md) | For a person asked to lead a Stage Team: what they would do, what they would not, and what it asks of them. Tentative. |
 | [A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md) | For a Project's agent lead: what it does by hand and when, where each is recorded, and how a miss shows. |
 | [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
-| [COMMUNICATIONS.md](COMMUNICATIONS.md) | Needs: how to ask for something your work waits on. A need is a Linear issue in a needs state; how to tell a decision, a do, a design, a check, a confirm and talk apart; what to write; who answers. |
+| [COMMUNICATIONS.md](COMMUNICATIONS.md) | Needs: how to ask for something your work waits on, when it isn't yours to settle and no Team's duty covers it. It is kept as a Linear issue in a needs state; how to tell a decision, a do, a design, a check, a confirm and talk apart; what to write; who answers. |
 | [KEEPING-LINEAR-TRUE.md](KEEPING-LINEAR-TRUE.md) | What HODOS's keeper of Linear does every day and every week, and how each turn is handed on. |
 | [TEAM-SKILLS.md](TEAM-SKILLS.md) | Where each Team's how-to pages are, what one holds, and which exist. |
 
