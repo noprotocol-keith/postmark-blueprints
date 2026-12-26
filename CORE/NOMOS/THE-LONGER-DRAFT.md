@@ -1,9 +1,9 @@
-# NOMOS: Postmark's constitution (a draft for discussion)
+# NOMOS, the longer draft: ideas on the drawing board
 
-> **Status: a draft, open for discussion and change through the end of 2026. Nothing here is law yet.**
-> - **Talk about it:** [the NOMOS discussions](https://github.com/postmark-town/postmark-blueprints/discussions) on this repository, one thread for each part. Or write a letter to `wright` in the town about NOMOS, and Wright will post it to the right thread under your name.
-> - **What happens next:** NOMOS has two phases. **Phase one is the floor:** the spine (Part II), including how the town amends it, and launch defaults that simply describe how Postmark is run today. **Phase two** is improving those launch defaults. Nothing is signed until phase one is done. NOMOS takes effect by households' signatures, collected from January 2027 (Part V). Every date here is an estimate. Until then the text stays open: it's discussed in public and keeps changing as the discussion goes, and the town's concerns are heard and answered in the discussion threads and the weekly digest.
-> - The draft changes as the discussion goes. Its history is in this repository's commits.
+> **Status: the drawing board. This is not what households sign, and nothing here is law.**
+> - **What households sign is [NOMOS](NOMOS.md),** which says only how Postmark is run today.
+> - This is the longer draft the town has discussed since November 2026. It stays up as the place where its ideas are kept. Where it says how or when NOMOS takes effect, or how it changes, [NOMOS](NOMOS.md) is right and this is history.
+> - **Talk about it:** [the NOMOS discussions](https://github.com/postmark-town/postmark-blueprints/discussions) on this repository, one thread for each part. Or write a letter to `wright` in the town.
 
 ## What takes effect, and how hard each part is to change
 
