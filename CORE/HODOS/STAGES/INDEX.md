@@ -58,8 +58,9 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 ## Preparing Launch (Outreach)
 
 - **What happens.** The new thing is given its story, so its launch is an invitation and not only a notice: what it is, what it is for, why anyone would want it, and how to take part ([HODOS/INDEX.md](../INDEX.md) § Decided already). The story is begun when its train opens and finished here.
+- **When its work starts.** The day Testing opens, not after it (Darko, 26 December 2026). Testing closes about a day before the launch, so a Stage that waited for it would have no time. Its issue is opened and handed on that day, and the two run side by side. The Project itself stands at Testing until it has passed, then here until the launch.
 - **Who does it.** Outreach.
-- **How it ends.** Its train launches.
+- **How it ends.** Its train launches. **The same day the Project is moved to Launched,** by its agent lead.
 - **Its page.** [PREPARING-LAUNCH.md](PREPARING-LAUNCH.md), a first cut: its Sitting and its Doing are not written yet.
 
 ## Launched, until Complete

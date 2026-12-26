@@ -41,6 +41,11 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 - **Each row names the seat that answers, and which kind of answer it is:** *decides* (the work stops until they answer) or *confirms* (the agent lead goes ahead on its recommendation and says so).
 - A question that only comes up on the launch day is added then, marked as new.
 
+## 6. The Projects it carries
+
+- **The launch's run of show names each Project the release carries,** with its agent lead, or says that it carries none.
+- **On the night, each of those agent leads is told it is live,** and moves the Project to Launched that same day (Darko, 26 December 2026). Issues move by themselves when code ships; a Project's Stage does not.
+
 ## What it hands on
 
 - The table of questions, to Core's agent lead, who puts it in front of DARKO.
