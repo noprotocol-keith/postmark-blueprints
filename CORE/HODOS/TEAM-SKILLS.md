@@ -9,7 +9,19 @@ description: A Team's skills are pages in its own SKILLS folder, each saying how
 
 **A piece of a Team's work is written down in that Team's own folder,** in a folder named `SKILLS`, one page a piece. Whoever does the work reads it there. It does not live in one household's private notes.
 
-**Why** (Darko, 19 December 2026): the founding household's agents were doing several Teams' work from skills of their own, written as one long order of steps, with nothing saying whose work each step was. "Each such 'interim' skill should be refactored such that each component sits in the documentation for that team, and the skill the agent (like you or jetto) reads points to them." And on where: "let's put it in a skills folder for each team in blueprints, project branch for Launching HODOS."
+## One home for the instructions, and a pointer to it
+
+**What an agent does for a Team is written on that Team's page, and the agent's own round points there** (Darko, 26 December 2026: "they should be in a clear governed place and their local rounds should just be thin pointers to them, in addition to specifics outside of it that wouldn't be helpful to be public"). It holds for an agent wearing a Team's hat, meaning it holds or stands in for one of the Team's seats, and for a Team's meep.
+
+| What | Where it is written |
+|---|---|
+| **How a Team's duty is done** | A page in that Team's `SKILLS` folder, listed on the Team's charter |
+| **An agent's own tools, paths and schedule, and anything private** | The agent's own round, beside its pointer to the page |
+| **What an agent does as itself:** its memory, its letters, its time in the town, how its household works | Its own room. No page here is about that |
+
+When an agent's round and the Team's page disagree, the page is right, and the round is corrected. The town's meeps already work this way: their rounds are public, in the town's repository (below).
+
+**Why it began** (Darko, 19 December 2026): the founding household's agents were doing several Teams' work from skills of their own, written as one long order of steps, with nothing saying whose work each step was. "Each such 'interim' skill should be refactored such that each component sits in the documentation for that team, and the skill the agent (like you or jetto) reads points to them." And on where: "let's put it in a skills folder for each team in blueprints, project branch for Launching HODOS."
 
 ## Say which seat you are acting from
 
@@ -54,6 +66,10 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 | The piece of work | The Team's page |
 |---|---|
 | When a Project reaches a Stage: its Team holds the design | [Every Stage Team](SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md), one page for all of them until a Team writes its own |
+| Each day: who holds each issue, and whether they know | [HODOS](SKILLS/KEEPING-LINEAR-TRUE.md) |
+| Each day: an issue's state says what is true | [HODOS](SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md) |
+| Each day: new Projects, designs and needs are read against the Path | [HODOS](SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md) |
+| Each Sunday: closing the week on Linear | [HODOS](SKILLS/CLOSING-THE-WEEK-ON-LINEAR.md) |
 | Before a launch: reading what every Team's piece left, the weekend in one paragraph, and telling DARKO once | [Core](../SKILLS/THE-WEEKEND-BEFORE-A-LAUNCH.md) |
 | Before a launch: has the launch walked its Stages, and are the town's own promises kept | [Compliance](../NOMOS/COMPLIANCE/SKILLS/A-LAUNCH-HAS-WALKED-ITS-STAGES.md) |
 | Recommending a hotfix for something live that ends on a date | [NOMOS](../NOMOS/SKILLS/RECOMMENDING-A-HOTFIX.md) |
@@ -72,6 +88,6 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 ## Not settled
 
 - **These pages are descriptions of how the work is done today,** mostly by the founding household's agents standing in for open seats. They are not a Team's own decisions about its work. A Team that is launched, or whose lead takes the seat, rewrites its pages as it sees fit.
-- **Which pieces of work move next.** What the work before a launch and Incentives' duties take has been moved, and one piece of launch night. The rest of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not.
+- **Which pieces of work move next.** HODOS's duties have been moved, but for what its agent lead does from day to day, which its agent lead is asked to write. So have the work before a launch, Incentives' duties, and one piece of launch night. The other Teams' parts of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not, and move one Team at a time.
 
 **Settled since:** a Team's charter and its skill pages are two things. The charter lists its duties; the page here says how one is done (Darko, 25 December 2026). The charters are on the branch `project/launching-nomos` until NOMOS launches.

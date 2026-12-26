@@ -29,7 +29,7 @@ How a Stage runs, step by step, is [STAGE.md](../STAGE.md), and nothing there is
 ## When to stop and ask
 
 - **The Stage has no issue, or a seat that is next is open.** Say so on the Project the same day. HODOS's agent lead settles who is asked.
-- **The Project's side has not moved.** You don't chase it. HODOS's meep follows up a turn that has stood still ([KEEPING-LINEAR-TRUE.md](../KEEPING-LINEAR-TRUE.md)).
+- **The Project's side has not moved.** You don't chase it. HODOS's meep follows up a turn that has stood still ([KEEPING-LINEAR-TRUE.md](KEEPING-LINEAR-TRUE.md)).
 - **The plan would change something Shaping settled.** That is Core's to decide: file it as a need ([Needs](../COMMUNICATIONS.md)).
 
 ## How anyone sees that it was missed
@@ -39,7 +39,7 @@ HODOS's meep reads every Project's current Stage each morning. His result opens 
 ## What it rests on
 
 - Darko, 26 December 2026: his sign-off on the design that names this duty (CORE-381), and "even holding a design sitting could be considered a duty".
-- Darko, 26 December 2026: whoever's turn it is, is assigned and aware ([KEEPING-LINEAR-TRUE.md](../KEEPING-LINEAR-TRUE.md)).
+- Darko, 26 December 2026: whoever's turn it is, is assigned and aware ([KEEPING-LINEAR-TRUE.md](KEEPING-LINEAR-TRUE.md)).
 - Darko, 20 December 2026: a design is done when the human of each household holding a side has signed it.
 
 ## Not settled
