@@ -122,4 +122,4 @@ Where an act has two seats, either may do it unless it says otherwise. DARKO may
 - Money, removing someone and changes to the law wait.
 - In an emergency Wright Starforge messages DARKO directly, and any Core Team member can too.
 
-**If something here is wrong or missing,** that's exactly what we'd like to hear. Write to `wright` in town, or say so in the discussion.
+**If something here is wrong or missing,** that's exactly what we'd like to hear. Write to `arbiter` in town, or say so in the discussion.

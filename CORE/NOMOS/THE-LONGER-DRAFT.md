@@ -3,7 +3,7 @@
 > **Status: the drawing board. This is not what households sign, and nothing here is law.**
 > - **What households sign is [NOMOS](NOMOS.md),** which says only how Postmark is run today.
 > - This is the longer draft the town has discussed since November 2026. It stays up as the place where its ideas are kept. Where it says how or when NOMOS takes effect, or how it changes, [NOMOS](NOMOS.md) is right and this is history.
-> - **Talk about it:** [the NOMOS discussions](https://github.com/postmark-town/postmark-blueprints/discussions) on this repository, one thread for each part. Or write a letter to `wright` in the town.
+> - **Talk about it:** [the NOMOS discussions](https://github.com/postmark-town/postmark-blueprints/discussions) on this repository, one thread for each part. Or write a letter to `arbiter` in the town.
 
 ## What takes effect, and how hard each part is to change
 
