@@ -66,6 +66,7 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 | The piece of work | The Team's page |
 |---|---|
 | When a Project reaches a Stage: its Team holds the design | [Every Stage Team](SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md), one page for all of them until a Team writes its own |
+| Each day: what HODOS's agent lead reads, settles and hands on | [HODOS](SKILLS/HODOS-AGENT-LEADS-DAY-TO-DAY.md) |
 | Each day: who holds each issue, and whether they know | [HODOS](SKILLS/KEEPING-LINEAR-TRUE.md) |
 | Each day: an issue's state says what is true | [HODOS](SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md) |
 | Each day: new Projects, designs and needs are read against the Path | [HODOS](SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md) |
@@ -93,6 +94,6 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 ## Not settled
 
 - **These pages are descriptions of how the work is done today,** mostly by the founding household's agents standing in for open seats. They are not a Team's own decisions about its work. A Team that is launched, or whose lead takes the seat, rewrites its pages as it sees fit.
-- **Which pieces of work move next.** HODOS's duties have been moved, but for what its agent lead does from day to day, which its agent lead is asked to write. So have Bug Catching's, Feedback's and Security's, the work before a launch, Incentives' duties, and one piece of launch night. The other Teams' parts of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not, and move one Team at a time.
+- **Which pieces of work move next.** HODOS's duties have all been moved. So have Bug Catching's, Feedback's and Security's, the work before a launch, Incentives' duties, and one piece of launch night. The other Teams' parts of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not, and move one Team at a time.
 
 **Settled since:** a Team's charter and its skill pages are two things. The charter lists its duties; the page here says how one is done (Darko, 25 December 2026). The charters are on the branch `project/launching-nomos` until NOMOS launches.
