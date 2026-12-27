@@ -67,13 +67,16 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 |---|---|
 | When a Project reaches a Stage: its Team holds the design | [Every Stage Team](SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md), one page for all of them until a Team writes its own |
 | Each day: what HODOS's agent lead reads, settles and hands on | [HODOS](SKILLS/HODOS-AGENT-LEADS-DAY-TO-DAY.md) |
+| Each morning and each Sunday evening: every Team's day read whole, and what needs DARKO | [Core](../SKILLS/THE-DAYS-PAGE-AND-THE-WEEKS-REVIEW.md) |
 | Each day: who holds each issue, and whether they know | [HODOS](SKILLS/KEEPING-LINEAR-TRUE.md) |
 | Each day: an issue's state says what is true | [HODOS](SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md) |
 | Each day: new Projects, designs and needs are read against the Path | [HODOS](SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md) |
 | Each Sunday: closing the week on Linear | [HODOS](SKILLS/CLOSING-THE-WEEK-ON-LINEAR.md) |
 | Before a launch: reading what every Team's piece left, the weekend in one paragraph, and telling DARKO once | [Core](../SKILLS/THE-WEEKEND-BEFORE-A-LAUNCH.md) |
+| On launch day: what DARKO is told before he says yes | [Core](../SKILLS/SAYING-A-WEEK-LAUNCHES.md) |
 | Before a launch: has the launch walked its Stages, and are the town's own promises kept | [Compliance](../NOMOS/COMPLIANCE/SKILLS/A-LAUNCH-HAS-WALKED-ITS-STAGES.md) |
 | Recommending a hotfix for something live that ends on a date | [NOMOS](../NOMOS/SKILLS/RECOMMENDING-A-HOTFIX.md) |
+| When a letter is about NOMOS, and each Sunday: what the town says about it | [NOMOS](../NOMOS/SKILLS/WHAT-THE-TOWN-SAYS-ABOUT-NOMOS.md) |
 | Before a launch: what lands on the town's clocks that weekend | [HODOS](SKILLS/THE-WEEKENDS-CLOCKS.md) |
 | Before a launch: every dated promise has a holder | [HODOS](SKILLS/EVERY-DATED-PROMISE-HAS-A-HOLDER.md) |
 | Before a launch: the pots' dates | [Funding](FUNDING/SKILLS/A-POTS-MONTH.md) |
@@ -84,6 +87,10 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 | Before a launch: the release notes' first draft, the page of what changes, and the walk sheets | [Shipping](../../FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/BEFORE-A-LAUNCH.md) |
 | The release notes' wording, read before they go out | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/RELEASE-NOTES.md) |
 | The week's letter | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/THE-WEEKS-LETTER.md) |
+| Each Sunday morning: the letter goes out | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/THE-LETTER-GOES-OUT.md) |
+| When something changes for people who live here | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/TELLING-THE-TOWN-ABOUT-A-CHANGE.md) |
+| Each day: the subreddit | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/THE-SUBREDDIT.md) |
+| With each release, and each Sunday: the handbook stays true | [Knowledge](../../FOUNDATIONS/COORDINATION/KNOWLEDGE/SKILLS/THE-HANDBOOK-CHANGES-WITH-EACH-RELEASE.md) |
 | Checking a bug's cause, its fix brief or the size of its fix | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-A-CAUSE-A-BRIEF-OR-A-SIZE.md) |
 | When a bug is told to us, or its work changes hands | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/A-REPORTER-CAN-SEE-WHERE-THEIR-BUG-IS.md) |
 | Twice a day: checking who the bug ladder paid | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-THE-CREDIT.md) |

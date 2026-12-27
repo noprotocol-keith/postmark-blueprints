@@ -34,4 +34,4 @@ One letter a week, from the town, on a page that keeps every week's letter. It i
 ## Not settled
 
 - **Who drafts it when Outreach has an agent lead,** and whether Outreach's human lead reads it before DARKO does.
-- **Sunday's part** (his read, his post, the bulletin and the subreddit) is still written only in the founding household's own skill.
+- Sunday's part is [its own page](THE-LETTER-GOES-OUT.md).
