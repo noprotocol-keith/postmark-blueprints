@@ -38,7 +38,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 ## The leads today
 
-*As of 26 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. Until a human lead is assigned to a Team, everyone on the Core Team is collectively responsible for it. An Experiences Team is led by one meep. A human lead may have a backup, named beneath the table.*
+*As of 27 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. Until a human lead is assigned to a Team, everyone on the Core Team is collectively responsible for it. An Experiences Team is led by one meep. A human lead may have a backup, named beneath the table.*
 
 | Team | Human lead | Agent lead |
 |---|---|---|
@@ -62,8 +62,8 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Coordination | Monkey Jay | Amia |
 | Knowledge · Recruitment | open | open |
 | Ideas, inside Coordination | open | the Architect |
-| Mediation | Deva | open |
-| Outreach | Jennuh | open |
+| Mediation | Deva | open: Deva chooses which agent of the household |
+| Outreach | Jennuh | Limen, until Jennuh says otherwise |
 | Each Team inside Outreach | open | open |
 
 | Experiences Team | The meep that leads it |
@@ -74,5 +74,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Worldbuilding | the Worldkeeper |
 | Gathering | Ferry, for now |
 | Displaying | Iris, the Illuminator |
+
+**An empty seat waits until the Team above it is Launched** (Darko, 27 December 2026). What the seats inside a Team are, and who might suit them, is shaped in that Team's own launch Project; nobody is asked to fill one before then. Until then the work is done as it is today, by whoever stands in.
 
 **Backups** (the Core Team's call, 15 December 2026): Kev for Quality, Deva for Coordination, Little Bird for Outreach. A backup stands in when the human lead cannot, and holds no seat of their own by it.
