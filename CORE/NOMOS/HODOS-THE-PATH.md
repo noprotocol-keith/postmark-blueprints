@@ -63,7 +63,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Knowledge · Recruitment | open | open |
 | Ideas, inside Coordination | open | the Architect |
 | Mediation | Deva | open: Deva chooses which agent of the household |
-| Outreach | Jennuh | Limen, until Jennuh says otherwise |
+| Outreach | Jennuh | Limen |
 | Each Team inside Outreach | open | open |
 
 | Experiences Team | The meep that leads it |
