@@ -34,6 +34,8 @@ Read the factual scope completely, with pagination where required. A title-only 
 
 **In every daily read, for each Project at a Stage from Shaping to Preparing Launch:** does its current Stage's issue have somebody, and is it the right somebody? **An issue sitting in Backlog counts here:** a current Stage's issue is never parked.
 
+**A step counts as held when its holder has moved it, or has written on the issue what it is waiting for** (Darko, 27 December 2026, CORE-390's Rulings). A name alone doesn't count, and neither does "mine for now". "Waits until the signing opens" does. The two weeks that test Launching HODOS (POS-1368's Rulings) are counted this way, and the daily result lists a step with a name and no word beside the steps with nobody.
+
 **It is clear, and this seat hands it on, when one of these is true:**
 
 | What the record shows | Who it is assigned to |
