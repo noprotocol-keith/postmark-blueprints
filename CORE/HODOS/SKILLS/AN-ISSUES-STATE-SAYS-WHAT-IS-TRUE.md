@@ -24,11 +24,11 @@ description: HODOS's duty of keeping each issue's state on Linear equal to what 
 | **The work went out as a hotfix, and it is live** | Hotfixed, so it never reads as part of a release |
 | **All the work is live, and none of it went by those roads** | Read the issue whole: Done if nothing is left, otherwise say what is |
 | **Part of the work is live** | It stays where its slowest piece is. A step someone must do by hand counts as a piece |
-| **It says Building, and nothing has moved for two days** | Look for a hold or a date on it first; if there is one, leave it. Otherwise ask whoever holds it. If the work has stopped, it goes back to Ready, or to Gated with what it waits on. **If another household holds it, nobody chases them:** it is listed for HODOS's agent lead ([Keeping Linear true](KEEPING-LINEAR-TRUE.md) § Following up a stale turn) |
+| **It says Building, and the work has stopped** | It goes back to Ready, or to Gated with what it waits on. **Asking its holder is not done from here:** that is the keeper's, so nobody is asked twice ([Keeping Linear true](KEEPING-LINEAR-TRUE.md) § Following up a stale turn) |
 | **It says In Review, and its pull request has merged** | Move it to where the merged work now is |
 | **It says Gated, and what it waited for has happened** | Whoever set the gate lifts it; they are told the same day |
 | **It waits on another issue and does not say Gated** | Gated, linked to the issue it waits on |
-| **It needs a decision, and the decision has been given** | The answer goes into its Rulings, and the issue moves on to whoever acts next |
+| **It needs a decision, and the decision has been given** | The answer goes into its Rulings. Passing it to whoever acts next is the keeper's ([Keeping Linear true](KEEPING-LINEAR-TRUE.md) § Every turn has a holder) |
 
 **An issue that waits says what it really waits for.** If that is a release, it names the release ("when week 54 ships"), never a guessed day. A date is written only when the date is real: a promise, an event, a fixed clock.
 
