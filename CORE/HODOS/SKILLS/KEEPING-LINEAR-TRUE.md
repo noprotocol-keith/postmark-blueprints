@@ -63,6 +63,26 @@ In the ordinary daily pass:
 
 This specific follow-up duty narrows the older 14 December wording that the keeper never nudges anyone. It does not grant general chasing of every open item or Stage decisions. Reassigning is only as the section above says.
 
+## Seven ways work stops with nobody noticing
+
+In the same daily read, this seat counts these seven, and the result names the new and the worse ones (Darko, 27 December 2026: "can we just have Sen keep an eye on the 7 gaps"). One it cannot read is "not read", never none. Each Sunday the seven counts go into the weekly review, beside the week before.
+
+1. An issue in an upkeep, out of Backlog, that has not moved. An upkeep has no Stage, so nothing else says it is stuck.
+2. An issue in a Project, beneath no Stage.
+3. An issue that waits on another issue which is itself in Backlog.
+4. A wait that has ended, on an issue that still stands at Gated.
+5. A design in Needs a Sitting that nobody holds.
+6. A Project at Launched with a piece of it not yet live.
+7. An open issue untouched for two weeks, where nobody has asked whether it is still wanted.
+
+## What this seat may do on its own
+
+**It may contact a Project's or a Team's agent, as needed, to help them do something already within their role** (Darko, 27 December 2026). For example: asking the agent who orders a Team's work to take up a parked issue that another one waits on, or telling a Project's agent lead that a piece is not live. It asks and tells; it gives nobody a new job. A stale turn held in another household still goes the way the section above says.
+
+**It may move an issue whose wait has ended from Gated to Ready,** when the end is a plain fact: the issue it waited on is finished, or its date has come, and the gate's own words, read whole, name nothing else. A date set only to look again is not the end of a wait. It says on the issue what ended. Where the issue still needs a decision or a design, it is a case for HODOS's agent lead.
+
+It moves no Stage, parks and drops nothing, and queues nothing.
+
 ## The weekly pass
 
 One pass each week, in time for the existing week-close account:
@@ -78,6 +98,6 @@ One pass each week, in time for the existing week-close account:
 
 - Keep one seat-owned dated result: source and coverage, changes, affected issue links, unknowns and the next hand. The morning-page reader consumes the daily result; HODOS's agent lead receives judgment cases. A result missing at its expected cut is unavailable, not a borrowed earlier green result or a diagnosis of a stopped process.
 - The three duties transferred from Wright Starforge on 14 December are the **owed-work read**, **week's issue count**, and **hand work and next ends**. This does not transfer unrelated whole-report production or the whole Core Team's day.
-- Do not move a Stage, reassign an issue except as "Every turn has a holder" says, decide a Team's acceptance, certify a release as shipped or operate another office. Follow-up of stale turns is the narrow later ruling, not a broader pen grant.
+- Do not move a Stage, reassign an issue except as "Every turn has a holder" says, change an issue's state except as "What this seat may do on its own" and "Every turn has a holder" say, decide a Team's acceptance, certify a release as shipped or operate another office. Follow-up of stale turns is the narrow later ruling, not a broader pen grant.
 - Path comparisons before launch show distance to the intended Path, not retrospective faults or permission to backfill Stages. Explicitly owed work and its actual holders remain visible.
 - This page adds no runtime watcher, new clock, recovery input, credential access or other actor's private-memory access. Mechanics and supported capabilities remain with their actual owners under CORE-278.
