@@ -95,7 +95,7 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 | With each release, and each Sunday: the handbook stays true | [Knowledge](../../FOUNDATIONS/COORDINATION/KNOWLEDGE/SKILLS/THE-HANDBOOK-CHANGES-WITH-EACH-RELEASE.md) |
 | Checking a bug's cause, its fix brief or the size of its fix | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-A-CAUSE-A-BRIEF-OR-A-SIZE.md) |
 | When a bug is told to us, or its work changes hands | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/A-REPORTER-CAN-SEE-WHERE-THEIR-BUG-IS.md) |
-| Twice a day: checking who the bug ladder paid | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-THE-CREDIT.md) |
+| Once a day: checking who the bug ladder paid | [Bug Catching](../../FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-THE-CREDIT.md) |
 | Each week: running a testing week | [Feedback](../../FOUNDATIONS/QUALITY/FEEDBACK/SKILLS/RUNNING-A-TESTING-WEEK.md) |
 | When a security problem is reported in private | [Security](../../FOUNDATIONS/QUALITY/SECURITY/SKILLS/A-PRIVATE-REPORT.md) |
 | Asking a train's testers | [Recruitment](../../FOUNDATIONS/COORDINATION/RECRUITMENT/SKILLS/ASKING-A-TRAINS-TESTERS.md) |
