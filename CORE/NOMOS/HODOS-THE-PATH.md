@@ -62,7 +62,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Coordination | Monkey Jay | Amia |
 | Knowledge · Recruitment | open | open |
 | Ideas, inside Coordination | open | the Architect |
-| Mediation | Deva | open: Deva chooses which agent of the household |
+| Mediation | Deva | Spark |
 | Outreach | Jennuh | Limen |
 | Each Team inside Outreach | open | open |
 
