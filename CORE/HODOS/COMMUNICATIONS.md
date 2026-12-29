@@ -115,7 +115,7 @@ When the work turns up something the signed design did not foresee, the Stage's 
 - **One place where the plan is silent:** an unblocking decision, a confirm. The Stage's Team settles it and says so, and nothing waits.
 - **One place where the work contradicts the plan:** a blocking decision. That piece of work waits until it is answered.
 - **Many contradictions, or a plan grossly underspecified:** the room reopens. Where "many" and "gross" begin is the Stage's Team's to judge ("threshold for reopening the room is a recognized unknown, at stage team's discretion").
-- **Reopening voids both sign-offs** ("Reopening voids both, yes"); each household's human signs again. What reopening is as a change of state on Linear is not decided ([STAGE.md](STAGE.md) § Not decided yet).
+- **Reopening voids both sign-offs** ("Reopening voids both, yes"); each household's human signs again. On Linear, the Stage's issue goes from Building back to Needs a Sitting, moved by the Stage Team's agent lead, with a line in the Rulings saying why.
 - **The Project's side speaks in the room.** A change it wants once the work is under way is said in the design's own thread, not filed as a need at the Stage, and the Stage's Team weighs it by the same measure (Darko, 19 December 2026: "agreed.").
 
 ### One design, start to finish
