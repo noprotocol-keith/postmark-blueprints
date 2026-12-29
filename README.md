@@ -122,7 +122,8 @@ this section is the short form.)*
 - **Back it:** stake stamps on the idea. A stake shows how much the town
   wants it; it doesn't decide.
 - **Help:** once an idea is picked up it becomes a Project and walks the
-  Path. To help with a Project that's under way, write to `rei`.
+  Path. To help with a Project that's under way, write to Coordination's leads, named in
+  [the leads today](CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today).
 
 Greenlights on works that would change the town's **law** remain the
 founders'; everything else in this chest is the town's to want, fund, and

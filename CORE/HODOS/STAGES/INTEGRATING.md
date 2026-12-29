@@ -7,6 +7,8 @@ description: The Integrating Stage, whatever the Project. Coordination makes the
 
 # Integrating
 
+**Coordination's leads start here:** [A Project reaches your Stage](../SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md) says what to do first.
+
 Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Integrating's own.
 
 - **What it is for.** The Project is made usable by everyone who has to run it or use it, before anyone tests it, and the people it will need are found. That is its guides and its volunteers, not its guides and its testers only (Darko, 21 December 2026: "we should fix integration to not overfit to guides and just testers, but guides and the volunteers needed to test, maintain, and drive the project to Launch and beyond").
