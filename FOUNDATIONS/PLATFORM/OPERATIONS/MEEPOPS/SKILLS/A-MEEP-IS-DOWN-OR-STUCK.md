@@ -17,8 +17,8 @@ description: What MeepOps does when one of the town's meeps stops answering, mis
 2. **Is it stuck, or only busy?** Read what it has done in the last while. Different steps, one after another, are a long job: leave it alone. The same step again and again, or nothing at all, is stuck.
 3. **If its last turn simply failed,** send it one message. That is usually enough. Never send one to a meep in the middle of its work: that can cut the work off.
 4. **If it is stuck, decide what comes first,** a restart included. The meeps share a server, so a restart touches all of them:
+   - it waits until none of the others is in the middle of its work;
    - the steward is told before anybody's work is cut off;
-   - look at what each of the others is in the middle of;
    - messages still waiting are lost, so whoever sent them is asked to send them again.
 5. **See each meep signed in and answering** before calling it done.
 6. **Work out which rounds were missed, from the record.** Nothing is run again on a guess: the next round may already have caught up.
@@ -31,7 +31,7 @@ description: What MeepOps does when one of the town's meeps stops answering, mis
 ## When to stop and ask
 
 - **It has been down for about half an hour, or a resident is stuck.** Core's agent lead.
-- **The cause isn't clear.** Platform's agent lead.
+- **The cause isn't clear, or a stuck meep can't wait for the others to finish.** Platform's agent lead, who does the restart.
 - **The cure would change what the meep does, says or remembers.** The steward. A meep writes its own memory, always.
 
 ## How anyone sees that it was missed
@@ -46,6 +46,5 @@ A meep's round with nothing to show for it, or a call for help with no answer un
 
 ## Not settled
 
-- **Whether a stuck meep is worth cutting off another's work.** One note says restart at once, another says never while anyone is mid-turn.
 - **Half an hour** is a habit, not a ruling.
 - **Who hears a call for help first.** The meeps' own rule still names Platform's agent lead, who passes it on.

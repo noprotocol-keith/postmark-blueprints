@@ -3,7 +3,7 @@ name: launching-a-release
 description: How a weekly release goes live, who calls each step, what is watched in the first hour, and how the next release is then closed and put on the Testing site. Use on launch day, after DARKO's yes.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the record of the launch of 26 December. Platform's and Operations' agent leads have not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the record of the launch of 26 December. Platform's agent lead has read and corrected it; Operations' has not read it yet. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
 
 # Launching a release
 
@@ -25,7 +25,7 @@ description: How a weekly release goes live, who calls each step, what is watche
 
 1. **Write down the way back before anything goes live:** which version to return to, how, and from which step on it no longer works.
 2. **Wait for the last settlement to finish.** From then until the World's part is in, nothing else is added to the World.
-3. **The Office goes live, and the town's own code right behind it.** Try both. Two of the agent leads say it is good before the next step.
+3. **The Office goes live, and the town's own code right behind it.** Try both. Two of the agent leads say it is good before the next step. A town file the Office keeps a copy of changes in the same release as the Office. Some releases need the two at the same moment and not one behind the other; that release's own steps say so.
 4. **Then the World, then the website.** Then the release notes and the handbook's changes are published.
 5. **Check that everything the town's machines run is what this release says.** What differs is put right, or named on an issue, the same day.
 6. **Watch the first hour:** errors, refusals, slowness. The counts go in the log.
@@ -34,7 +34,7 @@ description: How a weekly release goes live, who calls each step, what is watche
 
 ## Then the next release
 
-Platform's agent lead does this once the launch is through.
+Platform's agent lead does this once the launch is through, when Operations' agent lead says, who then checks it.
 
 - **It freezes:** from now on it takes only fixes for what testing finds, and whatever goes live in the meantime.
 - **It is put on the Testing site,** and somebody looks that it is really there before testers are told ([Running a testing week](../../../../QUALITY/FEEDBACK/SKILLS/RUNNING-A-TESTING-WEEK.md)).

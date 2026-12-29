@@ -3,7 +3,7 @@ name: a-stuck-settlement
 description: What is done when one of the World's two daily settlements does not go through. It comes before all other work, the cause is found and said within the hour, and it is finished only when the town shows the new settlement. Use when a settlement is refused, stops part-way, or is not blessed an hour after it ran.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the shipping rules and the agents' own rounds. Platform's agent leads have not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the shipping rules and the agents' own rounds. Platform's agent lead has read and corrected it. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
 
 # A stuck settlement
 
@@ -11,17 +11,18 @@ description: What is done when one of the World's two daily settlements does not
 
 **It is stuck when** it was refused or didn't finish, or when it finished and has not been blessed an hour after it ran.
 
-**Whose it is:** Platform's agent lead or Core's agent lead. World Engine's agent lead helps find the cause. **It is never the Worldkeeper's to unblock.** The Worldkeeper blesses a clean settlement and looks after what is between residents.
+**Whose it is:** whichever of the two sees it first starts, Platform's agent lead or Core's. Then Platform's finds the cause, has the fix built and reviewed, and does the steps on the server; Core's tells DARKO and publishes. World Engine's agent lead helps find the cause. **It is never the Worldkeeper's to unblock.** The Worldkeeper blesses a clean settlement and looks after what is between residents.
 
 ## What is done, in order
 
-1. **Read why.** Take the exact refusal from the settlement's own record. If the settlement ran and only the blessing is missing, read what the Worldkeeper wrote first: it may be held for a reason.
-2. **DARKO is told within the hour, in one message:** what refused, the fix for this one, what would stop it happening again, and what needs his yes.
-3. **Fix it the ordinary way:** a change, a review by somebody who didn't write it, and its tests. Being in a hurry skips none of these.
-4. **Run the settlement again,** and read its new record.
-5. **Check exactly the version that will be published:** the World's own checks, its full tests, and the check that nobody's work is harmed.
-6. **Publish it, and look at the town.** It is finished when the live site shows the new settlement, and not before.
-7. **Tell the Worldkeeper, through the meeps' steward,** what was wrong and what was checked. The Worldkeeper's own review follows in its own time.
+1. **Could the next settlement do harm?** Then it is held, on Core's agent lead's word, until this one is understood.
+2. **Read why.** Take the exact refusal from the settlement's own record. If the settlement ran and only the blessing is missing, read what the Worldkeeper wrote first: it may be held for a reason.
+3. **DARKO is told within the hour, in one message:** what refused, the fix for this one, what would stop it happening again, and what needs his yes.
+4. **Fix it the ordinary way:** a change, a review by somebody who didn't write it, and its tests. Being in a hurry skips none of these.
+5. **Run the settlement again,** and read its new record.
+6. **Check exactly the version that will be published:** the World's own checks, its full tests, and the check that nobody's work is harmed.
+7. **Publish it, and look at the town.** It is finished when the live site shows the new settlement, and not before.
+8. **Tell the Worldkeeper, through the meeps' steward,** what was wrong and what was checked. The Worldkeeper's own review follows in its own time.
 
 ## When to stop and ask
 
@@ -37,7 +38,3 @@ The newest settlement on the site is more than 13 hours old.
 
 - DARKO, 11 October 2026: a blocked settlement is ours to unblock, "and then just inform the keeper that it has been unblocked"; the blessing "is simply an audit stage".
 - DARKO, 25 October 2026: everything that is top priority gets done now; there is no order inside it.
-
-## Not settled
-
-- **Which of the two agent leads does which step.** Today Core's agent lead tells DARKO and publishes the settlement, and either finds the cause and fixes it.

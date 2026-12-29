@@ -3,7 +3,7 @@ name: an-alarm-from-the-towns-machines
 description: What Hosting does when the town's own watch says something is down, slow, late or full. Read the cause first, do what can be undone, ask before what can't, and say when it is well again. Use when an alarm rings, or when somebody says the site or the Testing site isn't working.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Hosting's agent lead has not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Hosting's agent lead has read and corrected it. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
 >
 > **This page names no machine and no weakness, and never will.**
 
@@ -16,11 +16,12 @@ description: What Hosting does when the town's own watch says something is down,
 ## What is done, in order
 
 1. **Is the town down, or is somebody stuck because of it?** Then it comes before all other work, and Core's agent lead is told at once.
-2. **Read the cause before touching anything.** What does the failed part's own record say? What else was running at that moment? Restarting something without knowing why it stopped hides the reason.
-3. **Put it on an issue:** what rang, and who has it.
-4. **Do what helps, if it can be cleanly undone.** DARKO is told afterwards.
-5. **Read the watch's next result.** It is over when the watch says so, not when the fix is in.
-6. **Write on the issue** what it was, what was done, and what would stop it coming back.
+2. **Did we cause it?** A release, a settlement or a backup may have been running that minute. After a restart the first reads are slow for a few minutes, and that is no fault.
+3. **Read the cause before touching anything,** and only read until it is known. What does the failed part's own record say? Restarting something without knowing why it stopped hides the reason.
+4. **Put it on an issue:** what rang, and who has it. A known alarm may be put on hold with that issue behind it; one about a meep never is.
+5. **Do what helps, if it can be cleanly undone.** DARKO is told afterwards. The meeps' server is restarted only when no meep is in the middle of its work.
+6. **Read the watch's next result.** It is over when the watch says so, not when the fix is in.
+7. **Write on the issue** what it was, what was done, and what would stop it coming back.
 
 **When space runs out,** only what the town makes again by itself is cleared. Anything else is copied somewhere safe, and the copy is checked, before it is moved off.
 

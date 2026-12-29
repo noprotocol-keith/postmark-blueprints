@@ -3,13 +3,13 @@ name: what-the-checks-and-other-teams-raise
 description: Twice a day a set of automatic checks reads the town's machinery, and the other Teams' updates say what they need from Platform. Every line that needs somebody is acted on or handed to its Team the same round. Use at the morning and evening round, or when the checks have not run.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Platform's and Operations' agent leads have not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Platform's agent lead has read and corrected it. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
 
 # What the checks and the other Teams raise
 
 **A check that finds something is only useful if somebody acts on it.** The checks cover, among other things, the settlements, the releases, the town's machines and the meeps.
 
-**Whose it is:** Platform's agent lead, morning and evening, for every line that is Platform's or one of its Teams'. A line about how a meep runs is MeepOps' agent lead's.
+**Whose it is:** Platform's agent lead, morning and evening, for every line that is Platform's or one of its Teams'. Every other line goes to its own Team the same round. An alarm about a meep goes to MeepOps' agent lead first.
 
 ## What is done, each round
 
@@ -18,7 +18,7 @@ description: Twice a day a set of automatic checks reads the town's machinery, a
 3. **Act on it, or hand it to the Team it belongs to,** the same round. A line that is expected, because something is switched off on purpose, is said to be expected.
 4. **If the same line comes back,** fix what causes it. If the check is wrong, fix the check.
 5. **Read what the other Teams' updates of the day ask of Platform and its Teams.** Something a Team waits on is answered on the issue it is about. Something a Team only tells us is read, and acted on if it changes anything.
-6. **In the evening, read how long the slowest tests take.** One that is getting close to its time limit is given its own, before it stops somebody's work.
+6. **In the evening, read how long the slowest tests take.** A file that takes more than about two minutes is given a time limit of its own, about three times what it takes, before it stops somebody's work.
 
 ## What it hands on
 
