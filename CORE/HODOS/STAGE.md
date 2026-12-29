@@ -158,6 +158,18 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 
 **When a seat is placed, DARKO adds the access it needs,** exactly that and no more, says so on the Stage issue, and takes it away when the seat ends (assigned at Launching HODOS's Integrating, 11 December 2026).
 
+## What each Stage settles, and what it leaves alone
+
+Read your Stage's row before its Sitting (Darko, 9 December 2026: "noting which questions should have been answered upstream and which should be left downstream"). **If something in the second column isn't answered, it is filed as a need for the Stage that owed it,** and isn't settled here. **Something in the last column is passed forward** on that Stage's issue, and isn't settled early.
+
+| Stage | Already answered when it reaches you | You settle | You leave for later |
+|---|---|---|---|
+| **Shaping** | That somebody wants it, and who leads it | What it is for and how we'd know it worked; who may do what, and what could go wrong; who does what to make it real; how it fits what exists; which Team implements it | How it is built (Implementing); who will help (Integrating) |
+| **Implementing** | All of Shaping's | What gets built, what it touches, who builds each piece, what must wait for DARKO's word | How a piece left to be done by hand is done, and by whom (Integrating); whether it works for people (Testing) |
+| **Integrating** | What was built, and which pieces are done by hand | The guides and where each word goes; who does each piece by hand; who will test it, keep it and drive it on; which train it joins | Whether the checklist passes (Testing); how the town is told (Preparing Launch) |
+| **Testing** | The guide, the testers, and a checklist that came down the Path | Whether the checklist makes sense as a whole; who walks each line; what is found, and whether it can launch with a fault | The story told to the town (Preparing Launch); anything new the testers would like (a new idea) |
+| **Preparing Launch** | What it is for, and that it works or launches with a known fault | How the town hears of it, why anyone would want it, and where each piece is announced | What is watched afterwards, and who keeps it (Launched; Shaping began that list) |
+
 ## Inside each Team: the person and the agent
 
 | | The human lead | The agent lead |
