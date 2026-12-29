@@ -16,9 +16,12 @@ Everything about a Team is in one place, and the place is the same for every Tea
 
 | What you want to know | Where it is |
 |---|---|
-| What a Team is for, and what it is responsible for | `CHARTER.md` in its folder. They are drafts on the branch [`project/launching-nomos`](https://github.com/postmark-town/postmark-blueprints/tree/project/launching-nomos) until Launching NOMOS is Launched |
+| What a Team is for, and what it is responsible for | Its `CHARTER.md`. Every charter is listed on one page for each Pillar: [Core's](https://github.com/postmark-town/postmark-blueprints/blob/project/launching-nomos/CORE/INDEX.md), [Foundations'](https://github.com/postmark-town/postmark-blueprints/blob/project/launching-nomos/FOUNDATIONS/INDEX.md), [Experiences'](https://github.com/postmark-town/postmark-blueprints/blob/project/launching-nomos/EXPERIENCES/INDEX.md). They are drafts on another branch until Launching NOMOS is Launched, so these links leave this one |
 | How one of its duties is done | A page in its `SKILLS` folder. All of them are listed on [A Team's skills](CORE/HODOS/TEAM-SKILLS.md) |
 | Who leads it | [The leads today](CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today) |
+| Which Team is inside which | [Foundations' Teams](FOUNDATIONS/INDEX.md); the others are in the table of leads |
+| How to ask another Team for something | [Needs](CORE/HODOS/COMMUNICATIONS.md) |
+| Where to offer help | To Coordination's leads, by letter in the town; the table of leads says who they are |
 
 A page, a tool or an agent's round that needs any of this links to its home and keeps no copy. Where a copy disagrees, the home is right.
 
