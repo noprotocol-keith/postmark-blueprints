@@ -7,6 +7,8 @@ description: The Preparing Launch Stage, whatever the Project. Outreach gives th
 
 # Preparing Launch
 
+**Outreach's leads start here:** [A Project reaches your Stage](../SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md) says what to do first.
+
 Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Preparing Launch's own.
 
 - **What it is for.** The new thing is given its story, so that "not only does everyone know that it exists, but like everyone knows what it's for and like why it's cool and why you would want to like … participate" (Darko, 6 December 2026). The story is begun when the Project's train opens and finished here.
