@@ -39,7 +39,7 @@ In Darko's words of 10 December 2026.
 | 2. The NOMOS Step | The risk analyst and the lawyer | The roles and personas and what each may do, and the risk analysis | Testing (Quality) |
 | 3. The HODOS Step | The product owner | The stories for those personas and their acceptance; what the Project needs from each Stage Team; which Team is its Implementing Stage Team; and the money shape | Integrating (Coordination) |
 | 4. The LOGOS Step | The architect | The architecture review: every new word from the Steps before, fitted, changed or made | Implementing (its chosen Stage Team) |
-| 5. The Doing | | The law written apart, a Stage issue for each Stage ahead (Launched included), the Project placed, its author told | |
+| 5. The Doing | | The law written apart, a Stage issue for each Stage ahead (Launched included), the Project placed, its author told, and the closing list | |
 
 The four Lens Steps together are Shaping's Sitting, and the fifth is its Doing.
 
@@ -232,6 +232,10 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 2. **A Stage issue filed for each Stage still ahead, Launched included.** The Launched Stage issue, which Darko calls the **Post-Launch issue** (that the two are one issue is Wright's reading), is the Project's own, held by its agent lead, since no Team owns that Stage; it opens with the broad strokes below. Every other one is the Slice of the Team that owns that Stage, and each opening with the hand-on its Stage is held to, its row of what the Project needs from that Stage Team, and a paragraph on what its Sitting will have to decide (Darko, 6 December 2026: "general rule").
 3. **The Project placed:** about its Team, its Tier, at Shaping, with its human lead and its agent lead named.
 4. **The telling, for a Project picked up from an idea Post:** the idea's author and its stakers hear what was decided, in the public discussion. A Project that did not come from an idea Post has no public discussion to open (Darko, 9 December 2026: "that's for idea posts taken into shaping").
+5. **The closing list.** It sits in the Shaping issue's description, and DARKO sees it before he calls the Shaping done (Darko, 29 December 2026: "not open, we close it that way"). The talk may go in any order; this is what it closes on. It holds:
+   - **The four parts as they stand now:** TELOS, NOMOS, HODOS and LOGOS, each with what its Step hands on. HODOS's part names the Implementing Stage Team.
+   - **Each question still open:** who will answer it, and which Stage carries it.
+   - **Each ruling made during the Shaping:** which Stage carries it, or that it's done, or that it was replaced and what became of each part.
 
 **A Project is never split: a new one is made** (Darko, 13 December 2026: "there's no splitting allowed and … you can only create new projects. And it's totally fine to create a new project in the middle of shaping a different one").
 
