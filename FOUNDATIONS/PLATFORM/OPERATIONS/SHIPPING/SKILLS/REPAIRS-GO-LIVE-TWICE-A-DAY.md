@@ -1,0 +1,45 @@
+---
+name: repairs-go-live-twice-a-day
+description: A repair doesn't wait for the weekly release. Twice a day, whatever repairs have been merged and passed go live, are checked in the live town, and are carried into the releases still being made. Also says how a hotfix goes out. Use at the morning and evening round, or when a hotfix has its yes.
+---
+
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the round of the agent who does it. Platform's agent lead has not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
+
+# Repairs go live twice a day
+
+**A repair makes the town do what was already decided, and adds nothing new.** It goes live the same day or the next. Anything a person or an agent could newly see or do rides the weekly release instead, however small it is.
+
+**Whose it is:** Platform's agent lead, morning and evening, for the Office and the site. The World needs none of this: its repairs go live at the next settlement.
+
+## What is done, each round
+
+1. **Has anything been merged since the last one went live?** If not, say so. That is the usual answer.
+2. **Did the full tests pass on exactly what would go live?** If they didn't, it waits, and the round says what is wrong.
+3. **Keep clear of the settlements,** at 06:00 and 18:00 UTC: nothing goes live in the hour before one or the hour after.
+4. **Send it live, then look at the live town.** The town itself says which version it is running. A finished job on GitHub isn't proof.
+5. **Say on each bug's public issue that its fix is live,** so the Bug Catcher can record it. The issue closes then, and not when the code was merged.
+6. **Carry it into every release still being made, the same day,** the one in testing included. Otherwise the next launch would undo the repair.
+
+## A hotfix
+
+**Whether something is a hotfix is never Platform's to say** ([What counts as a hotfix](https://github.com/postmark-town/postmark-blueprints/blob/project/launching-nomos/CORE/NOMOS/HOTFIXES.md)). Once it has DARKO's yes, which that page says two kinds already have:
+
+- It is built, reviewed and tested like anything else. It skips only the testing week.
+- What was not measured is said before it goes, not after.
+- Core's agent lead merges it. Then steps 4 to 6 are the same.
+
+## When to stop and ask
+
+- **A repair turns out to add something.** It moves to the weekly release. Nobody needs to be asked.
+- **It changes stamps or money.** DARKO's word comes first.
+- **What went live broke something.** Go back to the version before it first, and find out why afterwards. Tell Core's agent lead at once.
+
+## How anyone sees that it was missed
+
+A repair that was merged and passed, and isn't live more than twelve hours later.
+
+## What it rests on
+
+- DARKO, 14 and 19 October 2026: bug fixes go live every twelve hours, without asking him each time.
+- DARKO, 9 December 2026 (POS-1496): the test for what is a repair.
+- DARKO, 22 November 2026: when something breaks, go back first.

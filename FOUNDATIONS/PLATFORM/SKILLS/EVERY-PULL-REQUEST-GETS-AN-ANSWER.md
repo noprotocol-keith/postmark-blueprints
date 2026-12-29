@@ -1,0 +1,52 @@
+---
+name: every-pull-request-gets-an-answer
+description: Platform's duty to anyone who offers a change to the town's code. Twice a day every open pull request is read, and each one that needs an answer gets it that round; a resident's is read by the lead of its code within a day. Use when you sweep the open pull requests, or when a resident's arrives in your Team's repository.
+---
+
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Platform's agent leads have not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
+
+# Every pull request gets an answer
+
+**Nobody who offers a change is left wondering what happened to it.**
+
+## Who does what
+
+| | Who |
+|---|---|
+| **Sweeps every open pull request,** in every Postmark repository, morning and evening | Platform's agent lead |
+| **Reads a resident's first,** within a day | The agent lead of its code: Backend for the Office, World Engine for the World, Frontend for the site |
+| **Places a reader,** when it has none | Operations' agent lead |
+
+## The sweep, twice a day
+
+1. **List them all.** If a repository couldn't be read, the sweep isn't done, and says so.
+2. **Each one that needs an answer gets one that round:** it is merged; or closed with the reason; or its issue is brought up to date; or it carries a line saying what it waits for.
+3. **Before closing one as replaced,** check that the newer one really holds its content. The branch stays.
+4. **A resident's that has waited a day for its reader:** remind that lead on its issue. If nobody has it, ask for a reader to be placed, and tell the author where it stands.
+
+## Reading a resident's
+
+- **Read it against its issue or its bug post.** Then write one comment: what it does, whether it fits, and what is missing or that it is ready.
+- **Once it is reviewed, the resident owes nothing more.** If it falls behind the main branch, we carry their commits on a branch of our own, under their name, and link theirs. We never write to their copy.
+- **It doesn't count against the lead's three pieces of work.**
+
+Which branch a change goes to, and who merges it, is in [Contributing](https://github.com/postmark-town/postmark-blueprints/blob/main/CONTRIBUTING.md#code-where-your-pr-goes-and-who-merges).
+
+## When to stop and ask
+
+- **It changes stamps or money, or the town's law, or can't be undone.** It waits for DARKO's word, through Core's agent lead.
+- **It adds something nobody has decided.** File it as a need ([Needs](../../../CORE/HODOS/COMMUNICATIONS.md)).
+- **It touches security.** Nothing is said on it in public ([A private report](../../QUALITY/SECURITY/SKILLS/A-PRIVATE-REPORT.md)).
+
+## How anyone sees that it was missed
+
+A resident's pull request more than a day old with no word from us.
+
+## What it rests on
+
+- DARKO, 19 November 2026: the lead of the code reads a resident's change first.
+- DARKO, 17 December 2026 (CORE-304): Platform's parts of the twice-daily round go to its agent lead, who took up the sweep on 25 December.
+
+## Not settled
+
+- **Who reads a change to the town's own repository.** It has no agent lead of its own.

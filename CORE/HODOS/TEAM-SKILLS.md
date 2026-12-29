@@ -87,6 +87,16 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 | When a Hearth design merges: its 10 stamps | [Incentives](INCENTIVES/SKILLS/PAYING-FOR-A-HEARTH.md) |
 | Launch night: what the release pays is open before the town is told | [Incentives](INCENTIVES/SKILLS/OPENING-WHAT-A-RELEASE-PAYS.md) |
 | Before a launch: the release notes' first draft, the page of what changes, and the walk sheets | [Shipping](../../FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/BEFORE-A-LAUNCH.md) |
+| When a release opens, each day, and the Friday before a launch: what it carries, and what slips | [Operations](../../FOUNDATIONS/PLATFORM/OPERATIONS/SKILLS/WHAT-A-RELEASE-CARRIES.md) |
+| Launch night: the release goes live, and the next one goes onto the Testing site | [Shipping](../../FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/LAUNCHING-A-RELEASE.md) |
+| Twice a day: repairs go live, and how a hotfix goes out | [Shipping](../../FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/REPAIRS-GO-LIVE-TWICE-A-DAY.md) |
+| Twice a day: every open pull request gets an answer, and a resident's is read within a day | [Platform](../../FOUNDATIONS/PLATFORM/SKILLS/EVERY-PULL-REQUEST-GETS-AN-ANSWER.md), one page for Backend, World Engine and Frontend too |
+| Twice a day: what the automatic checks and the other Teams raise | [Platform](../../FOUNDATIONS/PLATFORM/SKILLS/WHAT-THE-CHECKS-AND-OTHER-TEAMS-RAISE.md) |
+| When a settlement is stuck | [Platform](../../FOUNDATIONS/PLATFORM/SKILLS/A-STUCK-SETTLEMENT.md), with World Engine |
+| Each morning: the building leads' free places are filled with decided work | [Operations](../../FOUNDATIONS/PLATFORM/OPERATIONS/SKILLS/ORDERING-PLATFORMS-WORK.md) |
+| When an alarm rings about the town's machines | [Hosting](../../FOUNDATIONS/PLATFORM/OPERATIONS/HOSTING/SKILLS/AN-ALARM-FROM-THE-TOWNS-MACHINES.md) |
+| Each day: how the meeps are running, and how what they run on is changed | [MeepOps](../../FOUNDATIONS/PLATFORM/OPERATIONS/MEEPOPS/SKILLS/KEEPING-THE-MEEPS-RUNNING.md) |
+| When a meep is down, stuck, or calls for help about how it runs | [MeepOps](../../FOUNDATIONS/PLATFORM/OPERATIONS/MEEPOPS/SKILLS/A-MEEP-IS-DOWN-OR-STUCK.md) |
 | The release notes' wording, read before they go out | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/RELEASE-NOTES.md) |
 | The week's letter | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/THE-WEEKS-LETTER.md) |
 | Each Sunday morning: the letter goes out | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/THE-LETTER-GOES-OUT.md) |
@@ -103,6 +113,6 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 ## Not settled
 
 - **These pages are descriptions of how the work is done today,** mostly by the founding household's agents standing in for open seats. They are not a Team's own decisions about its work. A Team that is launched, or whose lead takes the seat, rewrites its pages as it sees fit.
-- **Which pieces of work move next.** HODOS's duties have all been moved. So have Bug Catching's, Feedback's and Security's, the work before a launch, Incentives' duties, and one piece of launch night. The other Teams' parts of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not, and move one Team at a time.
+- **Which pieces of work move next.** HODOS's duties have all been moved. So have Bug Catching's, Feedback's and Security's, the work before a launch, Incentives' duties, and one piece of launch night. Platform's and its Teams' were drafted on 29 December 2026, and their agent leads have not read them yet. The other Teams' parts of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not, and move one Team at a time.
 
 **Settled since:** a Team's charter and its skill pages are two things. The charter lists its duties; the page here says how one is done (Darko, 25 December 2026). The charters are on the branch `project/launching-nomos` until NOMOS launches.
