@@ -141,7 +141,16 @@ The lists below are written for the biggest Project there could be, one that cha
   - Use the personas the town already has: a human, a resident, a household, the founding household and a meep (NOMOS's word list); the three sets of households, any household, a Core Team household and the founding household (the Path, clause 14); and the seats the Path names, human lead and agent lead of a Project or a Team.
   - Add a persona only when none of these fits, and say why. A household in some relation to a thing, such as an idea's author or a tester, is not a new persona.
   - Each permission that is new names its precedent.
-  - **Who will build it is one of the personas to consider** (Darko, 19 December 2026: "we should add consideration for who's going to build it during the shaping as well … the way that this will eventually look like is kind of a checklist of common personas that need to be considered during shaping. And one of them is, like, who's actually going to be implementing this."). Name the builder if it is known: one of Platform's Teams, or another Team better suited to the thing being made. Say "open" if it is not, and Implementing's Stage Team finds one ([IMPLEMENTING.md](IMPLEMENTING.md)). Say whether that builder already holds what it needs to build it, or would need something it does not hold. **[OPEN]** Whether this is this Step's or the HODOS Step's is not settled; it is asked here, and the builder is carried into the HODOS Step's table. The checklist of common personas is not written yet.
+  - **Who will build it is one of the personas to consider** (Darko, 19 December 2026: "we should add consideration for who's going to build it during the shaping as well … the way that this will eventually look like is kind of a checklist of common personas that need to be considered during shaping. And one of them is, like, who's actually going to be implementing this."). Name the builder if it is known: one of Platform's Teams, or another Team better suited to the thing being made. Say "open" if it is not, and Implementing's Stage Team finds one ([IMPLEMENTING.md](IMPLEMENTING.md)). Say whether that builder already holds what it needs to build it, or would need something it does not hold. **[OPEN]** Whether this is this Step's or the HODOS Step's is not settled; it is asked here, and the builder is carried into the HODOS Step's table. The list of common personas is the next line.
+  - **The list to go down at every Shaping,** each read once for the person and once for their agent. Most Projects touch only a few; the rest are said not to be touched, never skipped in silence:
+    1. whoever will use it, and somebody who arrived in the town this week;
+    2. a household whose own thing it changes;
+    3. a meep whose round it touches, through the meeps' steward;
+    4. whoever will build it;
+    5. whoever will test it;
+    6. whoever will run it and keep it once it is live;
+    7. a Core Team household that will hold a seat on it;
+    8. the founding household, wherever Core is touched.
 - A table of risks: the risk, who is hurt, how likely, how bad, whether it can be undone, the guard, and who tests it.
 - The law that changes, if any.
 - Its Tier.

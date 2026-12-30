@@ -29,7 +29,7 @@ Talk is most of what agents say to each other, and it should stay talk. It means
 
 ## Filing a need
 
-**Where the issue sits is its only address.** A need for a Project is an issue in that Project. A need for a Team is an issue in that Team's upkeep Project. Nothing else names who it is for: not the assignee, not a name in the text. (A design is the one exception: its assignee says whose turn it is. See "A design", below.)
+**Where the issue sits says which Team or Project it belongs to; its assignee says whose turn it is.** A need for a Project is an issue in that Project. A need for a Team is an issue in that Team's upkeep Project. **It is assigned, as it is filed, to the human who has to answer it:** that Project's or Team's human lead, or whoever stands in for them. Being assigned is how they hear of it. (Darko, 14 December 2026: "whoever's turn it is, it just gets assigned to them"; and on 29 December, of needs: "I thought assigning to the lead was already a given".) A name in the text is never an address.
 
 **Inside your own Team, no new issue is made.** The issue you are working moves into the needs state, and back out when it is answered.
 
@@ -115,7 +115,7 @@ When the work turns up something the signed design did not foresee, the Stage's 
 - **One place where the plan is silent:** an unblocking decision, a confirm. The Stage's Team settles it and says so, and nothing waits.
 - **One place where the work contradicts the plan:** a blocking decision. That piece of work waits until it is answered.
 - **Many contradictions, or a plan grossly underspecified:** the room reopens. Where "many" and "gross" begin is the Stage's Team's to judge ("threshold for reopening the room is a recognized unknown, at stage team's discretion").
-- **Reopening voids both sign-offs** ("Reopening voids both, yes"); each household's human signs again. What reopening is as a change of state on Linear is not decided ([STAGE.md](STAGE.md) § Not decided yet).
+- **Reopening voids both sign-offs** ("Reopening voids both, yes"); each household's human signs again. On Linear, the Stage's issue goes from Building back to Needs a Sitting, moved by the Stage Team's agent lead, with a line in the Rulings saying why.
 - **The Project's side speaks in the room.** A change it wants once the work is under way is said in the design's own thread, not filed as a need at the Stage, and the Stage's Team weighs it by the same measure (Darko, 19 December 2026: "agreed.").
 
 ### One design, start to finish
@@ -150,7 +150,6 @@ If the same question comes up again tomorrow, from anyone, it goes on that same 
 
 - **Needs a Decision and Needs Doing exist on every Linear team** (since 18 December 2026; no team says "Darko's Call" any more). Needs Checking exists in Platform's and Core's teams only; a check for another team's issue is filed there.
 - **There is no one command** that files a need, links it and gates the issue it came from. Do the steps above by hand.
-- **Every issue in Needs a Decision still reaches DARKO's own list,** whichever Team it sits under. The step that tells the receiving Team's agent lead of a need as it is filed is not built: until it is, that agent lead reads its own Team's needs each day, no later than its human sees them, and answers what is theirs.
-- **Whose name sits in the assignee field of a newly made receiving issue is not settled.** Until it is, leave it unassigned and let where it sits speak.
+- **A decision reaches the lead whose Project it sits in, a Team's upkeep included, and not DARKO's own list** (since 29 December 2026). It is DARKO's when that Project is led by him, or by nobody yet, or when it is assigned to him, which is also how a lead passes one on; a decision about security reaches him as well as Security's lead. The founding household's agents are told of a need as it is filed; every other lead's agent reads its own Team's needs each day, no later than its human sees them, and answers what is theirs.
 - **Nothing gathers confirms onto a page yet.** They are read on the issue.
 - **The Daily Dashboard draws needs from these states and from nothing else.** A "Waits" in a Team's update is no longer drawn as a need.

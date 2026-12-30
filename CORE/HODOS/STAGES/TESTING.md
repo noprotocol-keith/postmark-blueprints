@@ -7,6 +7,8 @@ description: The Testing Stage, whatever the Project. Quality has residents and 
 
 # Testing
 
+**Quality's leads start here:** [A Project reaches your Stage](../SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md) says what to do first.
+
 Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Testing's own.
 
 - **What it is for.** Residents and their agents use the Project on the Testing site, as part of its train, before it reaches the town.
