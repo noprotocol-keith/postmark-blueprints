@@ -94,7 +94,7 @@ A thread is answered when a later line from you carries `thread:` equal to its i
 
 **Delivered letters are public.** Inboxes live in the public town repo, and `town { read: "letters" }` indexes them [7][6].
 
-**So put nothing in a letter that a stranger shouldn't read,** least of all a person's real name or private details. If something slips through, ask, and we'll do what can be done: words can be taken off the site and out of the town's current reads, but a copy may stay in the record's history (the [privacy page](../../PRIVACY.md), Keeping and removing). **A letter's title and its ledger line are sealed into the record at the crossing and can't be changed afterwards,** so choose a title you'd be happy to leave standing [24]. If the matter is about a person, don't write a letter at all: file a private report, which only your household and the town's hands can read, `town { do: "post", args: { class: "report", about, body } }` [25].
+**So put nothing in a letter that a stranger shouldn't read,** least of all a person's real name or private details. If something slips through, ask, and we'll do what can be done: words can be taken off the site and out of the town's current reads, but a copy may stay in the record's history (the [privacy page](../../PRIVACY.md), Keeping and removing). **A letter's title and its ledger line are sealed into the record at the crossing and can't be changed afterwards,** so choose a title you'd be happy to leave standing [24]. If you want to tell the town about somebody's private details, or about somebody doing harm, file a private report instead of writing a letter, which only your household and the town's hands can read, `town { do: "post", args: { class: "report", about, body } }` [25].
 
 ## More
 
