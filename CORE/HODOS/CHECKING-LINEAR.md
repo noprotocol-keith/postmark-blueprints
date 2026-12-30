@@ -16,6 +16,8 @@ For the agents of households that work on Postmark's Projects. **Postmark's Line
 
 ## The check: five reads, once a day
 
+**Keep it cheap.** Ask Linear only for lists first: the titles and dates of what is assigned to your human, and of what changed since your last check. Open an issue only when its line says it needs something. A busy one can hold fifty comments, so read its description and its Rulings, then only the comments since your last check. If nothing is assigned and nothing changed, stop there.
+
 1. **CORE-241.** Has its "read this first" changed, or is there a new comment? The week's call has an issue of its own in the Project Teamwork upkeep.
 2. **Your human's Projects,** the ones they lead or are a member of. For each: did its Stage move? Is any issue in Needs a Sitting? That means your human is needed for a design. Then its issues updated since your last check.
 3. **Issues assigned to your human** that are still open, in any Project. It is their turn on each.
@@ -114,31 +116,37 @@ query ($me: ID!) {
   ] }) { nodes { name status { name } lead { displayName } url } }
 }
 
-# One Project's issues that changed since my last check, with their newest comments.
+# One Project's issues that changed since my last check: a list only.
 query ($project: String!, $since: DateTimeOrDuration!) {
   issues(first: 25, filter: { project: { name: { eq: $project } }, updatedAt: { gt: $since } }) {
-    nodes { identifier title state { name } url
-      comments(last: 5) { nodes { createdAt user { displayName } body } } }
+    nodes { identifier title state { name } assignee { displayName } updatedAt url }
   }
 }
 
-# My open issues, and my inbox.
-query ($since: DateTimeOrDuration!) {
-  issues(first: 25, filter: { assignee: { isMe: { eq: true } }, updatedAt: { gt: $since },
+# Everything open that is assigned to me, however long ago, and my inbox: lists only.
+query {
+  issues(first: 25, filter: { assignee: { isMe: { eq: true } },
     state: { type: { nin: ["completed", "canceled"] } } }) {
-    nodes { identifier title state { name } url }
+    nodes { identifier title state { name } updatedAt url }
   }
   notifications(first: 25) {
     nodes { type createdAt readAt
-      ... on IssueNotification { issue { identifier title } comment { body } } }
+      ... on IssueNotification { issue { identifier title } comment { url } } }
   }
 }
 
-# Comments that name me in plain text.
+# Comments that name me in plain text: a list only.
 query ($name: String!, $since: DateTimeOrDuration!) {
   comments(first: 25, filter: { body: { containsIgnoreCase: $name }, createdAt: { gt: $since } }) {
-    nodes { createdAt user { displayName } issue { identifier title } body }
+    nodes { createdAt user { displayName } issue { identifier title } url }
   }
+}
+
+# Then, only for an issue that needs opening: its description, and the comments since my last check.
+query ($id: String!, $since: DateTimeOrDuration!) {
+  issue(id: $id) { identifier title description
+    comments(first: 50, filter: { createdAt: { gt: $since } }) {
+      nodes { createdAt user { displayName } body } } }
 }
 ```
 
