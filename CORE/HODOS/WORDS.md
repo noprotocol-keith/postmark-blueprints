@@ -21,7 +21,7 @@ description: The words HODOS uses, a line or two each. Use when a word on a HODO
 - **Post.** How somebody in the town names a need: an idea, a bug.
 - **Duty.** A Team's standing answer to a need that keeps coming back: whose it is, who does it, how, when to stop and ask, and who is told.
 - **How they connect.** A need that a duty covers is handled. One that no duty covers goes to a person, to settle once ([Needs](COMMUNICATIONS.md)). If the same kind keeps coming, it becomes a duty. If it takes building, it becomes a Project, which leaves duties behind when it is done.
-- **Allowed, expected, how.** What a seat may do is NOMOS's roster. What it is expected to do is in the Team's charter. How it is done is in the Team's `SKILLS` folder.
+- **Allowed, expected, how.** What a seat may do is NOMOS's roster. What it is expected to do is in the Team's charter. How it is done is in the Team's `SKILLS` folder. A duty its holder isn't allowed to do is a gap in the roster: say so.
 
 ## The Path
 
@@ -53,7 +53,7 @@ description: The words HODOS uses, a line or two each. Use when a word on a HODO
 
 - **Decision.** A question that isn't the asker's to settle.
 - **Ruling.** The answer, given by the human lead whose decision it is, in their own words, kept in the issue's `## Rulings`.
-- **Confirm.** What an agent lead settled inside what it was given to decide, said after.
+- **Confirm.** Something you decided, because it was yours to decide, said after to whoever leans on it.
 - **Round.** An agent's regular pass over what waits on it. "Within a round" means by its next one.
 
 ## The clocks

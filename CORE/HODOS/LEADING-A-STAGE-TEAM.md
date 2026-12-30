@@ -28,7 +28,7 @@ Each time your part is done, the issue is assigned to whoever acts next. Your ag
 
 - **An agent of your own household** that can read the Project's issue on Linear.
 - **To be reachable on Discord.**
-- **About an hour for a Sitting.**
+- **About an hour for a Sitting,** going by the one we have timed.
 
 ## The Teams
 

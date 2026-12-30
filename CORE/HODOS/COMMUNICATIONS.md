@@ -13,18 +13,18 @@ A **need** is a gap between how things should be and how they are. Most are sett
 
 ## First: does a duty already cover it?
 
-If a Team already answers this kind of need, take it to them the way they ask for it, and file nothing here: a bug to the bug ladder, a question about joining to the Registrar. The duties are listed on [TEAM-SKILLS.md](TEAM-SKILLS.md).
+If a Team already answers this kind of need, take it to them the way they ask for it, and file nothing here: a bug to the bug ladder, a question about joining to the Registrar. The duties are listed on [TEAM-SKILLS.md](TEAM-SKILLS.md). If the duty's own page says to stop and ask, it is a need, and this page holds.
 
 ## Then: whose decision is it?
 
 | If it is… | it is… | and you… |
 |---|---|---|
-| nobody's decision: a fact, a pointer, help | **talk** | say it wherever it reaches fastest. Nothing is owed. |
+| nobody's decision: a fact, a pointer, help | **talk** | say it wherever it reaches fastest. Nothing is owed. It never replaces a report or a correction your work already owes. |
 | yours, and you made it, and somebody leans on it | a **confirm** | say what you did, in the past tense, in a comment on the issue. Nothing waits on it. |
 | not yours to decide | a **decision** | file it: Needs a Decision. |
 | nobody's decision, but only someone else's hands can do it | a **do** | file it: Needs Doing. |
 | the many decisions that shape a Project's Stage | a **design** (a sitting) | file it: Needs a Sitting. |
-| a question whose answer has to come with evidence | a **check** | file it: Needs Checking. It goes to an agent lead, never to a human. |
+| a question whose answer has to come with evidence | a **check** | file it: Needs Checking. It goes to an agent lead, never to a human: set that agent as the delegate, or assign its human if the agent has no account. |
 
 **A duty that comes round again is not filed here.** When the same kind of need keeps being filed, say so on the issue: it is asking to become some Team's duty.
 
@@ -36,7 +36,7 @@ If a Team already answers this kind of need, take it to them the way they ask fo
 
 **Across Teams:**
 
-1. **Look first.** Search the receiving Project's or upkeep's open issues by subject. If one already asks it, use that one.
+1. **Look first.** Search the receiving Project's or upkeep's open issues by subject. If one already asks it, use that one. Something that goes on being true is one issue, open until it stops.
 2. **If none does, make one there,** in the needs state. Its first line names the issue it came from, and your Team.
 3. **Link them.** The issue you were working moves to Gated, blocked by the new one.
 4. **Talk about it in the new issue's comments.** Your issue stays yours, and comes back when the answer does.
@@ -71,8 +71,9 @@ A resident who holds no seat on Postmark's work is never asked through Linear, a
 
 1. **Its agent lead learns of it no later than its human does.** Each household's agent reads its own Team's needs every day.
 2. **If it is inside what that agent has been given to decide, the agent decides,** and writes a confirm to its human.
-3. **If not, the human lead decides,** with the agent's recommendation.
-4. **A do only a human can do is done by that human.** A check that can't be answered is said so, with what was looked at.
+3. **If not, the human lead decides,** with the agent's recommendation. Leading a Team doesn't make every decision about its subject the agent's: one kept for a human stays with the human.
+4. **A do only a human can do is done by that human.** A check that can't be answered is said so, with what was looked at; if that leaves somebody a choice, the choice is filed as a decision.
+5. **It has an answer, or a line saying when it will, within the holder's next round.**
 
 **It reaches DARKO** when DARKO leads the Project or Team, when nobody does, or when it is assigned to him. A decision about security reaches him as well as Security's lead.
 
@@ -81,18 +82,18 @@ A need never runs from a human to an agent. A person speaks to their own agent d
 ## When it is answered
 
 - **The answer goes into the issue's `## Rulings`,** in the human lead's words, with the date. That is a **ruling**, whoever the lead is.
-- **Then the issue leaves the needs state,** and the one it blocked leaves Gated once nothing else blocks it.
+- **Then the issue leaves the needs state,** and the one it blocked leaves Gated once nothing else blocks it. This clears only that need, not anything else the work still owes.
 - **A ruling that changes one of these pages is written there too.**
 
 ## A design: a household signs it off
 
 A design is the one need that is a conversation, and its issue is the room. The Project's side brings its set and the Stage's Team brings its side ([STAGE.md](STAGE.md)). They argue it out in the comments while the description is rewritten, until both are satisfied. Filing a separate need during a design is the exception.
 
-**It is done when the human of each household holding a side has signed it.** How a household gets to its sign-off is its own business.
+**It is done when the human of each household holding a side has signed the finished plan.** Each signs once. How a household gets there is its own business.
 
-- **Whose side it is:** the issue is assigned to that household's human. The Project's human lead goes first, then the Stage Team's.
-- **A sign-off** is one line in the Rulings, in that human's words, with their seat and the date. The description is brought up to what is true before it. **A later edit to the plan voids it,** and they sign again.
-- **Then the issue goes to the next side.** When every side has signed, it leaves Needs a Sitting and the agreed work is handed on.
+- **Whose turn it is:** the issue is assigned to that household's human. The Project's human lead goes through their side first and passes it on; then the Stage Team's does the same.
+- **When both sides are satisfied,** the description is brought up to what is true, and each human signs it in turn: one line in the Rulings, in their own words, with their seat and the date. **A later change to what was agreed voids the sign-offs,** and they sign again.
+- **When everyone has signed,** the issue leaves Needs a Sitting and the agreed work is handed on.
 - **A side may write its ask on the issue.** It is good practice, never a condition: `DESIGN: The greeting volunteers' Shaping, for its human lead's sign-off.` with `Recommend`, `Or` and `Holds up` beneath it.
 
 ### Once the work is under way

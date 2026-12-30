@@ -18,6 +18,7 @@ Shaping decides what a Project is and how it becomes real. What is left vague he
 - **The Project's side** is its human lead, its agent lead and its members. The agent lead drafts, members may read it, and the human lead's review is the side's word.
 - **Core's side:** Wright Starforge reads the Project's set against the four Lenses and the texts, marks where it collides with something written, adds what it missed, and recommends. DARKO looks at what touches Core, where the two sides disagree, and what was left open. The rest stands as the Project's side wrote it.
 - **What Core adds is added.** It doesn't replace a shape a household made, unless something in it is risky or badly designed, and then Core says which.
+- **TELOS is the human leads' to say, in their own words.** So is anything heard from the town. NOMOS and LOGOS start from the agents' reading of what is written, which the humans correct.
 - **An agent's recommendation carries less here than at later Stages.** Its first work is to keep the talk moving, to write what the humans shape into the statement at once, and to say every place where two parts now disagree.
 - **When DARKO and Wright Starforge drive a Project themselves,** a Core Team member whose Team it touches may be asked to read it as the Stage's side.
 
@@ -32,7 +33,7 @@ Shaping decides what a Project is and how it becomes real. What is left vague he
 | 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, the closing list | |
 
 - **A later Step may send an earlier one back.** What a Step hands on is where the next begins, not a wall.
-- **A Lens with real work on the Project may have an issue of its own** beneath the Stage issue. One without is answered on the Stage issue, in a line or two.
+- **A Lens with real work on the Project may have an issue of its own** beneath the Stage issue, held by that Team's agent lead, or by Wright Starforge until there is one. A Lens without is answered on the Stage issue, in a line or two.
 - **The four together are the Project's brief.** Every later Stage starts by reading it.
 
 ## How deep to go
@@ -43,7 +44,7 @@ The lists below are written for the biggest Project there could be. Most need fa
 - **Each Step opens with a gate question, and a no has to be shown:** **cited** from a text or ruling that covers it, **derived** from what is written, or **asserted** plainly, which DARKO accepts or doesn't. A shown no can be one line.
 - **Once one Step finds a real change, expect depth from there on.**
 - **A question may be left out on purpose. A Step may not.**
-- **Four noes make it a Foundations Tier Project.** Core's part is then those four short answers, and the rest is still shaped in full.
+- **Four noes mean it isn't a Core Tier Project.** Core's part is then those four short answers, and the rest is still shaped in full.
 
 **Each Step looks at three groups, once for the person and once for their agent:** the **town** (any household, a newcomer, a meep); **Foundations** (whoever builds, runs or tests it); and the **Core Team**, with the founding household wherever Core is touched.
 
@@ -163,9 +164,11 @@ By the launch it is too late to start making what the follow-through needs. So t
 - **what has to exist before the launch** for that to work: a tool, a count, a guide, a named seat;
 - **what stays,** and the Team that keeps it, which has said yes.
 
+Each later Stage adds what it learns.
+
 ## One Project, or a new one
 
-- **A Project is never split.** When a Sitting finds work that needs its own proof or its own launch, a new Project is made, and it says which Project it was made from. Any Stage's Sitting may make one.
+- **A Project is never split.** When a Sitting finds work that needs its own proof or its own launch, a new Project is made, and it says which Project it was made from. Any Stage's Sitting may make one, and it cites whatever its parent's Shaping already answered. Work that launches with the Project and shares its proof stays inside it.
 - **Several ideas may be picked up into one Shaping.** Each points at the Project, and each author is told.
 - **A Project waits, before it is Complete, only for the Projects made from it that its proof names.**
 - **A household's own project isn't shaped.** What is shaped is a version of it built into Postmark itself.

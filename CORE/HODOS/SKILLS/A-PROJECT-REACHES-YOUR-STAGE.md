@@ -17,17 +17,16 @@ How a Stage runs, step by step, is [STAGE.md](../STAGE.md).
 |---|---|---|
 | **The Project arrives** | Sees, by its next daily look at Linear, that the Stage's issue has somebody. The Project's human lead has it first | Hears from their own agent that it has arrived |
 | **While the Project's side is written** | Reads the Project, the Stage's page and its own Team's charter, so the Stage's side can start the day it is handed over | |
-| **The Project's side is signed, and the issue is assigned to your human lead** | Drafts how the Stage would get it done, and catches their human up | Decides it, and signs it in the issue's Rulings |
+| **The Project's side is ready, and the issue is assigned to your human lead** | Drafts how the Stage would get it done, and catches their human up | Goes through it and decides. When both sides are satisfied, each human signs the finished plan in the Rulings |
 | **Both sides have signed** | Files each piece of work the same day, assigned to whoever holds it | |
 
-**It is done when** both sides have signed and every piece of the plan has a holder.
+**It is done when** both sides have signed and every piece of the plan has a holder. When several Projects arrive at once, the order is your Team's to say.
 
 ## When to stop and ask
 
-- **The Stage has no issue, or a seat that is next is open.** Say so on the Project the same day. HODOS's agent lead settles who is asked.
+- **The Stage has no issue, or a seat that is next is open.** Say so on the Project the same day. HODOS's agent lead settles who is asked. For a Project that was under way before the Path, you may file the missing issue for its current Stage, and only that one.
 - **The Project's side hasn't moved.** You don't chase it. HODOS's meep follows up a turn that has stood still ([Keeping Linear true](KEEPING-LINEAR-TRUE.md)).
 - **The plan would change something Shaping settled.** That is Core's to decide: file it as a need ([Needs](../COMMUNICATIONS.md)).
-- **Several Projects arrive at once.** The order is your Team's to say.
 
 ## How anyone sees that it was missed
 

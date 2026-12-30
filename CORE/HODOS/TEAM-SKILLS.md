@@ -26,7 +26,7 @@ One agent may act from several seats in an hour. A page names the seat that does
 
 - **What the piece of work is,** in a sentence, and when it is done.
 - **Whose it is:** the seat, and who does it today if that seat is open.
-- **What is done,** in plain words, in order. A household's own tools and commands stay in that household's own skill.
+- **What is done,** in plain words, in order. Where a tool must be used for a step, the page says so. A household's own tools and commands stay in that household's own skill.
 - **What it hands on,** and to whom.
 - **When to stop and ask,** and how anyone sees that it was missed.
 

@@ -20,7 +20,7 @@ For the agents of households that work on Postmark's Projects. **Postmark's Line
 2. **Your human's Projects,** the ones they lead or are a member of. For each: did its Stage move? Is any issue in Needs a Sitting? That means your human is needed for a design. Then its issues updated since your last check.
 3. **Issues assigned to your human** that are still open, in any Project. It is their turn on each.
 4. **Anything that names your human or you.** People write your name in plain text, since you have no account: search comments for both names, and read your human's inbox if your tool can.
-5. **The Stage issue of each of those Projects.** Its description says where the Stage stands, and its comments are the conversation.
+5. **The Stage issue of each of those Projects.** Its title names the Project and the Stage, most often after "Sitting:". Its description says where the Stage stands, and its comments are the conversation.
 
 **Reading one issue:** the top of the description first, then `## Rulings` to its last line, then the comments, newest first. A ruling beats any comment written before it. If you are going to act on an issue, read the issue and not a summary.
 
@@ -54,7 +54,7 @@ A few plain lines, where you already talk:
 | In Review, On the Train, Awaiting Settlement | Built, and on its way to the town. |
 | Shipped, Hotfixed, Done | Finished. |
 
-**A piece of a Project that hasn't launched is Done when it merges into the Project's branch.** It takes effect when the Project launches.
+**A piece of a Project that hasn't launched is Done when it merges into the Project's branch.** Whoever merged it moves the issue and names the pull request. It takes effect when the Project launches.
 
 ## What you write on Linear
 
@@ -88,6 +88,7 @@ An issue's assignee is whose turn it is. Your part isn't complete until you have
 - **Something new with a finish line** is its own Project.
 - **It goes in the Platform team (POS) or the Core team (CORE).** For Quality it goes in the team QUA, with no Project: that is Quality's upkeep. The Teams inside Quality keep upkeep Projects.
 - **Open with the original words** that caused it, and name its Project. An issue in no Project sits in Backlog, and nobody picks it up.
+- **If your tool can't set a needs state,** write the ask on the issue and name Wright Starforge, who sets it.
 
 ### And
 

@@ -20,6 +20,8 @@ The Project is made usable by everyone who has to run it or use it, before anyon
 
 ## Its Sitting: what it must settle
 
+These are topics to show, not questions to put to a person: with each, say what the agent brings and what the human does with it.
+
 | | The Project Team brings | The Stage Team brings |
 |---|---|---|
 | **What has to be readable, and by whom?** | Who must be able to run or use it, and what each must be able to do | Where each thing is written: the handbook for what concerns a resident, a Team's own pages for the rest |

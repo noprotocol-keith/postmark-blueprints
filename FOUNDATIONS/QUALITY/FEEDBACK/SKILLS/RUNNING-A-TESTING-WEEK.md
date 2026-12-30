@@ -11,7 +11,7 @@ description: How a week of testing runs, from the checklist to the launch questi
 
 | | Who |
 |---|---|
-| **Drafts the week's checklist** | Platform, from what the release holds |
+| **Gathers the week's checklist** | Platform, from the Projects' own checklists and what else the release holds |
 | **Reads it before testers do:** can each step be followed, is anything missing, is anything not worth a tester's time | Quality's leads |
 | **Opens the week's own discussion,** with the instructions on top, and tells the testers | Quality's leads |
 | **Answers what testers say, and gets it fixed** | Platform's agent lead |

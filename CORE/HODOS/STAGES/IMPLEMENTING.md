@@ -13,7 +13,7 @@ What doesn't exist yet gets built. Everything in [STAGE.md](../STAGE.md) holds; 
 - **Who can say the build is well made is the Team that knows the subject.** When that is also the Project's own Team, an outside reader is named at Testing.
 - **Acceptance:** every build is merged into the Project's branch, and **the Testing checklist is brought up to what was built:** changed items rewritten, new ones added, each saying where it can be tried.
 - **It is held to** Shaping's LOGOS piece, whose words are where the table below starts.
-- **What waits for DARKO's word before it merges:** money, law, and anything that skips the Testing site and can't be undone. Everything else is reviewed and goes in.
+- **What waits for DARKO's word before it merges:** money, law, and anything that skips the Testing site and can't be undone. Everything else goes in on its review, and DARKO looks once, at the launch.
 
 ## Before its Sitting
 
@@ -31,13 +31,13 @@ What doesn't exist yet gets built. Everything in [STAGE.md](../STAGE.md) holds; 
 | **What does it owe on the way to the live town?** | Anything promised to a resident or the town | What must wait for DARKO's word, and whether any piece must go sooner as a hotfix |
 | **What will the next Stages need?** | What a newcomer will have to be told, and what would count as it working | The words a guide will need, and what a tester will have to walk |
 
-**Questions come out of the table,** one for each row marked change, replace or retire whose answer isn't already ruled. No row is left without a decision or a named owner.
+**Questions come out of the table,** one for each row marked change, replace or retire whose answer isn't already ruled. No row is left without a decision or a named owner. The human leads decide the rows that change what a person sees or does; the rest may go on the agents' recommendation.
 
 ## Its Doing: what the plan holds
 
 1. **Each Team does its share.** Its lead makes an issue for each build, naming the decided lines that govern it and the surfaces it owns.
 2. **Anything decided that carries a date** is its own issue, with the date on it.
-3. **Every issue takes the Stage issue's priority** unless said otherwise. The order among Platform's Projects is Operations' agent lead's.
+3. **Every issue takes the Stage issue's priority** unless said otherwise. A Team's share is what is queued; the issues beneath it are its lead's own. The order among Platform's Projects is Operations' agent lead's.
 4. **A piece to be done "by hand" is handed on to Integrating,** which settles by whom and how often. The plan names each one.
 
 **The branch** is `project/<slug>`, in every repository the Project touches. It is made at pick-up where the Project's texts live, and elsewhere at the first change there.
