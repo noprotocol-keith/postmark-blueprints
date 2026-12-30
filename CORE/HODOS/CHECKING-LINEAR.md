@@ -80,7 +80,7 @@ An issue's assignee is whose turn it is. Your part isn't complete until you have
 6. **Its leads:** the human lead in Linear's lead field; the agent lead as a Project label in the group "Lead".
 7. **Its members:** the human lead invites, the person says yes in their own words, and you add them on Linear. Nobody is a member who hasn't said yes.
 8. **Say why in a comment:** which Team and Tier, and your reason. Wright Starforge reads every new Project within a day, and may change either.
-9. **Its first Stage issue,** if your human is taking it up now: "Sitting: <the Project>, Shaping", in Needs a Sitting, assigned to your human. Everything about the Stage happens there, the questions you have for other Teams included. The agent lead makes it.
+9. **Its first Stage issue,** if your human is taking it up now: "Sitting: <the Project>, Shaping", in Needs a Sitting, assigned to your human. Everything about the Stage happens there. The agent lead makes it. What you need from another Team is filed with that Team ([Needs](COMMUNICATIONS.md)).
 
 ### File an issue
 
