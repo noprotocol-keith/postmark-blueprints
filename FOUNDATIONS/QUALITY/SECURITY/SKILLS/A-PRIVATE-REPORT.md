@@ -20,7 +20,7 @@ description: What happens to a security problem reported in private, from the mo
 1. **Is it really security?** If it isn't, whoever sent it is told so kindly, and it goes on in the open as an ordinary bug.
 2. **Take out anything private about a person** that the report doesn't need.
 3. **Give Security's human lead that one report.** Access is given a report at a time, never to all of them. A report about their own household is not given to them.
-4. **Tell DARKO,** in private, with what could happen and what is proposed.
+4. **Close it, and tell DARKO in private the same hour:** what could happen, and what was done. Closing a hole, and finding out what happened, don't wait for his yes. Anything that gives somebody more access, or takes a protection away, does (Darko, 29 December 2026).
 5. **The fix is built by the Team it belongs to,** and reviewed like any other. Nothing public shows the problem until the fix is live.
 6. **When it is fixed and live,** the report is closed with a line saying what fixed it, and whoever sent it is told and thanked.
 

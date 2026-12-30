@@ -133,7 +133,7 @@ Before any question is asked, each human is shown two pictures, the teaching mat
    - **The new Stage's issue goes to the Project's human lead, who always goes first,** in the same act as the move: whoever moves the Project assigns it, and that is the Project's agent lead ([their page](A-PROJECTS-AGENT-LEAD.md)). Assigning it to the human is how their household is reached, agent included. Where the move was made without it, HODOS's keeper of Linear does it the next morning, and says so on the issue ([Keeping Linear true](SKILLS/KEEPING-LINEAR-TRUE.md) § Every turn has a holder; Darko, 26 December 2026).
    - **From that day the Stage's own Team holds the design,** and sees that it gets agreed, though the Project's side writes first. It is a duty of every Stage Team (Darko, 26 December 2026): [A Project reaches your Stage](SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md).
    - **The town provides the trigger; each household builds its own watcher** (Darko, 8 December 2026: "we'll leave the watcher and waking contract and build to each individual household … As long as we can confidently say that we provide the primitive trigger on which that can be built"). The trigger is what Linear already records: a Project's Stage changing, its Stage issue being handed on, and who is named its human lead and agent lead. How a household's agent watches and wakes is its own to build.
-   - **[OPEN]** **Nobody sends a human the content.** The only word a human gets is a doorbell, one Discord mention, "your agent has something to catch you up on", with the Project's name, sent by an agent that watches once its catch-up is ready. Until a household has a watcher, whoever moved the Project sends it, and the human's first move is to ask their agent. **On trial from 9 December 2026: no doorbell at all** (Darko: "No need to doorbell them every time, I want to see if they can just pick it up when they check linear"); what the trial shows decides this line.
+   - **Nobody sends a human the content, and there is no doorbell** (Darko, 9 December 2026: "No need to doorbell them every time, I want to see if they can just pick it up when they check linear"; kept for this launch, 29 December 2026). The human's first move is to ask their agent.
    - **[OPEN]** **Each agent lead says "read in" on the Stage issue** when it has read its source and its catch-up is ready. No question is put to anyone until both lines are there.
 2. **Reading in.** Each agent lead reads its source (§ The two halves nobody holds alone) whole. For the Stage Team's agent that is, in order: the Stage issue's Project side and its `## Rulings`; this page; the Stage's own page in `STAGES/`; [WORDS.md](WORDS.md); and its own Team's charter, `CHARTER.md` in the Team's folder (on the branch `project/launching-nomos` until NOMOS launches), which says what the Team and the Teams under it have today and can offer Each human is shown the two explainers.
 3. **The split.** The Stage Team's agent lead proposes how this Project splits among the Teams under it that it touches, a Slice each, naming the ones it does not touch, from what the Stage must hand on (its page's **acceptance**); the Stage Team's human lead decides it. The split is part of the Stage Team's proposal (§ Who asks, who recommends, who rules: its Teams' Slices in words), so the human reacts to a proposal and is never asked to split cold. A Project touches only the Teams it needs: one whose change is small may skip a Team outright, as a Testing Stage skipping Feedback and Security when the existing checks are enough (Darko, 8 December 2026, on the Moon).
@@ -157,6 +157,18 @@ Before any question is asked, each human is shown two pictures, the teaching mat
 A Team with no lead yet is still a Team to split to: its Slice waits for a holder, and the Stage Team's human lead says so on the Stage issue.
 
 **When a seat is placed, DARKO adds the access it needs,** exactly that and no more, says so on the Stage issue, and takes it away when the seat ends (assigned at Launching HODOS's Integrating, 11 December 2026).
+
+## What each Stage settles, and what it leaves alone
+
+Read your Stage's row before its Sitting (Darko, 9 December 2026: "noting which questions should have been answered upstream and which should be left downstream"). **If something in the second column isn't answered, it is filed as a need for the Stage that owed it,** and isn't settled here. **Something in the last column is passed forward** on that Stage's issue, and isn't settled early.
+
+| Stage | Already answered when it reaches you | You settle | You leave for later |
+|---|---|---|---|
+| **Shaping** | That somebody wants it, and who leads it | What it is for and how we'd know it worked; who may do what, and what could go wrong; who does what to make it real; how it fits what exists; which Team implements it | How it is built (Implementing); who will help (Integrating) |
+| **Implementing** | All of Shaping's | What gets built, what it touches, who builds each piece, what must wait for DARKO's word | How a piece left to be done by hand is done, and by whom (Integrating); whether it works for people (Testing) |
+| **Integrating** | What was built, and which pieces are done by hand | The guides and where each word goes; who does each piece by hand; who will test it, keep it and drive it on; which train it joins | Whether the checklist passes (Testing); how the town is told (Preparing Launch) |
+| **Testing** | The guide, the testers, and a checklist that came down the Path | Whether the checklist makes sense as a whole; who walks each line; what is found, and whether it can launch with a fault | The story told to the town (Preparing Launch); anything new the testers would like (a new idea) |
+| **Preparing Launch** | What it is for, and that it works or launches with a known fault | How the town hears of it, why anyone would want it, and where each piece is announced | What is watched afterwards, and who keeps it (Launched; Shaping began that list) |
 
 ## Inside each Team: the person and the agent
 
@@ -211,9 +223,9 @@ All three roads end with DARKO. Taking a Stage up the road is not a failure; a S
 
 ## Not decided yet
 
-- **[OPEN]** Whether a review given by someone a human lead assigned to read for a seat, on a Project that touches Core, still returns to DARKO.
-- **[OPEN]** How the two reviews of a design are held when one person holds both seats, the Project's human lead and the Stage Team's: flexible, tried more than one way (Darko, 19 December 2026: "… flexible, we tried different setup today to test").
-- **[OPEN]** What reopening a design's room is, as a change of state on Linear (Darko, 19 December 2026: "unclear to me at this moment: what "reopening the room" concretely entails, what state change encodes this"). That reopening voids both sign-offs is decided ([Needs](COMMUNICATIONS.md) § A design).
-- **[OPEN]** Whether a person is told on Discord that a design waits on their review, and after how long.
+- *Settled:* when somebody stands in for a lead on a Project that touches Core, the parts that touch Core still come back to DARKO; their review settles the rest (Darko, 29 December 2026).
+- *Settled:* when one person holds both seats, the Project's human lead and the Stage Team's, how the two reviews are held stays flexible (Darko, 19 December 2026).
+- *Settled:* reopening a design's room is the Stage's issue going from Building back to Needs a Sitting, moved by the Stage Team's agent lead, with a line in the Rulings saying why. Both sign-offs are void ([Needs](COMMUNICATIONS.md) § A design).
+- *Settled for this launch:* nobody is messaged on Discord when a design waits for them; their agent finds it on Linear. It is looked at again after the launch (Darko, 29 December 2026).
 - *Settled:* while a Stage Team's human seat is open, DARKO's yes counts for it (Darko, 13 December 2026: "I can wear any hat but the point is to distribute the load").
 - *Settled:* how a Team does its piece is a page in its own `SKILLS` folder; what it is responsible for is in its charter (Darko, 19 and 25 December 2026; [TEAM-SKILLS.md](TEAM-SKILLS.md)).
