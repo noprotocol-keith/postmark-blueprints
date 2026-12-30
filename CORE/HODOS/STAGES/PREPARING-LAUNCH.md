@@ -1,24 +1,21 @@
 ---
 name: preparing-launch
-description: The Preparing Launch Stage, whatever the Project. Outreach gives the new thing its story, so its launch is an invitation and not only a notice, and the train launches. A first cut; its Sitting and Doing are not written yet. Read STAGE.md first.
+description: The Preparing Launch Stage. Outreach gives the new thing its story, so its launch is an invitation and not only a notice, and the train launches. Read STAGE.md first.
 ---
-
-> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. A first cut, from what is ruled so far. Lines marked **[OPEN]** are not decided.
 
 # Preparing Launch
 
-**Outreach's leads start here:** [A Project reaches your Stage](../SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md) says what to do first.
+The new thing gets its story: what it is, what it is for, why anyone would want it, and how to take part. Everything in [STAGE.md](../STAGE.md) holds; this page adds what is Preparing Launch's own.
 
-Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Preparing Launch's own.
+**Outreach's leads start here:** [A Project reaches your Stage](../SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md).
 
-- **What it is for.** The new thing is given its story, so that "not only does everyone know that it exists, but like everyone knows what it's for and like why it's cool and why you would want to like … participate" (Darko, 6 December 2026). The story is begun when the Project's train opens and finished here.
-- **Its work starts the day Testing opens** (Darko, 26 December 2026), so telling the town has a week. The Stage's issue goes to the Project's human lead that day, as at every Stage, then to Outreach's. What Testing changes is brought into the story as it happens. A Project taken out of its train keeps what was written for the next one.
-- **The Stage Team is Outreach, and the split is by its Teams:**
-  - **The Town's Voice:** what goes out in Postmark's name. DARKO reads the big announcements first (Darko, 22 December 2026).
+- **Its work starts the day Testing opens,** so there is a week to tell it. The issue goes to the Project's human lead that day, then to Outreach's. What Testing changes is brought into the story as it happens. A Project taken out of its train keeps what was written for the next one.
+- **The split:**
+  - **The Town's Voice:** what goes out in Postmark's name. DARKO reads the big announcements first.
   - **Word of Mouth:** households telling it in their own words, which needs no one's yes.
   - **Other Towns:** telling it beyond the town.
   - **Welcome:** greeting whoever it brings.
-- **What it is held to:** the purpose and the proof from Shaping's TELOS Step ([SHAPING.md](SHAPING.md)): what the town must be seen to do for the Project to have worked, and where it sits in Postmark's story. Outreach "is what helps ensure that those acceptance criteria get met" (Darko, 8 December 2026).
-- **Acceptance** (what Preparing Launch hands on): the story is told, every piece the Launched Stage issue says the launch carries is live and announced where it says, and the train launches ([CLOCKS.md](../CLOCKS.md)). What makes a launch's pieces visible "should have been a part of the launch itself, not an afterthought" (Darko, 13 December 2026).
+- **It is held to** the purpose and the proof from Shaping's TELOS piece.
+- **Acceptance:** the story is told, every piece the Post-Launch issue says the launch carries is live and announced where it says, and the train launches ([CLOCKS.md](../CLOCKS.md)).
 
-**Its Sitting's questions and its Doing** are Outreach's to propose when its own launch Project is shaped (Darko, 10 December 2026); until then this Stage runs as [STAGE.md](../STAGE.md)'s default, a Sitting and a Doing. What follows the launch is [INDEX.md](INDEX.md) § Launched, until Complete.
+What follows the launch is [Launched, until Complete](INDEX.md).

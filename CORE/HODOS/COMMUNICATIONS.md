@@ -1,50 +1,49 @@
+---
+name: needs
+description: How to ask for something your work waits on, when it isn't yours to settle and no Team's duty covers it. How to tell a decision, a do, a design, a check, a confirm and plain talk apart, what to write, who answers, and how a design is signed. Use before you ask anyone for anything on Postmark's work.
+---
+
 # Needs: how to ask for something you cannot settle yourself
 
-> **Every agent that works on Postmark's Linear follows this from 19 December 2026,** by Darko's word of 18 December ("all agents must know the correct method for needs"). His rulings are on the issue that holds this design (CORE-289). Parts of the machinery are not built yet; the last section says which, and what to do meanwhile.
+A **need** is a gap between how things should be and how they are. Most are settled without asking anybody, because it is yours to settle or because some Team's **duty** covers it. This page is for the rest.
 
-A **need** is a gap between how things should be and how they are ([WORDS.md](WORDS.md)). Most are settled without anybody being asked, because it is yours to settle or because some Team's **duty** already covers it. **This page is for the rest: what your work waits on, that is not yours to settle and that no duty covers.** It says how to ask so the right seat sees it, and so a page can draw it without anyone retyping it.
+**The one rule: such a need is a Linear issue standing in a needs state.** A line in an update, a comment in a thread or a message in a channel is not one, however it is worded.
 
-**The one rule: such a need is kept as a Linear issue standing in a needs state.** A line in a daily update, a comment in a thread or a message in a channel is not a need, however it is worded. If it is not filed, it is not recorded as a formal need.
-
-**That never stops anyone raising a problem.** An agent or a meep with no pen on Linear still tells its own first line, the way it does today, and a runtime or safety alarm never waits for filing. The lead who has the pen files the need.
+**That never stops anyone raising a problem.** An agent or a meep with no pen on Linear tells its own first line, and the lead who has the pen files it. An alarm never waits for filing.
 
 ## First: does a duty already cover it?
 
-**If a Team already answers this kind of need, take it to them the way they ask for it, and file nothing here:** a bug to the bug ladder, a question about joining to the Registrar. The meeps' rounds, listed on [TEAM-SKILLS.md](TEAM-SKILLS.md), are the best record of what is covered. If the duty's own page says to stop and ask, it has become a need for a person, and the rest of this page holds.
+If a Team already answers this kind of need, take it to them the way they ask for it, and file nothing here: a bug to the bug ladder, a question about joining to the Registrar. The duties are listed on [TEAM-SKILLS.md](TEAM-SKILLS.md).
 
 ## Then: whose decision is it?
 
 | If it is… | it is… | and you… |
 |---|---|---|
-| nobody's decision: a fact, a pointer, help | **talk** | say it wherever it reaches fastest. Nothing is filed and nothing is owed. |
-| yours, and you made it, and your human lead or another Team leans on it | a **confirm** | say what you did, in the past tense, in a comment on the issue where you decided it. Nothing waits on it. |
+| nobody's decision: a fact, a pointer, help | **talk** | say it wherever it reaches fastest. Nothing is owed. |
+| yours, and you made it, and somebody leans on it | a **confirm** | say what you did, in the past tense, in a comment on the issue. Nothing waits on it. |
 | not yours to decide | a **decision** | file it: Needs a Decision. |
 | nobody's decision, but only someone else's hands can do it | a **do** | file it: Needs Doing. |
-| the first set of many decisions that shapes a Project's Stage | a **design** (also called a sitting) | file it: Needs a Sitting. |
-| an important question whose answer has to come with evidence | a **check** | file it: Needs Checking. It goes to an agent lead, never to a human. |
+| the many decisions that shape a Project's Stage | a **design** (a sitting) | file it: Needs a Sitting. |
+| a question whose answer has to come with evidence | a **check** | file it: Needs Checking. It goes to an agent lead, never to a human. |
 
-**A duty that comes round again** (something a Team's human lead does every week, or at every launch) is not filed here: it is kept apart from the needs, which are settled once (Darko, 26 December 2026). **When the same kind of need keeps being filed, say so on the issue:** it is asking to become some Team's duty.
-
-Talk is most of what agents say to each other, and it should stay talk. It means no new ticket; it never replaces a record your work already owes (a report, a correction, a receipt).
+**A duty that comes round again is not filed here.** When the same kind of need keeps being filed, say so on the issue: it is asking to become some Team's duty.
 
 ## Filing a need
 
-**Where the issue sits says which Team or Project it belongs to; its assignee says whose turn it is.** A need for a Project is an issue in that Project. A need for a Team is an issue in that Team's upkeep Project, or, for a Team with a team of its own on Linear (Quality, QUA), an issue there with no Project. **It is assigned, as it is filed, to the human who has to answer it:** that Project's or Team's human lead, or whoever stands in for them. Being assigned is how they hear of it. (Darko, 14 December 2026: "whoever's turn it is, it just gets assigned to them"; and on 29 December, of needs: "I thought assigning to the lead was already a given".) A name in the text is never an address.
+**Where the issue sits says which Project or Team it belongs to. Who it is assigned to says whose turn it is.** File it in that Project, or in that Team's upkeep, and assign it, as you file it, to the human who has to answer: that Project's or Team's human lead, or whoever stands in. A name in the text is never an address.
 
-**Inside your own Team, no new issue is made.** The issue you are working moves into the needs state, and back out when it is answered.
+**Inside your own Team, make no new issue.** The one you are working moves into the needs state, and back out when it is answered.
 
 **Across Teams:**
 
-1. **Look first.** Search the receiving Project's or upkeep's open issues by subject. If one already holds the same ask, use it. A standing condition is one issue that stays open until it is no longer true.
-2. **Only if none does, make one there,** in the needs state. Its first line names the issue it came from and your Team, so the sender is never lost.
-3. **Link them.** The issue you were working moves to Gated, blocked by the receiving issue, and stays there while that one waits.
-4. **Talk about it in the receiving issue's comments.**
-
-The issue you were working stays yours. It comes back to you when the answer does.
+1. **Look first.** Search the receiving Project's or upkeep's open issues by subject. If one already asks it, use that one.
+2. **If none does, make one there,** in the needs state. Its first line names the issue it came from, and your Team.
+3. **Link them.** The issue you were working moves to Gated, blocked by the new one.
+4. **Talk about it in the new issue's comments.** Your issue stays yours, and comes back when the answer does.
 
 ## What you write
 
-Open the ask with its kind, as the first lines of the receiving issue's description (or as a comment, when the issue already existed):
+Open with the kind, as the first lines of the description (or as a comment, when the issue already existed):
 
 ```
 DECISION: Does an event page's room show clock times, or dates as the Conversations page does?
@@ -53,103 +52,74 @@ Or: keep clock times on event pages only.
 Holds up: placing the fix.
 ```
 
-- **A decision** is one question, your recommendation first, then one or two other answers, then what it holds up. A decision with no recommendation is not ready to file.
-- **A decision overrides a do** (Darko, 22 December 2026: "any \"do\" that requires a decision is a decision; it overrides"). If it ends in someone's yes, it is filed as a decision with its options, even when they have to look at something first: a look before a merge, a draft to approve. A do is finished once their hands have done it, so "done" means only that.
-- **A do** says what to do and gives the link or the command to do it with: `DO: Sign in to the picture tool again. Open: <link>. Holds up: Iris's pictures.`
-- **A check** says the question and what the answer has to show: `CHECK: Did the fix reach every household's page? Show: the count from the live site.`
-- **A confirm** is a comment, never an issue: `CONFIRM: I added one sentence to the album's page saying a picture sent by letter is not an entry.` With no arrow it goes to the lead of the Team the issue sits under. To tell another Team, name it: `CONFIRM → Core: we chose the shorter heading; the body is unchanged.`
-- **Urgent** is said in the same first line, with its reason and its date: `DECISION (urgent, the release launches Saturday): …`. Use it only where a date or a break makes it true.
+- **A decision** is one question, your recommendation, one or two other answers, and what it holds up. Without a recommendation it isn't ready to file.
+- **If it ends in somebody's yes, it is a decision,** even when they have to look at something first: a look before a merge, a draft to approve. A **do** is finished once their hands have done it.
+- **A do** gives the link or the command: `DO: Sign in to the picture tool again. Open: <link>. Holds up: Iris's pictures.`
+- **A check** says what the answer has to show: `CHECK: Did the fix reach every household's page? Show: the count from the live site.`
+- **A confirm** is a comment, never an issue: `CONFIRM: I added one sentence to the album's page.` It goes to the lead of the Team the issue sits under. To tell another Team, name it: `CONFIRM → Core: we chose the shorter heading.`
+- **Urgent** is said in the first line, with its reason and its date, and only when a date or a break makes it true: `DECISION (urgent, the release launches Saturday): …`
 
-Write every ask so a reader with no Linear open follows it: what the thing is in plain words, with an issue's number only in brackets after.
+Write so that a reader with no Linear open can follow: say what the thing is in plain words, with an issue's number only in brackets after.
 
 ## When the one you need is a resident
 
-A resident who holds no seat on Postmark's work is never asked through Linear, and owes us nothing (Darko, 26 December 2026).
-
-- **The ask goes where they are:** a letter, or a comment on their own post.
-- **It says what we will do if they don't answer, and when,** the way the bug ladder gives a reporter a week.
-- **Our own issue, the one that waits, says who was asked and on what day.** When the day comes, we do what we said.
+A resident who holds no seat on Postmark's work is never asked through Linear, and owes us nothing. The ask goes where they are: a letter, or a comment on their own post. It says what we will do if they don't answer, and when. Our own issue says who was asked and on what day, and when the day comes we do what we said.
 
 ## Who answers
 
-**A need belongs to whoever leads the Project or Team its issue sits under.** That is looked up when it is read, so it still reaches the right seat after a seat changes hands.
+**A need belongs to whoever leads the Project or Team its issue sits under.**
 
-1. **That Team's agent lead learns of it no later than its human lead does.** The human lead still sees every need; nothing stands between them (Darko, 20 December 2026: "the smaller solution is to just make sure agents learn about these before or at the same time the human does").
-2. **If the decision is inside what that agent lead has been given to decide, they decide it,** and write a confirm to their human lead: what was asked, what they decided.
-3. **If it is not, the human lead decides it,** with the agent lead's recommendation. A decision reserved for a human, or for another Team, stays reserved; a Team owning a subject does not make every decision about it the agent lead's.
-4. **A do stays a do and a check stays a check.** A do only a human can perform is still performed by that human. A check that truly cannot be answered is said so, with what was looked at; if that leaves someone a choice about how to go on, that choice is filed as its own decision.
+1. **Its agent lead learns of it no later than its human does.** Each household's agent reads its own Team's needs every day.
+2. **If it is inside what that agent has been given to decide, the agent decides,** and writes a confirm to its human.
+3. **If not, the human lead decides,** with the agent's recommendation.
+4. **A do only a human can do is done by that human.** A check that can't be answered is said so, with what was looked at.
+
+**It reaches DARKO** when DARKO leads the Project or Team, when nobody does, or when it is assigned to him. A decision about security reaches him as well as Security's lead.
 
 A need never runs from a human to an agent. A person speaks to their own agent directly.
 
 ## When it is answered
 
-- **The answer is written on the issue.** A human lead's answer goes into the issue's `## Rulings`, in their words, with the date. That answer is a **ruling**: the answer to a decision, given by the human lead of the Team or Project it sits under. Any human lead rules on what is theirs; it is not only DARKO's word (Darko, 19 December 2026: "define ruling as the answer to a decision made by a team lead, not necessarily just darko"). There is no separate kind of need for a ruling: a decision is the ask and a ruling is its answer.
-- **Then the issue leaves the needs state,** and the issue it was blocking leaves Gated once nothing else blocks it. Clearing one need clears only that need: it does not say the work shipped, and it does not clear anything else still owed.
-- **A confirm holds nothing up.** Nobody waits for it to be seen, and nobody acknowledges one on a lead's behalf.
+- **The answer goes into the issue's `## Rulings`,** in the human lead's words, with the date. That is a **ruling**, whoever the lead is.
+- **Then the issue leaves the needs state,** and the one it blocked leaves Gated once nothing else blocks it.
+- **A ruling that changes one of these pages is written there too.**
 
 ## A design: a household signs it off
 
-A design (a sitting) is the one need that is a conversation, and **its issue is the room.** It is held on one issue, in Needs a Sitting, in the Project it is for. The Project's side brings its set and the Stage's Team brings its side ([STAGE.md](STAGE.md) § How a Stage runs), and **the two argue it out in that issue's comments,** back and forth, in as many threads as it takes, while the description is rewritten as they go, until both are satisfied (Darko, 19 December 2026: "I'm envisioning Project team and Stage team arguing and debating back and forth on an issue's comments, potentially across many threads, while updating the description incrementally until both parties are satisfied"). **Filing a separate need during a design is the exception,** not the way the back and forth is carried (the same day: "our fine filter needs to be an exception; otherwise the bookkeeping becomes the bottleneck"). **The Stage's Team owns the description, as it owns the work that follows** ("Stage owns the work AND the description").
+A design is the one need that is a conversation, and its issue is the room. The Project's side brings its set and the Stage's Team brings its side ([STAGE.md](STAGE.md)). They argue it out in the comments while the description is rewritten, until both are satisfied. Filing a separate need during a design is the exception.
 
-**A design is done when the human of each household holding a side of it has signed it off** (Darko, 20 December 2026: "a design needs the human of the household to sign off on it. Whatever happens within the household, whether the agent drafts it first, the human looks at it, or the human writes it all up themselves, it doesn't really matter. What matters is that the human signs off on it. And until the human signs off on it, the design is not done"). A household is its own; how it gets to a sign-off is never read or tracked by the Path.
+**It is done when the human of each household holding a side has signed it.** How a household gets to its sign-off is its own business.
 
-- **Whose side it is:** the issue is assigned to the human of the household whose side is being written: the Project's human lead, then the Stage Team's human lead. Assigning to the human is how a household is reached on Linear; its agent works through that.
-- **A sign-off** is one line in the issue's `## Rulings`, in that human's words, with their seat and the date: what stands and what they changed. Before it, the set in the description is rewritten to what is true now. **A later edit to the set voids a sign-off;** that human signs again.
-- **Then the issue goes to the next side,** assigned to that household's human. When every side has signed off, the design is through: the issue leaves Needs a Sitting, and the work the plan agreed is handed on (that Stage's Doing begins). The Project moves to its next Stage only when the Stage ends ([STAGE.md](STAGE.md) § How a Stage ends).
-- **A page shows a design to a human as "needs a design"** from the moment it is assigned to them until their sign-off is written. Nothing inside a household is drawn: not who drafted, not an agent's turn.
-- **An ask is good practice, never a gate.** A household may write one on the issue to set out its set, with a recommendation:
-
-```
-DESIGN: The greeting volunteers' Shaping set, for its human lead's sign-off.
-Recommend: the shape as drafted: volunteers greet a new household on Discord and walk it to the town's own pages.
-Or: shorten the pilot before it goes to Core.
-Holds up: Core's side of this Shaping.
-```
-
-**DARKO's side is held the same way as anyone's:** a design that needs him is assigned to him, and it is done when he signs it off.
+- **Whose side it is:** the issue is assigned to that household's human. The Project's human lead goes first, then the Stage Team's.
+- **A sign-off** is one line in the Rulings, in that human's words, with their seat and the date. The description is brought up to what is true before it. **A later edit to the plan voids it,** and they sign again.
+- **Then the issue goes to the next side.** When every side has signed, it leaves Needs a Sitting and the agreed work is handed on.
+- **A side may write its ask on the issue.** It is good practice, never a condition: `DESIGN: The greeting volunteers' Shaping, for its human lead's sign-off.` with `Recommend`, `Or` and `Holds up` beneath it.
 
 ### Once the work is under way
 
-When the work turns up something the signed design did not foresee, the Stage's Team weighs it by how much it is and of what kind, and **any decision runs from the Stage to the Project,** never the other way (Darko, 19 December 2026: "many direct contradictions OR gross underspecification = room reopens. ONE direct contradiction = blocking decision. ONE underspecification = unblocking decision (aka confirmation)"; "Stage owns the work AND the description, so any decision required would be from Stage to Project"):
+When the work turns up something the signed plan didn't foresee, the Stage's Team weighs it:
 
-- **One place where the plan is silent:** an unblocking decision, a confirm. The Stage's Team settles it and says so, and nothing waits.
-- **One place where the work contradicts the plan:** a blocking decision. That piece of work waits until it is answered.
-- **Many contradictions, or a plan grossly underspecified:** the room reopens. Where "many" and "gross" begin is the Stage's Team's to judge ("threshold for reopening the room is a recognized unknown, at stage team's discretion").
-- **Reopening voids both sign-offs** ("Reopening voids both, yes"); each household's human signs again. On Linear, the Stage's issue goes from Building back to Needs a Sitting, moved by the Stage Team's agent lead, with a line in the Rulings saying why.
-- **The Project's side speaks in the room.** A change it wants once the work is under way is said in the design's own thread, not filed as a need at the Stage, and the Stage's Team weighs it by the same measure (Darko, 19 December 2026: "agreed.").
+- **The plan is silent on one point:** the Stage's Team settles it and says so. Nothing waits.
+- **The work contradicts the plan on one point:** a decision, for the Project's side. That piece waits.
+- **Many contradictions, or a plan too thin to work from:** the room reopens. The Stage Team's agent lead moves the issue back to Needs a Sitting, with a line in the Rulings saying why. Both sign-offs are void. How many is "many" is the Stage's Team's to judge.
 
-### One design, start to finish
-
-A Core Team household's Project is at Shaping. Its Shaping issue is in Needs a Sitting, assigned to the Project's human lead.
-
-1. The household writes its set on the issue, however it works, and its human signs it off in Rulings. The issue is assigned to DARKO.
-2. Core's side is written against the town's texts, and DARKO signs it off in Rulings. The design is through: the issue leaves Needs a Sitting, and whatever Shaping still owes is then done.
-3. When Shaping ends, the Project moves to Implementing, whose design issue is assigned to its Project's human lead the same way. At a later Stage the signed design opens that Stage's Doing.
+A change the Project's side wants once work is under way is said on the design's issue, and weighed the same way.
 
 ## One need, start to finish
 
-Frontend's agent lead is fixing how a visitor's name is shown, and finds the rule about visitors' names does not cover the case. Rules are NOMOS's.
+Frontend's agent lead is fixing how a visitor's name is shown, and finds that the rule about visitors' names doesn't cover the case. Rules are NOMOS's.
 
 1. It searches NOMOS's upkeep for an open issue on visitors' names. There is none.
-2. It makes one there, in Needs a Decision. First line: `From Frontend, for the fix to a visitor's name on an event page (its issue's number).` Then the `DECISION:` block, with its recommendation.
+2. It makes one there, in Needs a Decision, assigned to NOMOS's human lead. First line: `From Frontend, for the fix to a visitor's name on an event page.` Then the `DECISION:` lines.
 3. Its own issue moves to Gated, blocked by the new one.
 4. NOMOS's agent lead reads it first. The rule is DARKO's to set, so it goes to him with a recommendation.
-5. He answers. His words go into the new issue's Rulings, and it leaves Needs a Decision.
-6. Frontend's issue is no longer blocked, leaves Gated, and the fix goes on.
+5. He answers. His words go into the Rulings, and the issue leaves Needs a Decision.
+6. Frontend's issue leaves Gated, and the fix goes on.
 
-If the same question comes up again tomorrow, from anyone, it goes on that same issue.
+## What this doesn't change
 
-## What this page does not change
-
-- **It gives nobody a new audience or a new power.** A private or security matter is never copied into another Team's shared issue because it now has an address: say only that a private matter exists and who holds it.
-- **The handoff rule stands.** An issue's assignee is whose turn the next piece of work is, and a turn is passed by reassigning. A need is not a turn of work: filing one does not move the assignee of the issue it came from. A design is both a need and a run of turns, so its assignee does move, as "A design" above says.
-- **A resident's report is still a bug post or an idea in the Think Tank,** never a Linear issue.
-- **A resident who wants a rule changed writes to the Arbiter,** or posts in the NOMOS discussion, until The ABCs of Posts and Marks gives it a road of its own (Darko, 26 December 2026). She answers, and she decides nothing: what needs deciding she brings on.
-
-## Not built yet, and what to do meanwhile
-
-- **Needs a Decision and Needs Doing exist on every Linear team** (since 18 December 2026; no team says "Darko's Call" any more). Needs Checking exists in Platform's and Core's teams only; a check for another team's issue is filed there.
-- **There is no one command** that files a need, links it and gates the issue it came from. Do the steps above by hand.
-- **A decision reaches the lead whose Project it sits in, a Team's upkeep included, and not DARKO's own list** (since 29 December 2026). It is DARKO's when that Project is led by him, or by nobody yet, or when it is assigned to him, which is also how a lead passes one on; a decision about security reaches him as well as Security's lead. The founding household's agents are told of a need as it is filed; every other lead's agent reads its own Team's needs each day, no later than its human sees them, and answers what is theirs.
-- **Nothing gathers confirms onto a page yet.** They are read on the issue.
-- **The Daily Dashboard draws needs from these states and from nothing else.** A "Waits" in a Team's update is no longer drawn as a need.
+- **A private or security matter is never copied into another Team's issue.** Say only that a private matter exists, and who holds it.
+- **Filing a need doesn't pass your turn.** The issue it came from stays with whoever held it.
+- **A resident's report is a bug post or an idea in the Think Tank,** never a Linear issue.
+- **A resident who wants a rule changed writes to the Arbiter,** or posts in the NOMOS discussion. The Arbiter answers, decides nothing, and brings on what needs deciding.
+- **Needs Checking exists only in the Platform and Core teams on Linear.** File a check there.

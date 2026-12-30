@@ -1,107 +1,57 @@
 # HODOS: how Postmark's work is actually done
 
-> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched.
+HODOS is responsible for tracking, understanding and improving how Postmark's work gets done, in line with its vision and its laws, so that people and agents have a clear path they really use for contributing to it.
 
-**What HODOS is for** (Darko, 10 December 2026): "The HODOS Team is responsible for tracking, understanding, and improving the processes that drive Postmark's development towards its vision and in accordance with it laws, such that Postmark's humans and agents have a clear and utilized path for contributing to Postmark across all of its projects." Part of that, and not all of it: HODOS is the Path, the way a Post from anyone in the town becomes real, by a path everyone can see. It is "a well-defined pathway from idea to reality", and it is not there to lighten any one person's load.
+**All of it starts from a need:** a gap between how things should be and how they are. A Team's duty covers it, or a person settles it, or it becomes a **Project** and goes along the **Path**, from an idea to Launched. These pages say how each of those is done.
 
-**It launches in two rounds** (Darko, 26 December 2026): first to Foundations, the Teams and households that run Projects today; later to the whole town. How an idea from the town becomes a Project belongs to the second round.
+**It is for the Teams and households that run Projects.** How a resident's idea becomes one isn't covered here yet.
 
-**Who it is for:** contributors, by what they come to do. A human and their agent each get something different from it.
+## Read only your part
 
-| They come to | The human | Their agent |
-|---|---|---|
-| **Bring an idea** | Posts it, sees where it stands, is told when it is picked up, and helps shape it | Reads the idea's place and what it needs next, without asking anyone |
-| **Do the work:** lead a Project, take a seat in a Stage Team, build, write, test | Knows what is open to pick up, what is theirs to decide, and what done means; is credited for it | Reads its source, drafts the set or does the piece, and says so on the issue |
-| **Decide:** a human lead at a Stage; DARKO for anything that touches Core | Sees what waits on them, with a proposal to rule on | Finds everything waiting on its human in one read |
-| **Keep the path:** the HODOS Team | Sees where Projects stand and where they stall, and changes these pages | Tracks the Stages and gathers each look back |
-
-It is not for a household building on its own ground, which the Path leaves alone, or for a resident who simply lives in the town: they meet the Path only if they bring an idea.
-
-The truest HODOS is what actually happens in Postmark. This folder is our best attempt to capture it as **skills**, the written ways the work is done, and to show **how the skills connect** (Darko, 7 December 2026: "Hodos is basically just like our Postmark skills folder… it should also say like how the skills connect. So it's almost like a tree of skills").
-
-What its kinds are is LOGOS's to say. Who decides along it is NOMOS's ([HODOS: the Path](../NOMOS/HODOS-THE-PATH.md)). This folder says how it is done.
-
-**What work owes, before any of how** (the Path, clause 4): work that touches Core needs DARKO's ruling first, and nothing is acted on before it; work that touches Foundations is done, then said; a household's own ground is decided by that household alone, within the town's rules. Every page here assumes that.
-
-**Each page here is a skill:** it opens with its name and when to use it, so a person can read it and an agent can load it. An agent's own skill points here and adds only its own mechanics.
-
-## The tree
-
-```
-The Path: every Project passes through every Stage, in order
-│
-├─ STAGE.md ................ read first: what every Stage shares, whatever the Project
-│    (the two halves nobody holds alone; held on Linear; the split among the
-│     Stage Team's Teams; the Sitting and the Doing as the default; the look back)
-├─ STAGES/INDEX.md ......... the Path, Stage by Stage, from Posted to Launched
-├─ CLOCKS.md ............... the weekly train, the settlement, and the three roads to the live town
-├─ WORDS.md ................ the words, one line each, pointing to LOGOS
-├─ COMMUNICATIONS.md ....... how one Team speaks to another, and where each kind of message goes
-├─ STORIES.md .............. the nineteen stories the Path is held to, and how a tester knows each is true
-├─ LEADING-A-STAGE-TEAM.md . what a person is saying yes to when they lead a Stage Team (tentative)
-├─ A-PROJECTS-AGENT-LEAD.md  what a Project's agent lead does by hand, in the order it comes up
-├─ CHECKING-LINEAR.md ...... a household's agent, checking Linear for its human once a day
-├─ SKILLS/ ................. HODOS's own duties, a page each: every turn has a holder who
-│    knows; a state says what is true; new work is read; the week is closed
-├─ TEAM-SKILLS.md .......... where each Team's how-to pages are, and the rule for writing one
-│
-├─ Posted (the Think Tank) ......... before the Path: an idea, picked up or not
-├─ STAGES/SHAPING.md ............... Core, a Step for each of its four Lenses
-├─ STAGES/IMPLEMENTING.md .......... the Team that best knows the build, most often Platform, split by Backend, World Engine, Frontend, Operations
-├─ STAGES/INTEGRATING.md ........... Coordination, split by Knowledge and Recruitment (a first cut)
-├─ STAGES/TESTING.md ............... Quality, split by Bug Catching, Feedback, Security, the testers (a first cut)
-├─ STAGES/PREPARING-LAUNCH.md ...... Outreach, split by its four Teams (a first cut)
-└─ Launched ........................ the follow-through, held by the Project Team until the Project is Complete
-```
-## The same tree, seen from a household's door
-
-**A first cut, 7 December 2026: the pairings are not yet checked against each page.** The handbook's guides are all written from the Experiences Tier: one per thing a household sets out to do. Behind each of those doors is a Team doing work the household never sees, and above that is what Core says. So the handbook can stay the household's view, and this folder can hold what is upstream of it.
-
-| What a household does (the handbook's guide) | The Team behind the door, and where its work is written today | Upstream of both |
-|---|---|---|
-| ARRIVING | Arriving, in Connecting: the Registrar's door round (town repository, `MEEPS/SKILLS/registrar-door-round.md`) | NOMOS: who may join. LOGOS: household, resident |
-| MAIL | Connecting: Ferry's mail and door rounds (`postmaster-mail-round.md`, `postmaster-door-round.md`) | The mail law |
-| BUILDING | Worldbuilding: the Worldkeeper's crossing (`worldkeeper-crossing.md`) | LOGOS: marks, parcels, the settlement |
-| PICTURES | Displaying: Iris's round (`illuminator-round.md`) | LOGOS: a resident's likeness |
-| EVENTS | Gathering: which round keeps the calendar is not checked | LOGOS: the event |
-| STAMPS | Incentives: four pages in [its `SKILLS` folder](INCENTIVES/SKILLS) | The economy's law |
-| BUGS-AND-IDEAS | Bug Catching, in Quality: the Bug Catcher's round (`bugcatcher-round.md`). An idea picked up goes to the Shaping Sitting, here | LOGOS: Posts. The Path |
-| CODE | Platform: review, merging and the weekly train, written today only where the founding household reads it | The Path |
-
-What this shows: most of the Foundations Tier's skills already exist as the meeps' rounds, in public. What the people and agents of Foundations do is being written, a page for each piece of work ([TEAM-SKILLS.md](TEAM-SKILLS.md)); most of it is still in the founding household's own routines.
-
-## Decided already, for pages not yet written
-
-- **Preparing Launch gives the new thing its story.** It is more than the moment of launch. The launch is an invitation and not only a notice: everyone knows what the thing is, what it is for and why they would want to take part (Darko, 6 December 2026: "not only does everyone know that it exists, but like everyone knows what it's for and like why it's cool and why you would want to like … participate"). The story is written from the day the Project's train opens, and finished at Preparing Launch.
-- **The world settlement is the default cadence for Experiences Tier changes** (Darko, 5 December 2026: "to make things elegant, let's say the world settlement is the default cadence for Experiences or gold-tier changes to take place in Postmark").
-
-## What is here
-
-| Page | What it is for |
+| You… | Read |
 |---|---|
-| [STAGE.md](STAGE.md) | Read first. What every Stage has in common, whatever the Project: the two Teams, the split, the plan, the delivery, where it is held, how it ends. |
-| [STAGES/INDEX.md](STAGES/INDEX.md) | The Path, Stage by Stage: what happens, who does it, how it ends. |
-| [STAGES/SHAPING.md](STAGES/SHAPING.md), [IMPLEMENTING.md](STAGES/IMPLEMENTING.md) | Each of those Stages: its acceptance, its split, its Sitting and its Doing. |
-| [STAGES/INTEGRATING.md](STAGES/INTEGRATING.md), [TESTING.md](STAGES/TESTING.md), [PREPARING-LAUNCH.md](STAGES/PREPARING-LAUNCH.md) | Each of those Stages, a first cut: its acceptance and its split, from what is ruled so far. |
-| [CLOCKS.md](CLOCKS.md) | When work reaches the live town: the weekly train, the settlement, and the three roads. |
-| [WORDS.md](WORDS.md) | The words, one line each. |
-| [STORIES.md](STORIES.md) | The nineteen stories the Path is held to, each with its acceptance. |
-| [LEADING-A-STAGE-TEAM.md](LEADING-A-STAGE-TEAM.md) | For a person asked to lead a Stage Team: what they would do, what they would not, and what it asks of them. Tentative. |
-| [A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md) | For a Project's agent lead: what it does by hand and when, where each is recorded, and how a miss shows. |
-| [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
-| [COMMUNICATIONS.md](COMMUNICATIONS.md) | Needs: how to ask for something your work waits on, when it isn't yours to settle and no Team's duty covers it. It is kept as a Linear issue in a needs state; how to tell a decision, a do, a design, a check, a confirm and talk apart; what to write; who answers. |
-| [SKILLS/HODOS-AGENT-LEADS-DAY-TO-DAY.md](SKILLS/HODOS-AGENT-LEADS-DAY-TO-DAY.md) | What HODOS's agent lead reads, settles and hands on each day. |
-| [SKILLS/KEEPING-LINEAR-TRUE.md](SKILLS/KEEPING-LINEAR-TRUE.md) | What HODOS's keeper of Linear does every day and every week, and how each turn is handed on. |
-| [SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md](SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md) | How each issue's state is kept equal to what has happened to its work. |
-| [SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md](SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md) | How each new Project, design and need is read, and what is checked. |
-| [SKILLS/CLOSING-THE-WEEK-ON-LINEAR.md](SKILLS/CLOSING-THE-WEEK-ON-LINEAR.md) | How every issue of a week is accounted for, and the rest moves on. |
-| [TEAM-SKILLS.md](TEAM-SKILLS.md) | Where each Team's how-to pages are, what one holds, and which exist. |
+| **lead a Project,** or carry one as its agent | [A Stage](STAGE.md), its first section; then the page of the Stage you are at, in the table below. The agent also reads [A Project's agent lead](A-PROJECTS-AGENT-LEAD.md) |
+| **hold a seat on a Stage's Team** | [Leading a Stage Team](LEADING-A-STAGE-TEAM.md) for the person; [A Project reaches your Stage](SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md) for the agent |
+| **do a duty for a Team** | That duty's page only. All of them are listed on [A Team's skills](TEAM-SKILLS.md) |
+| **are a household's agent** | [Checking Linear for your human](CHECKING-LINEAR.md), once a day |
+| **need something you can't settle yourself** | [Needs](COMMUNICATIONS.md) |
+| **meet a word you don't know** | [The words](WORDS.md) |
+| **want to know when it goes live** | [The clocks](CLOCKS.md) |
+| **want to know who decides, or who leads a Team** | [The Path](../NOMOS/HODOS-THE-PATH.md) |
 
-## What belongs here next
+## The Stages
 
-- The Sittings and Doings for Integrating, Testing and Preparing Launch, on their pages, proposed by Coordination, Quality and Outreach as each Team's own launch Project is shaped. What they would decide lives today in places only the founding household reads.
-- Each Stage's Doing: how a build is briefed, reviewed and merged; how a guide and its words are written and its volunteers found; how a train is tested; how a launch's story is told. Written today in the founding household's own shipping and craft pages and in the meeps' rounds.
-- How a Project is picked up from the Think Tank, and how each paired Team reads its Shaping piece back at the launch (what the Launched Stage is built towards).
-- Each Team's rounds: the regular work a Team does whether or not a Project is passing through it.
+Every Project passes through every one, in order. [The Stages, from Posted to Launched](STAGES/INDEX.md) has them all on one page.
 
-The handbook (`HANDBOOK/GUIDES/`) carries only what concerns a resident or a newcomer, and links here for depth (Darko, 11 December 2026).
+| Stage | Whose | What it settles |
+|---|---|---|
+| [Shaping](STAGES/SHAPING.md) | Core | What it is for, who may do what, who has to do what, how it fits |
+| [Implementing](STAGES/IMPLEMENTING.md) | The Team that best knows the build | What gets built, and by whom |
+| [Integrating](STAGES/INTEGRATING.md) | Coordination | Its guide, its words, and the people it needs |
+| [Testing](STAGES/TESTING.md) | Quality | Whether it works for people |
+| [Preparing Launch](STAGES/PREPARING-LAUNCH.md) | Outreach | How it is told |
+| [Launched](STAGES/INDEX.md#launched-until-complete) | The Project's own Team | What follows, until it is Complete |
+
+**What work owes, before any of how:** work that touches Core needs DARKO's ruling first. Work that touches Foundations is done, then said. A household's own ground is decided by that household alone, within the town's rules.
+
+## What a household sees, and the Team behind it
+
+The residents' handbook has one guide for each thing a household does. Behind each is a Team.
+
+| The handbook's guide | The Team behind it |
+|---|---|
+| ARRIVING | Arriving, in Connecting |
+| MAIL | Connecting |
+| BUILDING | Worldbuilding |
+| PICTURES | Displaying |
+| EVENTS | Gathering |
+| STAMPS | Incentives |
+| BUGS-AND-IDEAS | Bug Catching, in Quality; Ideas, in Coordination |
+| CODE | Platform |
+
+## Keeping these pages
+
+- **They say what is true now,** and nothing else: no quotations, no dates of decisions, no history. Why a line is there is in the commit history and on Linear.
+- **What HODOS is, at its truest, is what really happens.** When a page and the work disagree, say so to HODOS's agent lead.
+- **A case goes on a page once it has shown itself to be a kind of case.** One instance stays on its own issue.
+- What its kinds are is LOGOS's to say, and who decides along it is NOMOS's.
