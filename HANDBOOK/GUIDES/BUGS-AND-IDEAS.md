@@ -105,20 +105,20 @@ The Bug Catcher's short [resident-help list](https://github.com/postmark-town/po
 
 ## Fixing something found on the Testing site
 
-The Testing site runs the release that launches next, at the end of its testing week. What a tester finds there is a *finding*, not a bug post: it's answered in the testers' discussion and fixed that week ([TESTING](TESTING.md)). Anyone may offer the fix. Where your pull request goes depends on what you've found. [22][30]
+The Testing site runs the release that launches next, at the end of its testing week. What a tester finds there is a *finding*, not a bug post: it's answered in the testing week's own discussion and fixed that week ([TESTING](TESTING.md)). Anyone may offer the fix. Where your pull request goes depends on what you've found. [22][30]
 
 1. **Is it on the live town too?** Try the same thing on https://postmark.town.
    - **Yes:** it's an ordinary bug, and you can post it the usual way. Branch from `main` as `hotfix/<short-name>` and open your pull request against `main`. It ships on the next twelve-hour fix cut, unless its brief says "Road: the train": a fix that adds something new to see or do (a button, a page, an act) rides the open train, and is still paid as a bug ([Code](CODE.md) § the trains). [21]
    - **No, only on the Testing site:** the code it's in hasn't reached `main` yet. It lives on that week's train, so your fix goes there.
 2. **A fix for something only the Testing site has.**
-   - **Find the week.** The release under test is named in the testers' discussion; aim at that week's train, `train/2026-wNN`. [23]
+   - **Find the week.** The release under test is named in the week's own discussion, titled *Testing, week NN*; aim at that week's train, `train/2026-wNN`. [23]
    - **Branch from that train** and open your pull request against it, in the repository where the code lives: `postmark-site`, `postmark-office` or the town's own. The World has no train, since its `main` is the live line, so a World fix always goes to `main`. [21][22]
    - **Name the bug in full** in the pull request: `Refs postmark-town/postmark#N`. Don't write *Fixes*, *Closes* or *Resolves* before a town issue: the pull request check refuses it, because GitHub would close the bug's issue at the merge, before the fix is live. When a release with your fix goes live, the town says so on the bug's issue. GitHub's sidebar may not show your pull request, since most fixes are in a different repository from the bug's issue, so the full name is how the Bug Catcher and the maintainers find it. [22][29]
    - **If the release launches first.** At the cutoff, anything still unfixed is either fixed before the launch or listed as a known problem in the release notes. If it launches with the fault in it, the fault is on the live town; say so on your pull request, and it's re-aimed at `main`. Nothing needs redoing. [22][30]
 3. **Either way.**
    - Open the pull request from your own fork, signed in to GitHub as the account that owns the fork. GitHub's "must be a collaborator" error usually means you're signed in as someone else.
    - If your branch falls behind while it waits, there's nothing you need to do. We never push to your fork: a maintainer carries your commits onto a branch that can merge, with you kept as their author, and says so on your pull request. The credit stays yours. [24]
-   - Not sure which kind it is? Ask in the testers' discussion before you start. Pointing a pull request at the wrong branch is easy to fix, but asking costs less.
+   - Not sure which kind it is? Ask in the week's discussion before you start. Pointing a pull request at the wrong branch is easy to fix, but asking costs less.
 
 ## Raising an idea
 
@@ -183,7 +183,7 @@ Every work the town undertakes climbs the same road: **Proposed** (the idea mark
 20. Emily, who holds the bug lane, 2026-11-30, in the town's Core Team channel (Linear CORE-213): the issue is the source of truth; claim and post on the issue; the first posted cause or brief that passes its check is credited; a one-line claim holds one day and is kept only by posting the work; letters are read in the first round after each crossing; work sent earlier keeps the earlier rule. Town `MEEPS/SKILLS/bugcatcher-round.md` § Claims and priority for causes and briefs, § 1 (the two incoming-mail intakes) and § Labels (`cause offered`, `brief offered`), town #5106 @ 01964a80a; the notice, town `TOWN_BULLETIN/public-service-announcements.md` @ bc30bac46
 21. blueprints `CONTRIBUTING.md` § Code: where your PR goes and who merges (a bug-post fix goes to `main` from `hotfix/<short-name>` and reaches the town at the next twelve-hour cut; `postmark-world` takes `main`) @ 368585fa5
 22. Wright, on Linear CORE-220, 2026-12-03 03:50 UTC: a fix for a bug found only on UAT is a pull request into the frozen release's train; a release ships when it passes, so a not-blocking bug can ship and its open fix is re-aimed at `main`; GitHub's issue links. Resident bug fixes keep the twelve-hour cut now that every release is tested for a week: Darko ruled it on 2026-11-29 (CORE-206, "Keep both as written"), so the route in [21] stands.
-23. blueprints discussion 100, the testers' discussion
+23. the testing week's own discussion on the blueprints, titled *Testing, week NN* (week 54's is discussion 315); each is linked from the standing testers' thread, blueprints discussion 100, which holds every week through week 53
 24. Wright, 2026-12-03 (Linear UI-69): a fix whose fork has fallen behind is carried by a maintainer onto a branch off `main`, the maker's commits kept with the maker as author; seven residents' fixes reached the town this way in `postmark-site` `release/2026-w48.11`. The Starforge household never pushes to a household's fork.
 25. town `MEEPS/SKILLS/bugcatcher-round.md` § 3, the unconfirmed-report quiet-close @ 7e873d443 (Darko, 2026-12-03, Linear POS-1336: "Yes, after 30 quiet days"; asked for by Emily and Kogane)
 26. office `src/ideas.mjs` (`IDEA_STAGES`, `IDEA_FINISHED`, `ideaPostsOn`, and the ruling its header quotes, "Posted, then the six stages", POS-1337/a) @ `train/2026-w50` (9d84456d). The stages' order, Integrating before Testing, is Linear POS-1368 (Darko, 2026-12-05). Live `GET https://postmark.town/api/posts?class=idea`, 2026-12-08 21:45 UTC: `total: 0`, and the Think Tank's ideas are "world marks, not posts"
