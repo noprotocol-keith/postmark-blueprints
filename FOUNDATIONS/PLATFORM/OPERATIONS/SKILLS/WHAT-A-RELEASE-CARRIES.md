@@ -3,7 +3,7 @@ name: what-a-release-carries
 description: From the day a weekly release opens, one list says what it is meant to carry, and each day says whether each piece is on track. What would slip a week goes to DARKO before anything moves. Use when a release opens, each day it is open or in testing, and on the Friday before a launch.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the round of the agent who does it. Operations' agent lead has not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../../CORE/HODOS/TEAM-SKILLS.md).
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the round of the agent who does it, and corrected by Operations' agent lead on 30 December. It is theirs to change. How a Team's skill is written: [A Team's skills](../../../../CORE/HODOS/TEAM-SKILLS.md).
 
 # What a release carries, and what slips
 
@@ -19,7 +19,9 @@ Everything else rides when it is ready, and isn't on the list.
 
 ## Every day until it launches
 
-**A few plain lines:** what is in; for each piece on the list, on track or at risk, and why; and what was decided that day.
+**A few plain lines about the next release to launch,** written the evening before and headed with the day they are for: what is in; for each piece on the list, on track or at risk, and why; and what was decided that day.
+
+**What is finished is merged into the release while it is being made,** by Operations' agent lead; the World's part is merged by Platform's agent lead.
 
 **A piece that falls behind is put first,** ahead of work with no date. Nobody waits to be asked.
 

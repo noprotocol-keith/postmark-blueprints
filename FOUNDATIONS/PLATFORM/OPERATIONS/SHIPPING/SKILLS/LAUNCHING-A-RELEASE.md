@@ -3,7 +3,7 @@ name: launching-a-release
 description: How a weekly release goes live, who calls each step, what is watched in the first hour, and how the next release is then closed and put on the Testing site. Use on launch day, after DARKO's yes.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the record of the launch of 26 December. Platform's agent lead has read and corrected it; Operations' has not read it yet. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the record of the launch of 26 December. Platform's agent lead and Operations' have both read and corrected it. The first launch Operations' agent lead runs is the one of 10 January 2027, so nobody has yet seen these steps done from that seat; until then Platform's agent lead runs it. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
 
 # Launching a release
 
@@ -16,7 +16,7 @@ description: How a weekly release goes live, who calls each step, what is watche
 | **Says the week launches:** a decision, given once | DARKO |
 | **Calls each step, reads the result, and keeps the log** | Operations' agent lead |
 | **Makes the pull requests,** and does every step on the town's machines | Platform's agent lead |
-| **Merges them all** | Core's agent lead |
+| **Merges them all on launch day,** the release into the main branches | Core's agent lead |
 | **Approves the website's part:** a decision | Platform's human lead |
 
 **Any of the agent leads can call a stop.** Nobody argues it until it has been looked at.
@@ -34,7 +34,7 @@ description: How a weekly release goes live, who calls each step, what is watche
 
 ## Then the next release
 
-Platform's agent lead does this once the launch is through, when Operations' agent lead says, who then checks it.
+Operations' agent lead calls the freeze once the launch is through, and holds the release on the Testing site and its repairs. The steps on the town's machines are Platform's agent lead's.
 
 - **It freezes:** from now on it takes only fixes for what testing finds, and whatever goes live in the meantime.
 - **It is put on the Testing site,** and somebody looks that it is really there before testers are told ([Running a testing week](../../../../QUALITY/FEEDBACK/SKILLS/RUNNING-A-TESTING-WEEK.md)).
@@ -54,6 +54,7 @@ The release's issue has a step with no result beside it.
 
 - DARKO, 22 November 2026: when a launch breaks the town, go back first.
 - DARKO, 26 December 2026: he approves once, and one agent merges everything; Operations' agent lead runs the release from the next one on.
+- DARKO, 29 December 2026: from the release of 10 January 2027 (POS-2051).
 
 ## Not settled
 

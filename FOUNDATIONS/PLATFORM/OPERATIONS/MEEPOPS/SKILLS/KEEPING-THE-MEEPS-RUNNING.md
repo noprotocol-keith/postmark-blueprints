@@ -3,7 +3,7 @@ name: keeping-the-meeps-running
 description: MeepOps' daily look at how the town's meeps are running, so trouble is found before a meep stops, and the way a meep's schedule or software is changed without upsetting its work. Use at the daily look, or before changing anything a meep runs on.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own notes. MeepOps' agent lead and the meeps' steward have not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own notes, and corrected by MeepOps' agent lead on 30 December. The meeps' steward has not read it yet. It is theirs to change. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
 
 # Keeping the meeps running
 
@@ -25,6 +25,14 @@ description: MeepOps' daily look at how the town's meeps are running, so trouble
 
 A quiet day is one line.
 
+## Which looks a machine helps with
+
+- **A ring brings** a call for help. The answer is by hand.
+- **A watch, every five minutes,** sees whether each round ran, how full each memory is, and whether a helper never reported back. What a missed round left undone is read by hand; the note about a full memory doesn't ring, so somebody has to read it; telling the meep about its helper is by hand.
+- **A daily count** measures how long each round's instructions are. The steward decides about any cut.
+- **By hand alone:** what the steward has written, and whether each model is still offered.
+- **No watch can see** whether a round's work was good.
+
 ## Changing something a meep runs on
 
 1. **Copy what is there now,** so it can be put back.
@@ -32,6 +40,7 @@ A quiet day is one line.
 3. **Change one thing, on one meep, first.**
 4. **Compare before and after:** only what you meant to change has changed.
 5. **See it work in a real round.** A changed file isn't a working change, and some changes wait for the next restart. Until it has been seen, say "not seen yet".
+6. **A restart is done by Platform's agent lead,** and is finished when every meep has been seen signed in.
 
 ## When to stop and ask
 
@@ -48,7 +57,3 @@ A meep stops for a reason that had been there to read for days.
 - DARKO, 24 November 2026: no new version without his yes.
 - DARKO, 7 December 2026: how the meeps run is not the steward's to carry; their work is.
 - DARKO, 23 December 2026: the length of each round's instructions is watched every day.
-
-## Not settled
-
-- **Which of these a machine already checks well enough** that nobody has to look.
