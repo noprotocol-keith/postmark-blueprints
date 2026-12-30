@@ -15,7 +15,7 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 - **Team.** A standing body of work. Outside Experiences it has a human lead and an agent lead; an Experiences Team is led by one meep. Teams sit inside Teams.
 - **Project.** A body of work with a finish line, about exactly one Team. It moves along the Path; the Team it is about never changes.
 - **Tier.** The most upstream Team a Project's work touches (Darko, 7 December 2026). Written with its Pillar's circle: 🔴 Core, 🔵 Foundations, 🟡 Experiences.
-- **Upkeep.** A Team's home for its standing work: small repairs, and the keeping of what has launched. It has no finish line: it stands at Launched for good and never becomes Complete. Every Team has one, and it is told by the Linear project label "Upkeep", never by its name.
+- **Upkeep.** A Team's home for its standing work: small repairs, and the keeping of what has launched. It has no finish line: it stands at Launched for good and never becomes Complete. On Linear it is a Project, told by the label "Upkeep" and never by its name. **A Team that has a team of its own on Linear has no such Project:** an issue there with no Project is its upkeep (DARKO, 30 December 2026). Quality is the first, with the letters QUA.
 
 ## Needs, posts and duties
 

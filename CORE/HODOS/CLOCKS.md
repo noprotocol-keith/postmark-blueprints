@@ -46,7 +46,7 @@ So anything new reaches the live town no sooner than about eight days after it i
 - Whether a change goes by train or as a hotfix is asked, never assumed.
 - **An upkeep change that adds something new** (a blocker or a breach, not a plain repair) waits whole on one branch, `blocker/<name>` or `breach/<name>`, the same name in every repository it touches, and its pieces board one train together (Darko, 25 December 2026).
 - **Any other small new thing has no road of its own.** If it is urgent enough it is a hotfix. If it is not, it folds into a Project already under way, where it may be added to that Project's Testing checklist as a fix, or it waits as an idea or a Backlog issue until it is bundled into a Project (Darko, 5 December 2026: "small new things that are sufficiently urgent would just fall into hotfix, while small things that are not urgent would go through the Cycle, either folding into a current Project … or it can wait as a Think Tank Idea / linear backlog issue, to be bundled into a project eventually").
-- A Team's repairs, and its hotfix issues that belong to no Project, are filed in that Team's upkeep project. Every Team has one (Darko, 16 December 2026), and it stands at Launched for good (Darko, 6 December 2026: "I think we actually need upkeep projects to organize hotfix issues").
+- A Team's repairs, and its hotfix issues that belong to no Project, are filed in that Team's upkeep project. Every Team has one (Darko, 16 December 2026), except a Team with a team of its own on Linear, where an issue with no Project is its upkeep (Darko, 30 December 2026). It stands at Launched for good (Darko, 6 December 2026: "I think we actually need upkeep projects to organize hotfix issues").
 
 ## Where the work sits while it waits
 

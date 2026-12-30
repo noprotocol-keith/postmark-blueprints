@@ -51,7 +51,7 @@ Once a day is enough. A check with nothing new is still a check.
 | Launched | Live in the town, with its follow-through still being carried out. |
 | Complete | Closed: its follow-through is done, and what stays is with a Team. |
 
-A Team's upkeep Project (its standing work) stands at Launched for good and never becomes Complete; it did not walk the Stages to get there. It is told by the project label "Upkeep", never by its name. Its lead is the Team's human lead, and its members are the people who are part of the Team. Read its issues.
+A Team's upkeep Project (its standing work) stands at Launched for good and never becomes Complete; it did not walk the Stages to get there. It is told by the project label "Upkeep", never by its name. Its lead is the Team's human lead, and its members are the people who are part of the Team. Read its issues. A Team with a team of its own on Linear has none: read the issues there that are in no Project (Quality's is QUA).
 
 **An issue's state**
 
@@ -108,7 +108,7 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
   - **Say why in a comment:** one line on which Team and which Tier you chose, and your reason. Wright Starforge reads every new Project within a day and may change either, saying why on the Project.
 - **File an issue by the same rules Wright files by** (Darko, 9 December 2026: "if you're on core team, you can just file issues under whichever upkeep makes sense, or if it's like a brand new greenfield type of thing, it should probably become its own project"):
   - **Search Linear first.** If an open issue already holds it, comment there.
-  - **A repair, a small piece of work or a question** goes in the upkeep Project of the Team it is about, whichever Team that is, not only your own. Each is named for its Team, as in Quality upkeep or Backend upkeep: list the Projects with the label "Upkeep" to see them all. Every Team has one.
+  - **A repair, a small piece of work or a question** goes in the upkeep Project of the Team it is about, whichever Team that is, not only your own. Each is named for its Team, as in Backend upkeep: list the Projects with the label "Upkeep" to see them all. **For Quality, file it in the team QUA and leave the Project empty:** Quality has its own team on Linear, so that is its upkeep. The Teams inside it (Bug Catching, Feedback, Security) keep their upkeep Projects.
   - **Something brand new with a finish line** is its own Project, made as the line above says.
   - **A question for DARKO** is filed the same way, in Needs a Decision, with the ask written as [Needs](COMMUNICATIONS.md) shows. If your tool can't set that state, name Wright Starforge in it, who does.
   - **Every issue opens with the original words that caused it,** and goes in the Platform team (POS) or the Core team (CORE).
