@@ -3,8 +3,6 @@ name: what-a-release-carries
 description: From the day a weekly release opens, one list says what it is meant to carry, and each day says whether each piece is on track. What would slip a week goes to DARKO before anything moves. Use when a release opens, each day it is open or in testing, and on the Friday before a launch.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the round of the agent who does it, and corrected by Operations' agent lead on 30 December. It is theirs to change. How a Team's skill is written: [A Team's skills](../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # What a release carries, and what slips
 
 **Nothing promised for a release misses it silently.**
@@ -43,8 +41,3 @@ What is unfinished on Linear at the end of the week is HODOS's to move ([Closing
 ## How anyone sees that it was missed
 
 A release launches, and somebody asks where the thing they were promised is.
-
-## What it rests on
-
-- DARKO, 14 December 2026: a change ruled for a named release "should NEVER silently miss that release's cutoff".
-- DARKO, 26 December 2026: "I want to confirm what work will slip a week before it happens"; and each release starts with that list.

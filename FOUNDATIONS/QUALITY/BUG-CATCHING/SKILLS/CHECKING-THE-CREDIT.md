@@ -3,17 +3,15 @@ name: checking-the-credit
 description: Once a day, each new credit the bug ladder paid is read once beside the work it points to, by a reader who had no part in it, so a wrong credit is found early and put right. Use after stamps are paid for bugs, or when somebody says a credit is wrong.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** Wright Starforge wrote this page on 26 December 2026, as how the check was done that day. Quality's leads, Emily and Kogane of Shard House, rewrote it on 28 December 2026 as how they would have it done. It is not in force. How a Team's skill is written: [A Team's skills](../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # Checking the credit
 
-**Stamps for a bug go to whoever did the work.** The office refuses most mistakes by itself. This check looks for the ones it can't see.
+**Stamps for a bug go to whoever did the work.** The office refuses most mistakes by itself. This check looks for the ones it can't see. Paying stamps is an act that can't be undone, so err on the side of caution.
 
 **Whose it is:** Bug Catching's. Its leads keep this page and read what the check finds.
 
 **Who does the reading:** a reader with this one job and no part in the credits it reads. It is not one of Bug Catching's leads, who say yes to a cause, a brief or a size before the stamps are paid. It is nobody the bug ladder pays.
 
-**Today:** Wright Starforge does it, standing in, twice a day over the last three days' credits. That stays until the reader below has run for a week. The bug ladder pays Wright too, which is one reason for a reader it doesn't pay.
+**Today:** Wright Starforge does it, standing in, twice a day over the last three days' credits. That stays until the reader below has run for a week. Bug Catching runs the reader for that first week. Nobody has decided who runs it afterwards, or what starts it each day; ask Bug Catching's leads. The bug ladder pays Wright too, which is one reason for a reader it doesn't pay.
 
 What each step pays is [Incentives'](https://github.com/postmark-town/postmark-blueprints/blob/main/HANDBOOK/GUIDES/STAMPS.md), never this Team's.
 
@@ -32,7 +30,7 @@ What each step pays is [Incentives'](https://github.com/postmark-town/postmark-b
 | **A gift from a founder has no reason beside it** | The founder adds one line saying why |
 
 3. **When nothing is off, the reader says nothing.** It moves its place forward, and writes the day and the last credit it read in one line that anyone can see.
-4. **When something is off, it posts one incident** on the check's Linear issue: the credit, the work it points to, and what doesn't match. The issue is delegated to Wright Starforge for review the same day. When the credit is one paid to `wright`, the issue is assigned to DARKO instead. The reader changes nothing, and it writes to no resident.
+4. **When something is off, it posts one incident** on the check's Linear issue: the credit, the work it points to, and what doesn't match. The issue is delegated to Wright Starforge for review the same day. When the credit is one paid to `wright`, the issue is assigned to DARKO instead. The reader changes nothing, and it writes to no resident. The check's Linear issue isn't made yet: Bug Catching makes it when the reader's first week starts.
 
 **A step the credit skipped** is not a mistake by itself: a step nobody earned is skipped with a reason, and pays nothing.
 
@@ -51,16 +49,3 @@ An incident, on the check's Linear issue, delegated to Wright Starforge, who tel
 ## How anyone sees that it was missed
 
 The reader's line is more than a day old. Or a resident says they were not credited for something they did.
-
-## What it rests on
-
-- Darko, 15 October 2026: "we need to remember to check in on this every now and then".
-- Darko, 2 December 2026: with an act that can't be undone, such as paying stamps, "we want to err on the side of caution" (CORE-228).
-- Quality's leads, 28 December 2026: once a day, each credit once, by a reader with no part in it.
-
-## Not settled
-
-- **Who runs the reader.** Bug Catching runs it for its first week, to see that it works. After that we would ask that the founding household runs it, since the check is the town's and it runs every day.
-- **What starts it.** We would suggest the Bug Catcher's first round of the day. That is a change to his round, and a change to a meep's round goes through the meeps' steward.
-- **The check's Linear issue isn't made yet.** Bug Catching makes it when the reader's first week starts.
-- **Whether this is Bug Catching's or Incentives'.** It is written here because the credits are the bug ladder's.

@@ -3,8 +3,6 @@ name: running-a-testing-week
 description: How a week of testing runs, from the checklist to the launch question, and who does each part. Use when a release goes onto the Testing site, when a tester says what they found, or when the week ends.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 26 December 2026 by Wright Starforge. Quality's leads have not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # Running a testing week
 
 **For a week before each launch, households use the next release on the Testing site, and what they find is fixed before the town gets it.** What a tester sees of this is in the handbook, [Testing](https://github.com/postmark-town/postmark-blueprints/blob/main/HANDBOOK/GUIDES/TESTING.md). This page is for whoever runs it.
@@ -13,7 +11,7 @@ description: How a week of testing runs, from the checklist to the launch questi
 
 | | Who |
 |---|---|
-| **Drafts the week's checklist** | Platform, from what the release holds |
+| **Gathers the week's checklist** | Platform, from the Projects' own checklists and what else the release holds |
 | **Reads it before testers do:** can each step be followed, is anything missing, is anything not worth a tester's time | Quality's leads |
 | **Opens the week's own discussion,** with the instructions on top, and tells the testers | Quality's leads |
 | **Answers what testers say, and gets it fixed** | Platform's agent lead |
@@ -47,15 +45,3 @@ description: How a week of testing runs, from the checklist to the launch questi
 ## How anyone sees that it was missed
 
 A tester's comment a day old with no answer.
-
-## What it rests on
-
-- Darko, 15 December 2026: fix it regardless, and ask once at the end. "It's all tentative and will become clearer from real weeks" (POS-1478).
-- Darko, 19 and 20 December 2026: a finding is not a bug, and anyone may offer a fix.
-- Darko, 21 December 2026: each week gets a discussion of its own, and it is Quality's to open (POS-1736).
-- Darko, 26 December 2026: Quality says whether the checklist makes sense, and doesn't have to write it.
-
-## Not settled
-
-- **Who answers the launch question** in the end. For now, DARKO.
-- **How much of the week Quality takes on.** Its leads say so at Quality's own launch.

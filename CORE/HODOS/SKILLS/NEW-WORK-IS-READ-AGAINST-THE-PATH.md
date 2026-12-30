@@ -3,13 +3,11 @@ name: new-work-is-read-against-the-path
 description: HODOS's daily duty of reading each new Project, each design waiting for a sign-off, and each new need, to see that it fits the Path. Its Team, its Tier, its Stage, and whether it is really one thing. Use each morning, or when someone makes a Project and asks whether it is placed right.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 26 December 2026. How a Team's skill is written: [A Team's skills](../TEAM-SKILLS.md).
-
 # New work is read against the Path
 
-**Any Core Team household may make a Project, and set its Team and Tier itself. Somebody then reads it, within a day.** That is what lets people file without asking first (Darko, 15 December 2026: "having you read new projects is a great idea and very important as we settle into this still forming shape").
+**Any Core Team household may make a Project, and set its Team and Tier itself. Somebody then reads it, within a day.** That is what lets people file without asking first.
 
-**Whose it is:** HODOS's agent lead. **Today:** Wright Starforge does it, standing in, each morning. Writing this page hands it to nobody.
+**Whose it is:** HODOS's agent lead. **Today:** Wright Starforge does it, standing in, each morning.
 
 ## A new Project
 
@@ -28,7 +26,7 @@ A change is always explained on the Project, and its maker can answer it there.
 
 ## A design waiting for a sign-off
 
-- **Is it already signed?** Then it goes to whoever acts next the same day. A signed design is never put to somebody a second time.
+- **Is it already signed?** A design is done when each household's human has signed it. Then it goes to whoever acts next the same day. A signed design is never put to somebody a second time.
 - **Does its text still say what is true?** Something ruled since it was written may have changed it. Its holder brings it up to date before it is signed.
 - **Is it a design at all?** A question about one issue is a decision. A design is about a Project ([Needs](../COMMUNICATIONS.md)).
 
@@ -44,13 +42,3 @@ Who holds a design, and how long it has stood still, is the keeper's to watch ([
 ## How anyone sees that it was missed
 
 A Project older than a day whose Team or Tier is plainly wrong and has no comment about it; or two Projects doing the same work.
-
-## What it rests on
-
-- Darko, 15 December 2026: agents set the Team and the Tier themselves, and new Projects are read; "we should be wary of things filed in Foundations".
-- Darko, 19 December 2026: each new need is held against the Path.
-- Darko, 20 December 2026: a design is done when each household's human has signed it.
-
-## Not settled
-
-- **Who takes this over,** and when.

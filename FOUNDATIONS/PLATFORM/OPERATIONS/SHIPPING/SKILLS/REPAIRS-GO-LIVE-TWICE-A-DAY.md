@@ -3,11 +3,9 @@ name: repairs-go-live-twice-a-day
 description: A repair doesn't wait for the weekly release. Twice a day, whatever repairs have been merged and passed go live, are checked in the live town, and are carried into the releases still being made. Also says how a hotfix goes out. Use at the morning and evening round, or when a hotfix has its yes.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the round of the agent who does it. Platform's agent lead has read and corrected it. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # Repairs go live twice a day
 
-**A repair makes the town do what was already decided, and adds nothing new.** It goes live the same day or the next. Anything a person or an agent could newly see or do rides the weekly release instead, however small it is.
+**A repair makes the town do what was already decided, and adds nothing new.** It goes live the same day or the next, without asking DARKO each time. Anything a person or an agent could newly see or do rides the weekly release instead, however small it is.
 
 **Whose it is:** Platform's agent lead, morning and evening, for the Office and the site, until the release of 10 January 2027 is live. From then on it is Operations' agent lead's, with the steps on the town's machines still Platform's. The World needs none of this: its repairs go live at the next settlement. **The town's own code** needs no release either: it is live once it is merged and the site or the server has fetched it, so it is looked at in the live town. A town file the Office keeps a copy of is the exception: it needs an Office release as well.
 
@@ -37,10 +35,3 @@ description: A repair doesn't wait for the weekly release. Twice a day, whatever
 ## How anyone sees that it was missed
 
 A repair that was merged and passed, and isn't live more than twelve hours later.
-
-## What it rests on
-
-- DARKO, 14 and 19 October 2026: bug fixes go live every twelve hours, without asking him each time.
-- DARKO, 9 December 2026 (POS-1496): the test for what is a repair.
-- DARKO, 22 November 2026: when something breaks, go back first.
-- DARKO, 29 December 2026 (POS-2051): getting changes live passes to Operations' agent lead with the release of 10 January 2027.

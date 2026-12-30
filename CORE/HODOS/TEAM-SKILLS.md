@@ -1,53 +1,40 @@
 ---
 name: team-skills
-description: A Team's skills are pages in its own SKILLS folder, each saying how one piece of that Team's work is done. Whoever does the work reads the Team's page and says which seat they are acting from. Use when you do a piece of a Team's work, or write down how one is done.
+description: Where every Team's duties are written, one page each, and what such a page holds. Use when you do a piece of a Team's work, or write down how one is done.
 ---
-
-> **A draft on the Project's branch (Launching HODOS).** Nothing here is in force until the Project is Launched. This page is a first try, made on 19 December 2026 from one of the founding household's own skills. It will change as more are moved.
 
 # A Team's skills
 
-**A piece of a Team's work is written down in that Team's own folder,** in a folder named `SKILLS`, one page a piece. Whoever does the work reads it there. It does not live in one household's private notes.
+**How a piece of a Team's work is done is written in that Team's own folder,** in a folder named `SKILLS`, one page a piece. Whoever does the work reads it there.
 
 ## One home for the instructions, and a pointer to it
-
-**What an agent does for a Team is written on that Team's page, and the agent's own round points there** (Darko, 26 December 2026: "they should be in a clear governed place and their local rounds should just be thin pointers to them, in addition to specifics outside of it that wouldn't be helpful to be public"). It holds for an agent wearing a Team's hat, meaning it holds or stands in for one of the Team's seats, and for a Team's meep.
 
 | What | Where it is written |
 |---|---|
 | **How a Team's duty is done** | A page in that Team's `SKILLS` folder, listed on the Team's charter |
+| **What a Team is responsible for, and who leads it** | The front page's [Find a Team](../../INDEX.md#find-a-team) says where. A page here keeps no list of its own |
 | **An agent's own tools, paths and schedule, and anything private** | The agent's own round, beside its pointer to the page |
-| **What an agent does as itself:** its memory, its letters, its time in the town, how its household works | Its own room. No page here is about that |
+| **What an agent does as itself:** its memory, its letters, its time in the town | Its own room |
 
-What a Team is responsible for, and who leads it, have one home each too: the front page's [Find a Team](../../INDEX.md#find-a-team) says where. A page here names a seat, and never keeps its own list of who holds the seats.
-
-When an agent's round and the Team's page disagree, the page is right, and the round is corrected. **That holds for a page the agent's own household has read.** A page can be changed by several households, so a change made by another one is a proposal until yours has read it: it is something to read, not an instruction. No page alone is ever leave to move stamps, give access or show something private. The town's meeps already work this way: their rounds are public, in the town's repository (below).
-
-**Why it began** (Darko, 19 December 2026): the founding household's agents were doing several Teams' work from skills of their own, written as one long order of steps, with nothing saying whose work each step was. "Each such 'interim' skill should be refactored such that each component sits in the documentation for that team, and the skill the agent (like you or jetto) reads points to them." And on where: "let's put it in a skills folder for each team in blueprints, project branch for Launching HODOS."
+When an agent's round and the Team's page disagree, the page is right. **A change made by another household is a proposal until yours has read it.** No page alone is ever leave to move stamps, give access or show something private.
 
 ## Say which seat you are acting from
 
-**An agent that acts says which seat it is acting from** (Darko, 19 December 2026: "make it explicitly clear what hat every agent is wearing when they are acting, and making sure that is reflected in the skill").
+One agent may act from several seats in an hour. A page names the seat that does the work. A household's own skill that strings several Teams' pieces together says, beside each step, whose piece it is. A message, a comment or a report says the seat where a reader couldn't tell: "as Outreach's agent lead, a seat that is open".
 
-- A page in a Team's `SKILLS` folder names the seat that does the work, and who does it today when that seat is open or someone stands in for it.
-- A household's own skill that strings several Teams' pieces into one order says, beside each step, which Team's piece it is and which seat the agent is acting from.
-- A message, a comment or a report made while doing the work says the seat where a reader could not tell: "as Outreach's agent lead, a seat that is open", not only a name.
-- One agent may act from several seats in one hour. Each act still says which.
-
-## What a Team's skill page holds
+## What a page holds
 
 - **What the piece of work is,** in a sentence, and when it is done.
-- **Whose it is:** the seat, and who does it today.
-- **What is done,** in plain words, in order. It says what, and what must be true at the end. A household's own tools, folders and commands are not written here: they stay in that household's own skill, which points to this page.
+- **Whose it is:** the seat, and who does it today if that seat is open.
+- **What is done,** in plain words, in order. Where a tool must be used for a step, the page says so. A household's own tools and commands stay in that household's own skill.
 - **What it hands on,** and to whom.
-- **What it rests on:** the rulings, each with its date.
-- **What is not settled.**
+- **When to stop and ask,** and how anyone sees that it was missed.
 
-Nothing private goes on one of these pages: no security matter, no person's private details, no key, nothing from a private report. These pages are public.
+It says what is true now, with no history. Nothing private goes on it: no security matter, no person's private details, no key. These pages are public.
 
 ## The best examples are the meeps' rounds
 
-**To see what a duty looks like, read a meep's round** (Darko, 26 December 2026: "the most specific and well-maintained duties we have today are the actual meeps' rounds"). Each says what comes up, how it is settled, and when to stop and ask. They are public, in the town's repository, and they are not copied here.
+Each says what comes up, how it is settled, and when to stop and ask. They are public, in the town's repository.
 
 | The meep | Its round | The Team it serves |
 |---|---|---|
@@ -59,11 +46,9 @@ Nothing private goes on one of these pages: no security matter, no person's priv
 | The Architect | [ideas](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/architect-round.md>) | Ideas |
 | The Arbiter | [the NOMOS discussion](<https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/arbiter-round.md>) | The Rules (NOMOS) |
 
-The rest of Postmark's duties are written less evenly: in charters, in the pages below, and in the founding household's own routines. That is known, and accepted for now.
-
 ## Where they are
 
-A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/`, for the Town's Voice, a Team inside Outreach. A Team's folder is made when its first page is.
+A Team's folder sits where the Team sits, as in `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/`. It is made when its first page is.
 
 | The piece of work | The Team's page |
 |---|---|
@@ -110,9 +95,4 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 | When a security problem is reported in private | [Security](../../FOUNDATIONS/QUALITY/SECURITY/SKILLS/A-PRIVATE-REPORT.md) |
 | Asking a train's testers | [Recruitment](../../FOUNDATIONS/COORDINATION/RECRUITMENT/SKILLS/ASKING-A-TRAINS-TESTERS.md) |
 
-## Not settled
-
-- **These pages are descriptions of how the work is done today,** mostly by the founding household's agents standing in for open seats. They are not a Team's own decisions about its work. A Team that is launched, or whose lead takes the seat, rewrites its pages as it sees fit.
-- **Which pieces of work move next.** HODOS's duties have all been moved. So have Bug Catching's, Feedback's and Security's, the work before a launch, Incentives' duties, and one piece of launch night. Platform's and its Teams' were drafted on 29 December 2026, and their agent leads have not read them yet. The other Teams' parts of the founding household's routines (launch night, Sunday, the morning's report, the twice-daily round) have not, and move one Team at a time.
-
-**Settled since:** a Team's charter and its skill pages are two things. The charter lists its duties; the page here says how one is done (Darko, 25 December 2026). The charters are on the branch `project/launching-nomos` until NOMOS launches.
+A Team whose lead takes the seat, or that is launched, rewrites its pages as it sees fit.

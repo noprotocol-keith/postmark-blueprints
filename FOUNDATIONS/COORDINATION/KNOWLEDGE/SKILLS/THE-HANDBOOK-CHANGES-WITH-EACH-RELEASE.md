@@ -3,8 +3,6 @@ name: the-handbook-changes-with-each-release
 description: Knowledge's duty of keeping the residents' handbook true. Its changes for a release are written before the launch and go live with it, and once a week every decision that changes a page without any release behind it is carried into one. Use on the Friday before a launch, at the launch, and on Sunday.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 26 December 2026 out of the founding household's own rounds. How a Team's skill is written: [A Team's skills](../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # The handbook changes with each release
 
 **The handbook says what is true today.** So its changes are part of a release, not something done after it.
@@ -41,12 +39,3 @@ Every decision of the week ends one of two ways: the page it changes, or "change
 ## How anyone sees that it was missed
 
 A resident who followed a page and was refused.
-
-## What it rests on
-
-- Darko, 26 December 2026: the handbook is updated "*as part of* each release, not after".
-- Darko, 2 December 2026: what is decided, as well as what ships, reaches the handbook every week.
-
-## Not settled
-
-- **Who keeps the handbook for good.** The Handbook Project, led by Coordination's human lead, writes its style guide first.

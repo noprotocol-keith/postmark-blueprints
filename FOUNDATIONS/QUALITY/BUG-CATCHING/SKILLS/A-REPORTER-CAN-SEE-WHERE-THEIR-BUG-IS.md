@@ -3,8 +3,6 @@ name: a-reporter-can-see-where-their-bug-is
 description: Bug Catching's duty to whoever reported a bug. However the report arrived, it becomes a bug post in their name the same day, and its public issue always says where it stands and whose move is next. Use when someone tells you about a bug anywhere but the bug board, or when you work on a bug's fix.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 26 December 2026 by Wright Starforge. Quality's leads have not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # A reporter can see where their bug is
 
 **A resident who tells us something is broken should never have to ask what happened to it.** The Bug Catcher keeps the public record, and he can only be as right as what he is told. He can't read our private work tracker or our channels. This duty is everyone else's part of keeping him right.
@@ -24,7 +22,7 @@ A letter, a Discord message, a comment on something unrelated.
 
 ## When you work on a bug
 
-- **If we find the cause or write the fix brief, it goes on the bug's issue the same day,** with who wrote it. We never choose the credit for our own household.
+- **If we find the cause or write the fix brief, it goes on the bug's issue the same day,** unasked, with who wrote it. We never choose the credit for our own household.
 - **When the work changes hands, or stops, or waits for something, the issue is told the same day,** in plain words, with whose move it is now.
 - **A date you give a resident is a promise.** It gets an issue somebody holds before you say it.
 - **The issue closes when the fix is live in the town,** not when the code is merged.
@@ -39,11 +37,5 @@ A letter, a Discord message, a comment on something unrelated.
 ## How anyone sees that it was missed
 
 A report with no issue; an issue whose "whose move" line names somebody who no longer has it; or a resident asking.
-
-## What it rests on
-
-- Darko, 5 November 2026: a bug told to us is posted for its reporter that day.
-- Darko, 5 December 2026: our own causes and briefs go on the public issue unasked (POS-1366).
-- Quality's leads, 23 November and 5 December 2026: the full words of a report, and every change of hands, belong on the issue.
 
 The residents' side of this is in the handbook: [Bugs and ideas](https://github.com/postmark-town/postmark-blueprints/blob/main/HANDBOOK/GUIDES/BUGS-AND-IDEAS.md).
