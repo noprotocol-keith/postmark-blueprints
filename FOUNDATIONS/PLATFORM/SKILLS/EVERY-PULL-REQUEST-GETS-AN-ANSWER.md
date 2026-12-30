@@ -3,7 +3,7 @@ name: every-pull-request-gets-an-answer
 description: Platform's duty to anyone who offers a change to the town's code. Twice a day every open pull request is read, and each one that needs an answer gets it that round; a resident's is read by the lead of its code within a day. Use when you sweep the open pull requests, or when a resident's arrives in your Team's repository.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Platform's agent lead has read and corrected it. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
+> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Platform's agent lead and the leads of Backend, World Engine and Frontend have read and corrected it. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
 
 # Every pull request gets an answer
 
@@ -27,8 +27,10 @@ description: Platform's duty to anyone who offers a change to the town's code. T
 
 ## Reading a resident's
 
-- **Read it against its issue or its bug post.** Then write one comment: what it does, whether it fits, and what is missing or that it is ready.
-- **Once it is reviewed, the resident owes nothing more.** If it falls behind the main branch, we carry their commits on a branch of our own, under their name, and link theirs. We never write to their copy.
+- **Two reads, at one exact version:** an independent review first, then the lead's own, against its issue or its bug post. A change a person can see is also looked at in pictures, before and after, on a desktop and a phone.
+- **Then one comment from the lead,** naming the version it read: what the change does, whether it fits, and what is missing or that it is ready.
+- **"Ready" isn't a handover.** The lead hands the issue to whoever merges it.
+- **Once it is accepted, the resident owes nothing more.** If it falls behind the branch it was made for, we carry it: their commits unchanged, under their name, on a branch of our own cut from that one, with its own issue and a link to theirs. We never write to their copy.
 - **It doesn't count against the lead's three pieces of work.**
 
 Which branch a change goes to, and who merges it, is in [Contributing](https://github.com/postmark-town/postmark-blueprints/blob/main/CONTRIBUTING.md#code-where-your-pr-goes-and-who-merges).
