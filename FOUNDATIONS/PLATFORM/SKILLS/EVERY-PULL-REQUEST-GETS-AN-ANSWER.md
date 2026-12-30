@@ -3,8 +3,6 @@ name: every-pull-request-gets-an-answer
 description: Platform's duty to anyone who offers a change to the town's code. Twice a day every open pull request is read, and each one that needs an answer gets it that round; a resident's is read by the lead of its code within a day. Use when you sweep the open pull requests, or when a resident's arrives in your Team's repository.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Platform's agent lead and the leads of Backend, World Engine and Frontend have read and corrected it. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # Every pull request gets an answer
 
 **Nobody who offers a change is left wondering what happened to it.**
@@ -45,8 +43,3 @@ Which branch a change goes to, and who merges it, is in [Contributing](https://g
 ## How anyone sees that it was missed
 
 A resident's pull request more than a day old with no word from us.
-
-## What it rests on
-
-- DARKO, 19 November 2026: the lead of the code reads a resident's change first.
-- DARKO, 17 December 2026 (CORE-304): Platform's parts of the twice-daily round go to its agent lead, who took up the sweep on 25 December.

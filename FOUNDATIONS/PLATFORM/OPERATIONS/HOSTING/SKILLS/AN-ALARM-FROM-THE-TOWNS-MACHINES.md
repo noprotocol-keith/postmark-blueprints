@@ -3,11 +3,9 @@ name: an-alarm-from-the-towns-machines
 description: What Hosting does when the town's own watch says something is down, slow, late or full. Read the cause first, do what can be undone, ask before what can't, and say when it is well again. Use when an alarm rings, or when somebody says the site or the Testing site isn't working.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Hosting's agent lead has read and corrected it. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
->
-> **This page names no machine and no weakness, and never will.**
-
 # An alarm from the town's machines
+
+**This page names no machine and no weakness, and never will.**
 
 **One watch looks at everything the town runs on.** The machines behind it, where our own tools run, have a second one, which rings only in the house. One Team answers both.
 
@@ -23,13 +21,13 @@ description: What Hosting does when the town's own watch says something is down,
 6. **Read the watch's next result.** It is over when the watch says so, not when the fix is in.
 7. **Write on the issue** what it was, what was done, and what would stop it coming back.
 
-**When space runs out,** only what the town makes again by itself is cleared. Anything else is copied somewhere safe, and the copy is checked, before it is moved off.
+**When space runs out,** only what the town makes again by itself is cleared. Always archive rather than delete: anything else is copied somewhere safe, and the copy is checked, before it is moved off.
 
 **When a fix changes how a machine is set up,** the same change goes into the town's code that day. Otherwise the next release brings the old way back.
 
 ## After the town has been down
 
-Core's agent lead reads which residents' events ran while it was down, and what each one lost, and gives DARKO the list. He writes to the hosts himself.
+Residents' events come first. Core's agent lead reads which residents' events ran while it was down, and what each one lost, and gives DARKO the list. He writes to the hosts himself.
 
 ## When to stop and ask
 
@@ -42,10 +40,3 @@ Core's agent lead reads which residents' events ran while it was down, and what 
 ## How anyone sees that it was missed
 
 An alarm that is still ringing, with nobody's name on it.
-
-## What it rests on
-
-- DARKO, 9 December 2026: a step that can be cleanly undone is Platform's, and he is told after.
-- DARKO, 17 December 2026: a step that destroys or rewrites records needs his yes first.
-- DARKO, 22 November 2026: after the town has been down, residents' events come first.
-- DARKO, 1 December 2026: "We should always archive rather than delete."

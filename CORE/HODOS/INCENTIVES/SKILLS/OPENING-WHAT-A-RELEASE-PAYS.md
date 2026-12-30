@@ -3,8 +3,6 @@ name: opening-what-a-release-pays
 description: Incentives' piece of a launch night. When a release brings a new quest or changes what stamps pay, see that it is truly open and paying before the town is told. Use on launch night, before the release notes go out.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is meant to be done. How a Team's skill is written: [A Team's skills](../../TEAM-SKILLS.md).
-
 # Opening what a release pays
 
 A new quest can be live on the board and still pay nothing: it pays only once its opening day is written into the town's mint. A household told about it that night would do the work and earn nothing. So what a release pays is opened before anyone is told.
@@ -21,11 +19,3 @@ A new quest can be live on the board and still pay nothing: it pays only once it
 ## What it hands on
 
 - To the launch's own issue: the list, each one read as open, or named as not.
-
-## What it rests on
-
-- The founding household's launch steps, November 2026. In week 47 the Hearth quest's opening day was missed.
-
-## Not settled
-
-- Whether this is read with Shipping's other launch steps, or stays a separate look.

@@ -3,8 +3,6 @@ name: what-the-checks-and-other-teams-raise
 description: Twice a day a set of automatic checks reads the town's machinery, and the other Teams' updates say what they need from Platform. Every line that needs somebody is acted on or handed to its Team the same round. Use at the morning and evening round, or when the checks have not run.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own rounds. Platform's agent lead has read and corrected it. How a Team's skill is written: [A Team's skills](../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # What the checks and the other Teams raise
 
 **A check that finds something is only useful if somebody acts on it.** The checks cover, among other things, the settlements, the releases, the town's machines and the meeps.
@@ -33,12 +31,3 @@ description: Twice a day a set of automatic checks reads the town's machinery, a
 ## How anyone sees that it was missed
 
 The same line stands in two rounds with nothing written about it, or a day passes with no record of a round.
-
-## What it rests on
-
-- DARKO, 17 December 2026 (CORE-304): these parts of the twice-daily round are Platform's.
-
-## Not settled
-
-- **Whether this is Platform's or Operations'.** The draft charters give the checks as a whole to Operations, since one set feeds all three of its Teams. Platform's agent lead reads them today.
-- **How a Team marks another Team's ask as answered.** There is no place for it yet, so the answer goes on the issue.

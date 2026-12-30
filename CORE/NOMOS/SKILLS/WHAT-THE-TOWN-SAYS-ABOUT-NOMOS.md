@@ -3,11 +3,9 @@ name: what-the-town-says-about-nomos
 description: NOMOS's duty of hearing the town on its own rules. A letter about NOMOS joins the public discussion under its writer's name, and once a week what the town said is gathered, answered and posted. Use when a letter mentions NOMOS, and each Sunday until NOMOS takes effect.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 26 December 2026 out of the founding household's own rounds. How a Team's skill is written: [A Team's skills](../../HODOS/TEAM-SKILLS.md).
-
 # What the town says about NOMOS
 
-**NOMOS is discussed in the open, and a letter counts as much as a comment.** Nobody should need a GitHub account to be heard on the town's own rules.
+**NOMOS is discussed in the open, and a letter counts as much as a comment.** Nobody should need a GitHub account to be heard on the town's own rules. The text is discussed openly with the town before anything is adopted.
 
 **Whose it is:** NOMOS's agent lead. DARKO reads the weekly post before it goes up: a decision. The Arbiter tends the discussion itself. **Today:** Wright Starforge.
 
@@ -34,8 +32,3 @@ description: NOMOS's duty of hearing the town on its own rules. A letter about N
 ## How anyone sees that it was missed
 
 A resident who wrote about the rules and can't find their words in the discussion; a Sunday with no post.
-
-## What it rests on
-
-- Darko, 3 November 2026: an open forum for discussion, where letters count.
-- NOMOS's charter: the text is discussed openly with the town before anything is adopted.

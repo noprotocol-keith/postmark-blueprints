@@ -3,13 +3,11 @@ name: an-issues-state-says-what-is-true
 description: HODOS's duty of keeping each issue's state on Linear equal to what has really happened to the work. An issue moves when its work goes live, and one whose state has stopped being true is caught and corrected. Use twice a day, after a release goes live, and after the World's settlement.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 26 December 2026. How a Team's skill is written: [A Team's skills](../TEAM-SKILLS.md).
-
 # An issue's state says what is true
 
 **Anyone who reads an issue's state should be able to believe it.** Most moves happen by themselves, when a pull request opens or merges. This duty is what is left: the moves nothing makes, and the states that have gone stale. What each state means is on [Checking Linear](../CHECKING-LINEAR.md) § What the states mean.
 
-**Whose it is:** HODOS's agent lead. **Today:** Wright Starforge does it, standing in. Writing this page hands it to nobody.
+**Whose it is:** HODOS's agent lead. **Today:** Wright Starforge does it, standing in.
 
 **What it is not.** Who holds an issue, and whether they know, is the keeper's ([Keeping Linear true](KEEPING-LINEAR-TRUE.md)). A Project's Stage is never moved from here.
 
@@ -30,7 +28,9 @@ description: HODOS's duty of keeping each issue's state on Linear equal to what 
 | **It waits on another issue and does not say Gated** | Gated, linked to the issue it waits on |
 | **It needs a decision, and the decision has been given** | The answer goes into its Rulings. Passing it to whoever acts next is the keeper's ([Keeping Linear true](KEEPING-LINEAR-TRUE.md) § Every turn has a holder) |
 
-**An issue that waits says what it really waits for.** If that is a release, it names the release ("when week 54 ships"), never a guessed day. A date is written only when the date is real: a promise, an event, a fixed clock.
+A release's own issues are moved after the launch, and checked again when the week closes ([Closing the week on Linear](CLOSING-THE-WEEK-ON-LINEAR.md)).
+
+**An issue that waits says what it really waits for.** If that is a release, it names the release ("when week N ships"), never a guessed day. A date is written only when the date is real: a promise, an event, a fixed clock.
 
 ## The rules
 
@@ -48,15 +48,3 @@ description: HODOS's duty of keeping each issue's state on Linear equal to what 
 ## How anyone sees that it was missed
 
 An issue that says Shipped for something a household cannot find in the town, or one that says On the Train after that train has launched.
-
-## What it rests on
-
-- Darko, 13 December 2026: "linear should be considered HODOS, not coordination".
-- Darko, 11 October 2026: the slowest piece decides an issue's state; Shipped is for the official roads, and Hotfixed is kept apart.
-- Darko, 17 November 2026: a date used only as a reminder is "contrived".
-- Darko, 26 December 2026: this page, and [closing the week](CLOSING-THE-WEEK-ON-LINEAR.md), are HODOS's to have written (CORE-366).
-
-## Not settled
-
-- **Whether a release's own issues are moved by whoever runs the release.** Operations' agent lead runs it from week 54. Today they are moved after the launch, and checked again when the week closes.
-- **Who takes this over,** and when.
