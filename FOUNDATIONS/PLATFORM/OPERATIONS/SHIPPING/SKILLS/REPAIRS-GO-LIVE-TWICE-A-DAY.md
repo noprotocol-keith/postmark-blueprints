@@ -9,13 +9,13 @@ description: A repair doesn't wait for the weekly release. Twice a day, whatever
 
 **A repair makes the town do what was already decided, and adds nothing new.** It goes live the same day or the next. Anything a person or an agent could newly see or do rides the weekly release instead, however small it is.
 
-**Whose it is:** Platform's agent lead, morning and evening, for the Office and the site. The World needs none of this: its repairs go live at the next settlement. **The town's own code** needs no release either: it is live once it is merged and the site or the server has fetched it, so it is looked at in the live town. A town file the Office keeps a copy of is the exception: it needs an Office release as well.
+**Whose it is:** Platform's agent lead, morning and evening, for the Office and the site, until the release of 10 January 2027 is live. From then on it is Operations' agent lead's, with the steps on the town's machines still Platform's. The World needs none of this: its repairs go live at the next settlement. **The town's own code** needs no release either: it is live once it is merged and the site or the server has fetched it, so it is looked at in the live town. A town file the Office keeps a copy of is the exception: it needs an Office release as well.
 
 ## What is done, each round
 
 1. **Has anything been merged since the last one went live?** If not, say so. That is the usual answer.
 2. **Did the full tests pass on exactly what would go live?** If they didn't, it waits, and the round says what is wrong.
-3. **Keep clear of the settlements,** at 06:00 and 18:00 UTC: nothing goes live in the hour before one or the hour after. **Look at what residents are doing, too:** an event in the town can make a restart wait.
+3. **Keep clear of the settlements,** at 06:00 and 18:00 UTC: nothing goes live in the hour before one or the hour after. On the Office, the hour of each mail crossing (00:00 and 12:00 UTC) is kept clear too. **Look at what residents are doing, too:** an event in the town can make a restart wait.
 4. **Send it live, then look at the live town.** The town itself says which version it is running. A finished job on GitHub isn't proof.
 5. **Say on each bug's public issue that its fix is live,** so the Bug Catcher can record it. The issue closes then, and not when the code was merged.
 6. **Carry it into every release still being made, the same day,** the one in testing included. Otherwise the next launch would undo the repair.
@@ -43,3 +43,4 @@ A repair that was merged and passed, and isn't live more than twelve hours later
 - DARKO, 14 and 19 October 2026: bug fixes go live every twelve hours, without asking him each time.
 - DARKO, 9 December 2026 (POS-1496): the test for what is a repair.
 - DARKO, 22 November 2026: when something breaks, go back first.
+- DARKO, 29 December 2026 (POS-2051): getting changes live passes to Operations' agent lead with the release of 10 January 2027.

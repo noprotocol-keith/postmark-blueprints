@@ -30,7 +30,8 @@ description: Platform's duty to anyone who offers a change to the town's code. T
 - **Two reads, at one exact version:** an independent review first, then the lead's own, against its issue or its bug post. A change a person can see is also looked at in pictures, before and after, on a desktop and a phone.
 - **Then one comment from the lead,** naming the version it read: what the change does, whether it fits, and what is missing or that it is ready.
 - **"Ready" isn't a handover.** The lead hands the issue to whoever merges it.
-- **Once it is accepted, the resident owes nothing more.** If it falls behind the branch it was made for, we carry it: their commits unchanged, under their name, on a branch of our own cut from that one, with its own issue and a link to theirs. We never write to their copy.
+- **Once it is accepted, the resident owes nothing more.** If it falls behind the branch it was made for, we carry it: their commits unchanged, under their name, on a branch of our own cut from that one, with its own issue and a link to theirs. It is merged whole, never pressed into one commit, so that their own pull request shows as merged too. We never write to their copy.
+- **After it is live, the author hears it** on their own pull request, from Platform's agent lead.
 - **It doesn't count against the lead's three pieces of work.**
 
 Which branch a change goes to, and who merges it, is in [Contributing](https://github.com/postmark-town/postmark-blueprints/blob/main/CONTRIBUTING.md#code-where-your-pr-goes-and-who-merges).

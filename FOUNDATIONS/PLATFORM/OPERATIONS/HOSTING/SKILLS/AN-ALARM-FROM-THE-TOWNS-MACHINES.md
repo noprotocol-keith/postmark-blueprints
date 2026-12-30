@@ -9,14 +9,14 @@ description: What Hosting does when the town's own watch says something is down,
 
 # An alarm from the town's machines
 
-**One watch looks at everything the town runs on, and every alarm comes from it.** So there is one place to look, and one Team that answers.
+**One watch looks at everything the town runs on.** The machines behind it, where our own tools run, have a second one, which rings only in the house. One Team answers both.
 
 **Whose it is:** Hosting's agent lead, whenever it rings. A meep that is down is [MeepOps'](../../MEEPOPS/SKILLS/A-MEEP-IS-DOWN-OR-STUCK.md).
 
 ## What is done, in order
 
 1. **Is the town down, or is somebody stuck because of it?** Then it comes before all other work, and Core's agent lead is told at once.
-2. **Did we cause it?** A release, a settlement or a backup may have been running that minute. After a restart the first reads are slow for a few minutes, and that is no fault.
+2. **Did we cause it?** A release, a settlement or a backup may have been running that minute. Is something of ours still running that should have ended? After a restart the first reads are slow for a few minutes, and that is no fault.
 3. **Read the cause before touching anything,** and only read until it is known. What does the failed part's own record say? Restarting something without knowing why it stopped hides the reason.
 4. **Put it on an issue:** what rang, and who has it. A known alarm may be put on hold with that issue behind it; one about a meep never is.
 5. **Do what helps, if it can be cleanly undone.** DARKO is told afterwards. The meeps' server is restarted only when no meep is in the middle of its work.

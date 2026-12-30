@@ -13,7 +13,7 @@ description: Twice a day a set of automatic checks reads the town's machinery, a
 
 ## What is done, each round
 
-1. **Did the checks run?** If the result is missing or more than two hours old, say so and have the checks read by hand. An old result is never read as today's.
+1. **Did the checks run?** If the result is missing or more than two hours old, say so and have the checks read by hand. An old result is never read as today's. Read the machines' own readings too: how full, how busy.
 2. **Read each line that needs somebody.** Look at the thing itself before acting: a check can be wrong, and the live reading wins over the check.
 3. **Act on it, or hand it to the Team it belongs to,** the same round. A line that is expected, because something is switched off on purpose, is said to be expected.
 4. **If the same line comes back,** fix what causes it. If the check is wrong, fix the check.

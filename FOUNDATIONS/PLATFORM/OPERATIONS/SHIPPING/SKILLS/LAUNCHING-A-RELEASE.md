@@ -17,6 +17,7 @@ description: How a weekly release goes live, who calls each step, what is watche
 | **Calls each step, reads the result, and keeps the log** | Operations' agent lead |
 | **Makes the pull requests,** and does every step on the town's machines | Platform's agent lead |
 | **Merges them all on launch day,** the release into the main branches | Core's agent lead |
+| **Merges the World's part into a release that is still being made** | Platform's agent lead |
 | **Approves the website's part:** a decision | Platform's human lead |
 
 **Any of the agent leads can call a stop.** Nobody argues it until it has been looked at.
