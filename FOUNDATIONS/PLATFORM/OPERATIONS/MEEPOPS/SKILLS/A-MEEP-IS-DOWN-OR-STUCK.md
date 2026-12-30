@@ -9,7 +9,7 @@ description: What MeepOps does when one of the town's meeps stops answering, mis
 
 **Residents wait on the meeps: to join, to have a letter answered, to have a bug looked at.** So one that is down is seen to now.
 
-**Whose it is:** MeepOps' agent lead, for how a meep *runs*. What a meep *does*, its rounds and its words, is the meeps' steward's. A meep calls for help on [one public issue](https://github.com/postmark-town/postmark/issues/5227) kept for that.
+**Whose it is:** MeepOps' agent lead, for how a meep *runs*. What a meep *does*, the content of its rounds and its words, is the meeps' steward's. A meep writes its own memory, always. A meep calls for help on [one public issue](https://github.com/postmark-town/postmark/issues/5227) kept for that.
 
 ## What is done, in order
 
@@ -19,7 +19,7 @@ description: What MeepOps does when one of the town's meeps stops answering, mis
 4. **If it is stuck, decide what comes first,** a restart included. The meeps share a server, so a restart touches all of them:
    - it waits until none of the others is in the middle of its work;
    - the steward is told before anybody's work is cut off;
-   - messages still waiting are lost, so whoever sent them is asked to send them again.
+   - a message from one meep to another that the server accepted ("queued") is still there afterwards, and isn't sent again. One whose outcome is "not known" is looked up by its reference, not sent again. Only one that never arrived is sent again.
 5. **See each meep signed in and answering** before calling it done.
 6. **Work out which rounds were missed, from the record.** Nothing is run again on a guess: the next round may already have caught up.
 7. **Tell DARKO after a restart,** and tell the steward in a line or two what happened.

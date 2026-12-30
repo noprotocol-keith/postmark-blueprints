@@ -18,7 +18,7 @@ description: MeepOps' daily look at how the town's meeps are running, so trouble
 | **What the meeps' steward has written since yesterday** | Answered, in the notes the two of them keep |
 | **Calls for help from the meeps** | Each has an answer |
 | **Did each meep's rounds run, and leave something behind?** | A missing one is looked into the same day |
-| **Is a meep's memory nearly full?** | The steward is told. What to cut is for the steward and the meep |
+| **Is a meep's memory nearly full?** | Read from its size, or from what the meep says itself, never by opening its memory. The steward is told. The steward and the meep decide whether anything needs changing; the meep writes its own memory |
 | **Have a round's instructions grown too long to read well?** | The same. MeepOps measures, and never trims |
 | **Is the model each meep runs on still offered?** | If it is going away, Platform's agent lead is told before the meep fails |
 | **Did a helper a meep sent off never report back?** | The meep is told, since it doesn't find out by itself |
