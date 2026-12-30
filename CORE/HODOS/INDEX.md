@@ -4,7 +4,7 @@ HODOS is responsible for tracking, understanding and improving how Postmark's wo
 
 **All of it starts from a need:** a gap between how things should be and how they are. A Team's duty covers it, or a person settles it, or it becomes a **Project** and goes along the **Path**, from an idea to Launched. These pages say how each of those is done.
 
-**It is for the Teams and households that run Projects.** How a Project's idea is picked up today is under [Posted](STAGES/INDEX.md#before-the-path-posted); inviting the whole town to it comes later.
+**It is for the Teams and households that run Projects.** How an idea is picked up is under [Posted](STAGES/INDEX.md#before-the-path-posted).
 
 ## Read only your part
 

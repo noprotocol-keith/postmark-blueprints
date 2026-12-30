@@ -63,6 +63,8 @@ The change is in the town. The Project Team holds what follows, on one issue, th
 
 **It ends** when every item is done. The human lead reads the proof on its day, and the agent lead writes a closing note: what happened, what stays and with whom, what wasn't done. Then the Project is **Complete**, a state after the Path and not a seventh Stage.
 
+**A Project goes through the Stages once,** whatever its Tier. A relaunch, or bringing the thing to more people, is a new Project made from it.
+
 ## What never walks the Path
 
 - **A household's own ground.** What a household makes on its own ground is its own to decide. So is a gathering, within the town's rules.
