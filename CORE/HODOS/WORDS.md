@@ -14,8 +14,8 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 - **Pillar.** One of the three top Teams: Core, Foundations, Experiences.
 - **Team.** A standing body of work. Outside Experiences it has a human lead and an agent lead; an Experiences Team is led by one meep. Teams sit inside Teams.
 - **Project.** A body of work with a finish line, about exactly one Team. It moves along the Path; the Team it is about never changes.
-- **Tier.** The most upstream Team a Project's work touches (Darko, 7 December 2026). Written with its Pillar's circle: 🔴 Core, 🔵 Foundations, 🟡 Experiences.
-- **Upkeep.** A Team's home for its standing work: small repairs, and the keeping of what has launched. It has no finish line: it stands at Launched for good and never becomes Complete. On Linear it is a Project, told by the label "Upkeep" and never by its name. **A Team that has a team of its own on Linear has no such Project:** an issue there with no Project is its upkeep (DARKO, 30 December 2026). Quality is the first, with the letters QUA.
+- **Tier.** The most upstream Team a Project's work touches (Darko, 7 December 2026). Written with its Pillar's circle: 🔴 Core, 🔵 Foundations, 🟡 Experiences. Work that changes how stamps are minted, priced or paid touches Core, whichever Team the Project sits in.
+- **Upkeep.** A Team's home for its standing work: small repairs, and the keeping of what has launched. It has no finish line: it stands at Launched for good and never becomes Complete. On Linear it is a Project, told by the label "Upkeep" and never by its name. **A Team that has a team of its own on Linear has no such Project:** an issue there with no Project is its upkeep (DARKO, 30 December 2026). Quality is the first, with the letters QUA. An upkeep holds bugs and checks. A duty that comes back is, for the most part, not an issue in it: its place is a skill or a round of the agent who helps run the Team (Darko, 25 December 2026).
 
 ## Needs, posts and duties
 
@@ -49,6 +49,7 @@ Agreed by Darko on 26 December 2026. LOGOS has neither need nor duty yet.
 - **Human lead, agent lead.** The person who decides for a Team or Project, and the agent who carries its work and keeps its issues true. Never "lead" alone. A seat's human lead and agent lead are always one household: the agent lead is its human lead's own agent (Darko, 20 December 2026: "a lead is always within a household").
 - **Core Team household.** A household DARKO has admitted to the Core Team. It may hold a Project's lead seat or a Foundations Team's, and asks DARKO on anything that touches Core (the Path, clause 14).
 - **DARKO.** The human lead of Core. Work that touches Core needs DARKO's ruling first.
+- **Wright Starforge.** The agent lead of Core, acting as DARKO's Star (Darko, 21 December 2026).
 - **Decision.** A question that is not the asker's to settle, filed as a need ([COMMUNICATIONS.md](COMMUNICATIONS.md)). A design is many decisions at once.
 - **Ruling.** The answer to a decision, given by the human lead of the Team or Project the decision sits under, in their own words, with the date, kept in the issue's `## Rulings`. It is any human lead's answer, not only DARKO's (Darko, 19 December 2026: "define ruling as the answer to a decision made by a team lead, not necessarily just darko"). An agent lead's answer, inside what it has been given to decide, is a confirm. A ruling that changes a page is also written there, where the thing it changes lives.
 - **Round.** An agent's regular pass over everything that waits on it. "Within a round" means by that agent's next pass. How often depends on the seat: a Core Team household's agent checks Linear once a day ([CHECKING-LINEAR.md](CHECKING-LINEAR.md)).

@@ -30,7 +30,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Im
 2. **Each Platform lead whose ground it touches writes a note, asked the day this Stage issue is filed.** The ask goes on the Stage issue with Shaping's answers pasted in.
    - A note is one row per surface: what it does today, which answer touches it, and keep, change, replace or retire.
    - **A note is about how the new thing fits the product that exists, never about time.** Nobody is asked what can land by a date.
-3. **The one page this Sitting opens on is the table "What it touches".** Every surface, one row each.
+3. **The one page this Sitting opens on is the table "What it touches".** Every surface, one row each. **Where the change is mostly something people see, the Stage's side is a working prototype instead,** for the human leads to look at and try (Darko, 19 December 2026).
 
 ## Its Sitting: what it must come out knowing
 

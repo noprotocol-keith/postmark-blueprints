@@ -32,7 +32,7 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 - **Who does it.** Core, with the Project Team.
 - **How it ends.** All of Shaping's Doing is done (clause 11): the law it changes is written on the Project's own branch, kept apart from the text in force; a Stage issue exists for each Stage still ahead, each the Slice of the Team that owns that Stage; the Project is placed (the Team it is about, its Tier, its human lead and agent lead); the idea's author and stakers have heard what was decided; and DARKO has seen the closing list before he calls it done (29 December 2026). Then the next Stage opens by holding its Sitting, after a pause ("it gives me built-in time for something to marinate before I actually head to implementation", Darko, 4 December 2026).
 - **Its page.** [SHAPING.md](SHAPING.md): its five Steps (one for each Lens, with its questions and what it hands on, then the Doing, the four items above).
-- **Its Tier.** A Project's Tier is the most upstream Team its work touches (Darko, 7 December 2026). A Project whose Shaping touches nothing in Core is a Foundations Tier Project, and its Shaping is a few lines.
+- **Its Tier.** A Project's Tier is the most upstream Team its work touches (Darko, 7 December 2026). A Project that touches nothing in Core is a Foundations Tier Project. **Every Project has a real Shaping, whatever its Tier** (Darko, 28 December 2026): what it changes in Core is Core's part, which for a Foundations Tier Project is four short answers, and what it changes in Foundations is Foundations' part, shaped as fully as it needs. Which seats hold Foundations' part is not decided.
 
 ## Implementing (most often Platform: the Team that best knows the build, chosen at Shaping)
 

@@ -38,7 +38,7 @@ Read the factual scope completely, with pagination where required. A title-only 
 
 **It is clear, and this seat hands it on, when one of these is true:**
 
-| What the record shows | Who it is assigned to |
+| What Linear shows | Who it is assigned to |
 |---|---|
 | The Project has reached this Stage, and its Stage issue has nobody | The Project's human lead, who always goes first; the issue goes to Needs a Sitting |
 | The Project's side is signed off in the issue's Rulings | The Stage Team's human lead |
