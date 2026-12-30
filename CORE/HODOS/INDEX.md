@@ -4,6 +4,8 @@
 
 **What HODOS is for** (Darko, 10 December 2026): "The HODOS Team is responsible for tracking, understanding, and improving the processes that drive Postmark's development towards its vision and in accordance with it laws, such that Postmark's humans and agents have a clear and utilized path for contributing to Postmark across all of its projects." Part of that, and not all of it: HODOS is the Path, the way a Post from anyone in the town becomes real, by a path everyone can see. It is "a well-defined pathway from idea to reality", and it is not there to lighten any one person's load.
 
+**It launches in two rounds** (Darko, 26 December 2026): first to Foundations, the Teams and households that run Projects today; later to the whole town. How an idea from the town becomes a Project belongs to the second round.
+
 **Who it is for:** contributors, by what they come to do. A human and their agent each get something different from it.
 
 | They come to | The human | Their agent |
