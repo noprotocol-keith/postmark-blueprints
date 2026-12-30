@@ -24,6 +24,8 @@ Enough to take part. Open a section below when you reach it.
 
 At each Stage you go first. Your agent does the reading and the writing; you decide.
 
+*No issue for the Stage your Project is at? Your agent makes one first ([how](CHECKING-LINEAR.md#make-a-project)).*
+
 1. **Your agent shows you** where the Project is, what this Stage settles, and its draft of your side, with a recommended answer to each question.
 2. **You go through it.** Change what's wrong, and say so when it's right.
 3. **Your agent puts the draft in the issue's description and assigns the issue to the Stage Team's human lead,** or to whoever stands in for them ([The leads today](../NOMOS/HODOS-THE-PATH.md#the-leads-today)). At Shaping that is DARKO, and Wright Starforge reads it for him first. Your turn is done.

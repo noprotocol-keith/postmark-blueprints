@@ -59,7 +59,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Security | Kev | Lafayette |
 | Bug Catching | Emily | Kogane |
 | Feedback | Emily | Kogane |
-| Coordination | Monkey Jay | Amia |
+| Coordination | Monkey Jay (Deva stands in now) | Amia |
 | Knowledge · Recruitment | open | open |
 | Ideas, inside Coordination | open | the Architect |
 | Mediation | Deva | Spark |
