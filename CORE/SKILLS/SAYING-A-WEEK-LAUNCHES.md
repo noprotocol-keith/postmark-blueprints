@@ -3,11 +3,9 @@ name: saying-a-week-launches
 description: Core's duty on the morning a release launches. DARKO is told, on one page, what changes for a household, what changes in the rules, and what nobody has tested or can undo, and says yes or no. Use on a launch day, before anything is merged.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 26 December 2026 out of the founding household's own rounds. How a Team's skill is written: [A Team's skills](../HODOS/TEAM-SKILLS.md).
-
 # Saying a week launches
 
-**A release launches on DARKO's yes, and he gives it knowing what isn't certain.** One yes covers everything the launch carries.
+**A release launches on DARKO's yes, and he gives it knowing what isn't certain.** One yes covers everything the launch carries. Once three trains have launched clean, a train launches by rule, and DARKO holds a stop.
 
 **Whose it is:** Core's agent brings it; DARKO says yes: a decision, and the launch waits for it. **Today:** Wright Starforge.
 
@@ -34,8 +32,3 @@ description: Core's duty on the morning a release launches. DARKO is told, on on
 ## How anyone sees that it was missed
 
 Something live that DARKO learns about from a resident.
-
-## What it rests on
-
-- Darko, 26 December 2026: he approves once on launch day, and what slips a week is confirmed by him before it happens.
-- The Path, clause 15: a train launches on DARKO's go; once three trains have launched clean it launches by rule, and DARKO holds a stop.

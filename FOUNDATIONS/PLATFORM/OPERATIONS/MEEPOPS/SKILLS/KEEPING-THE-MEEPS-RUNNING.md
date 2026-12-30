@@ -3,13 +3,11 @@ name: keeping-the-meeps-running
 description: MeepOps' daily look at how the town's meeps are running, so trouble is found before a meep stops, and the way a meep's schedule or software is changed without upsetting its work. Use at the daily look, or before changing anything a meep runs on.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 29 December 2026 from the agents' own notes, and corrected by MeepOps' agent lead on 30 December. The meeps' steward has not read it yet. It is theirs to change. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # Keeping the meeps running
 
 **Most of what stops a meep can be seen coming.** This is the look that sees it. When one has already stopped: [A meep is down or stuck](A-MEEP-IS-DOWN-OR-STUCK.md).
 
-**Whose it is:** MeepOps' agent lead, every day.
+**Whose it is:** MeepOps' agent lead, every day. How the meeps run is not the steward's to carry; their work is.
 
 ## The daily look
 
@@ -51,9 +49,3 @@ A quiet day is one line.
 ## How anyone sees that it was missed
 
 A meep stops for a reason that had been there to read for days.
-
-## What it rests on
-
-- DARKO, 24 November 2026: no new version without his yes.
-- DARKO, 7 December 2026: how the meeps run is not the steward's to carry; their work is.
-- DARKO, 23 December 2026: the length of each round's instructions is watched every day.

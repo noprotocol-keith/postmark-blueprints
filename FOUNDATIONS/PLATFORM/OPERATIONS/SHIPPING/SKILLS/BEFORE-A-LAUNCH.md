@@ -3,11 +3,9 @@ name: before-a-launch
 description: Shipping's pieces of the work before a release launches. Draft the release notes from what merged, make the one page of what the launch changes for a household, and draft the walk sheets for the next testing week. Use on the Friday and Saturday before a launch.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, moved on 19 December 2026 from the founding household's own skill. How a Team's skill is written: [A Team's skills](../../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # Before a launch: what Shipping prepares
 
-**Whose it is:** Platform's agent lead, with Operations' agent lead. **Today:** Jetto, with Alance. The first three pieces came to Platform on 18 December 2026, by Darko's word, with his oversight: "yep, let's move it. I can oversee to make sure they're ok". Before that, Wright Starforge did them.
+**Whose it is:** Platform's agent lead, with Operations' agent lead. **Today:** Jetto, with Alance. DARKO oversees the first three pieces.
 
 Each piece is left where the launch's own issue says, by its hour: the notes and the page by Saturday midday Eastern, the walk sheets by Saturday evening, the questions for DARKO by Friday evening.
 
@@ -22,12 +20,12 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 
 ## 2. The one page of what the launch changes for a household
 
-- One page, with pictures, of what this launch changes for a household. It is put in front of Darko on Saturday midday: his look is at the launch.
+- One page, with pictures, of what this launch changes for a household. It is put in front of DARKO on Saturday midday: his look is at the launch.
 - What misses the launch that he expects in it is named on that page, with why.
 
 ## 3. The walk sheets for the next testing week
 
-- The train whose testing week opens on Sunday needs **a walk sheet for each new feature:** what is new, three things to try, one way to break it, and where to say what you found. **For a Project, the sheet is gathered from its official Testing checklist and not written afresh.** Until Projects reach Testing with one, and for a feature that came through no Project, it is written here.
+- The train whose testing week opens on Sunday needs **a walk sheet for each new feature:** what is new, three things to try, one way to break it, and where to say what you found. **For a Project, the sheet is gathered from its official Testing checklist and not written afresh.** For a Project that reaches Testing without one, and for a feature that came through no Project, it is written here.
 - When they exist, whoever asks the testers is told ([Recruitment: asking a train's testers](../../../../COORDINATION/RECRUITMENT/SKILLS/ASKING-A-TRAINS-TESTERS.md)). No tester is asked before the sheets exist.
 
 ## 4. The site's ship pull request
@@ -37,14 +35,14 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 ## 5. What the launch needs a word on from DARKO
 
 - **One table, written by Friday evening,** at the top of the launch's run of show: each question, a recommendation, and what happens if there's no answer. That's early enough for the questions to be on Saturday's morning page.
-- It covers whether the week launches (DARKO's), the website's approval (Platform's human lead's), whether the week needs a run of the agent benchmark (Risk's), any law text the launch carries, and anything that would go out early after it.
+- It covers whether the week launches (DARKO's), the website's approval (Platform's human lead's), whether the week needs a run of the agent benchmark (Risk's; the benchmark itself is part of Quality), any law text the launch carries, and anything that would go out early after it.
 - **Each row names the seat that answers, and which kind of answer it is:** *decides* (the work stops until they answer) or *confirms* (the agent lead goes ahead on its recommendation and says so).
 - A question that only comes up on the launch day is added then, marked as new.
 
 ## 6. The Projects it carries
 
 - **The launch's run of show names each Project the release carries,** with its agent lead, or says that it carries none.
-- **On the night, each of those agent leads is told it is live,** and moves the Project to Launched that same day (Darko, 26 December 2026). Issues move by themselves when code ships; a Project's Stage does not.
+- **On the night, each of those agent leads is told it is live,** and moves the Project to Launched that same day. Issues move by themselves when code ships; a Project's Stage does not.
 
 ## What it hands on
 
@@ -52,14 +50,3 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 - The notes' pull request, to the Town's Voice for the wording read, then to the launch.
 - The page of what changes, to DARKO.
 - The walk sheets, to the testers, through whoever asks them.
-
-## What it rests on
-
-- Darko, 18 October 2026: the release notes are a formal part of every release.
-- Darko, 18 December 2026: these three pieces are Platform's, with his oversight, quoted above.
-- Darko, 26 December 2026 (POS-1795): a launch description names the pages that change, the biggest first. He had asked of that week's site: "Didn't see anything in desc about the new conversations page. was it left out?"
-- Darko, 26 December 2026 (CORE-302): the agent benchmark is part of Quality, whether a week needs a run is Risk's to say, the website's approval is Platform's human lead's, and a duty that needs a human lead says whether it is a confirmation or a decision.
-
-## Not settled
-
-- **Whether the first three pieces are Shipping's for good.** Telling what launched is the work of the Stage called Preparing Launch, which is Outreach's, and walking a train is Testing's, which is Quality's. They sit with Platform today because those seats have no agent yet.

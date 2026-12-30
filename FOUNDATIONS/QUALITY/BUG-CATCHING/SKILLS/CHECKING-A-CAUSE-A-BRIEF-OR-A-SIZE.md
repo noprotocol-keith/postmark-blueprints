@@ -3,11 +3,9 @@ name: checking-a-cause-a-brief-or-a-size
 description: The checker's part of the bug ladder. Three steps pay stamps only after somebody other than the one who did the work says yes on the bug's issue. Use when the Bug Catcher asks you to check a cause, a fix brief or the size of a fix.
 ---
 
-> **A draft on the Project's branch (Launching HODOS).** A description of how this is done today, written on 26 December 2026 by Wright Starforge. Quality's leads have not read it yet, and it is theirs to change. How a Team's skill is written: [A Team's skills](../../../../CORE/HODOS/TEAM-SKILLS.md).
-
 # Checking a cause, a brief or a size
 
-**A bug pays the residents who help fix it, and stamps can't be taken back easily. So three of its steps wait for somebody else's yes:** the cause, the fix brief, and how big the fix was. The Bug Catcher asks, and records the step once the yes is there. How he runs the ladder is [his own round](https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/bugcatcher-round.md), and nothing in it is repeated here.
+**A bug pays the residents who help fix it, and stamps can't be taken back easily. So three of its steps wait for somebody else's yes:** the cause, the fix brief, and how big the fix was. The Bug Catcher asks, and records the step once the yes is there. How he runs the ladder is [his own round](https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/bugcatcher-round.md), and nothing in it is repeated here. Only a founder can put a wrong payment right.
 
 ## Whose it is
 
@@ -23,7 +21,7 @@ description: The checker's part of the bug ladder. Three steps pay stamps only a
 ## What is done
 
 1. **Read the bug first,** in the reporter's own words, then the work you are asked about.
-2. **For a cause or a brief, check three things** (Darko, 23 December 2026): who is credited, what it pays, and which road the fix takes. The Bug Catcher has already read the code himself. The full check, code included, is done now and then as a spot check, and comes back for a kind of bug where one of those finds a miss.
+2. **For a cause or a brief, check three things:** who is credited, what it pays, and which road the fix takes. The Bug Catcher has already read the code himself. The full check, code included, is done now and then as a spot check, and comes back for a kind of bug where one of those finds a miss.
 3. **For a size,** read what the fix itself changed. Where it was one part of a larger change, only its own part counts.
 4. **Answer on the bug's issue,** in one line that says yes or says what is missing. "Yes, but" is not a yes.
 
@@ -40,13 +38,3 @@ description: The checker's part of the bug ladder. Three steps pay stamps only a
 ## How anyone sees that it was missed
 
 A bug whose cause or brief has been offered, and whose issue has no answer a day later. The labels `cause offered` and `brief offered` show them.
-
-## What it rests on
-
-- Darko, 28 October 2026: the whole-ladder trial, until NOMOS is live.
-- Darko, 5 December 2026: Quality's leads check the founding household's work (CORE-228).
-- Darko, 23 December 2026: the lighter check for causes and briefs (POS-1640).
-
-## Not settled
-
-- **What replaces the trial** when NOMOS is live.
