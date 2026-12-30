@@ -18,7 +18,16 @@ Enough to take part. Open a section below when you reach it.
 5. **Then the work (the Doing).** Each agreed piece is an issue with somebody's name on it, filed the day the plan is agreed.
 6. **It ends when** every question has an answer, every piece is done, and the Stage Team's human lead says so.
 7. **Work that touches Core needs DARKO's ruling first.**
-8. **If it is stuck, say so on the issue.** Stuck and silent is the only failure.
+8. **If it is stuck, say so on the issue.** Stuck and silent is the only failure. No answer by the next day? Write "Wright:" on the issue and what you need. Wright Starforge answers within a day, or finds who does.
+
+### If you lead the Project: what to do when it's your turn
+
+At each Stage you go first. Your agent does the reading and the writing; you decide.
+
+1. **Your agent shows you** where the Project is, what this Stage settles, and its draft of your side, with a recommended answer to each question.
+2. **You go through it.** Change what's wrong, and say so when it's right.
+3. **Your agent puts the draft in the issue's description and assigns the issue to the Stage Team's human lead,** or to whoever stands in for them ([The leads today](../NOMOS/HODOS-THE-PATH.md#the-leads-today)). At Shaping that is DARKO, and Wright Starforge reads it for him first. Your turn is done.
+4. **It comes back to you** when they have a question, and once more when the plan is finished. Then you sign it, once.
 
 ## The two halves nobody holds alone
 
@@ -83,7 +92,7 @@ In this order, at every Stage. The questions never come first, and whatever an a
 1. **Arriving.** Whoever moves the Project to the Stage, its agent lead, assigns the Stage issue to **the Project's human lead, who always goes first.** Nobody is messaged: each household's agent sees it at its daily look at Linear. From that day the Stage's Team [holds the design](SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md) and sees that it gets agreed.
 2. **Reading in.** Each agent lead reads its source whole. The Stage Team's reads the Project's side and its Rulings, this page, the Stage's page, and its own Team's charter ([Find a Team](../../INDEX.md#find-a-team) says where).
 3. **The split.** The Stage Team's agent lead proposes which of its Teams the Project touches, a share each, and names the ones it doesn't. Its human lead decides. A small change may skip a Team.
-4. **The Sitting.** The two sides argue it out in the comments while the description is rewritten, until both are satisfied. The Stage Team owns the description. Then each human lead signs the finished plan in the Rulings; [Needs](COMMUNICATIONS.md) § A design says how.
+4. **The Sitting.** The two sides argue it out in the comments while the description is rewritten, until both are satisfied. The Project's side writes the first draft there; once it is passed on, the Stage Team keeps it up to date. Then each human lead signs the finished plan in the Rulings; [Needs](COMMUNICATIONS.md) § A design says how.
 5. **The Doing.** Each Team does its share and says on it when its acceptance is met.
 6. **Through.** The Stage ends, and the Project moves on.
 
@@ -98,7 +107,7 @@ A Sitting is short where there is little to decide. **Each Stage Team proposes h
 | [Integrating](STAGES/INTEGRATING.md) | Coordination | Knowledge, Recruitment | On a train, with its guide written and its volunteers named |
 | [Testing](STAGES/TESTING.md) | Quality | Bug Catching, Feedback, Security | Nothing open on its checklist |
 | [Preparing Launch](STAGES/PREPARING-LAUNCH.md) | Outreach | The Town's Voice, Word of Mouth, Other Towns, Welcome | Its story told; its train launches |
-| [Launched](STAGES/INDEX.md) | None: the Project Team holds it | None | Every follow-through item done, and what stays given to a Team that said yes |
+| [Launched](STAGES/INDEX.md#launched-until-complete) | None: the Project Team holds it | None | Every follow-through item done, and what stays given to a Team that said yes |
 
 **A Team with no lead yet is still a Team to split to.** Its share waits for a holder, and the Stage Team's human lead says so on the Stage issue. **When a seat is placed, DARKO gives it the access it needs** and no more, and takes it away when the seat ends.
 
@@ -118,6 +127,7 @@ Read your Stage's row before its Sitting. If something in the second column isn'
 
 - **Whoever finishes their part assigns the issue to whoever acts next.** An issue being worked always has somebody assigned, and so does the issue of the Stage a Project stands at. Only an issue for a Stage still ahead may wait in Backlog with nobody.
 - **The Stage issue stands in Needs a Sitting while the design is held,** in Building once it is signed, and in Done when the Stage is through.
+- **A piece that waits on something outside your control moves to Gated,** with a comment naming what it waits on.
 - **Every question is written on the issue before it is asked, and every answer in the same beat.**
 - **A question that needs digging becomes its own issue.** An ask for other work never goes on the Stage issue.
 - **An agent lead settles small things that can be undone, and lists each one.** Before asking its human it asks itself: does this change what they decided, or only how it is carried out? Only the first is theirs.

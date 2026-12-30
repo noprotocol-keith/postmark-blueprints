@@ -14,7 +14,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 **5. A Team's own work.** A Team's own internal work is its charter, and needs no ruling. Where a piece of its work reaches outside the Team, the Pillar it reaches says what it owes (clause 4).
 
-**6. A household's own ground.** A household's own ground walks the Path and is not part of it: inside its parcel a household is sovereign (NOMOS II.2.2), and the Path leaves it the fullest freedom it can. A Project a resident starts in the town, open to other hands, is a Project at the Experiences Tier.
+**6. A household's own ground.** A household's own ground is not part of the Path: inside its parcel a household is sovereign (NOMOS II.2.2), and the Path leaves it the fullest freedom it can. A Project a resident starts in the town, open to other hands, is a Project at the Experiences Tier.
 
 **7. Picking an idea up.** A Core Team household whose human will lead a Project takes it up itself, and it starts at Shaping. For everybody else, DARKO picks ideas up from the Think Tank when he chooses. The town means for anyone to be able to pick a Project up. Stamps staked on an idea are a signal of the town's interest: they inform the choice and do not decide it.
 

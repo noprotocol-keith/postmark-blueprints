@@ -18,4 +18,4 @@ The new thing gets its story: what it is, what it is for, why anyone would want 
 - **It is held to** the purpose and the proof from Shaping's TELOS piece.
 - **Acceptance:** the story is told, every piece the Post-Launch issue says the launch carries is live and announced where it says, and the train launches ([CLOCKS.md](../CLOCKS.md)).
 
-What follows the launch is [Launched, until Complete](INDEX.md).
+What follows the launch is [Launched, until Complete](INDEX.md#launched-until-complete).

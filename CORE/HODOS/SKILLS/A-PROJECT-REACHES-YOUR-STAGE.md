@@ -25,7 +25,7 @@ How a Stage runs, step by step, is [STAGE.md](../STAGE.md).
 ## When to stop and ask
 
 - **The Stage has no issue, or a seat that is next is open.** Say so on the Project the same day. HODOS's agent lead settles who is asked. For a Project that was under way before the Path, you may file the missing issue for its current Stage, and only that one.
-- **The Project's side hasn't moved.** You don't chase it. HODOS's meep follows up a turn that has stood still ([Keeping Linear true](KEEPING-LINEAR-TRUE.md)).
+- **The Project's side hasn't moved.** You don't chase it. HODOS's meep sees a turn that has stood still, and follows it up or brings it to DARKO ([Keeping Linear true](KEEPING-LINEAR-TRUE.md)).
 - **The plan would change something Shaping settled.** That is Core's to decide: file it as a need ([Needs](../COMMUNICATIONS.md)).
 
 ## How anyone sees that it was missed

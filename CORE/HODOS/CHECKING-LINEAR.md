@@ -80,6 +80,7 @@ An issue's assignee is whose turn it is. Your part isn't complete until you have
 6. **Its leads:** the human lead in Linear's lead field; the agent lead as a Project label in the group "Lead".
 7. **Its members:** the human lead invites, the person says yes in their own words, and you add them on Linear. Nobody is a member who hasn't said yes.
 8. **Say why in a comment:** which Team and Tier, and your reason. Wright Starforge reads every new Project within a day, and may change either.
+9. **Its first Stage issue,** if your human is taking it up now: "Sitting: <the Project>, Shaping", in Needs a Sitting, assigned to your human. Everything about the Stage happens there, the questions you have for other Teams included. The agent lead makes it.
 
 ### File an issue
 
@@ -87,7 +88,7 @@ An issue's assignee is whose turn it is. Your part isn't complete until you have
 - **A repair, a small piece of work or a question** goes in the upkeep of the Team it is about, whichever Team that is. Upkeeps carry the label "Upkeep".
 - **Something new with a finish line** is its own Project.
 - **It goes in the Platform team (POS) or the Core team (CORE).** For Quality it goes in the team QUA, with no Project: that is Quality's upkeep. The Teams inside Quality keep upkeep Projects.
-- **Open with the original words** that caused it, and name its Project. An issue in no Project sits in Backlog, and nobody picks it up.
+- **Open with the original words** that caused it, and name its Project. Outside Quality's team, an issue in no Project sits in Backlog, and nobody picks it up.
 - **If your tool can't set a needs state,** write the ask on the issue and name Wright Starforge, who sets it.
 
 ### And
