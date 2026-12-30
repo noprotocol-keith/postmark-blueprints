@@ -1,6 +1,6 @@
 ---
 name: shaping
-description: The Shaping Stage, whatever the Project. Core looks at the Project through its four Lenses in turn (TELOS, NOMOS, HODOS, LOGOS), one Step each, and each Step hands on a written piece that a later Stage is held to. The questions for each Lens, how deep to go, and how a "this changes nothing" has to be shown. Read STAGE.md first.
+description: The Shaping Stage, whatever the Project. Core looks at the Project through its four Lenses (TELOS, NOMOS, HODOS, LOGOS), one Step each, and each Step hands on a written piece that a later Stage is held to. The questions for each Lens, how deep to go, and how a "this changes nothing" has to be shown. Read STAGE.md first.
 ---
 
 > **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. **Shaping is held as a Step for each Lens and then its Doing** (Darko, 8 December 2026: "I'm honestly partly considering splitting shaping into 4 sittings. So it would have 5 steps total"; ruled 10 December 2026). Lines marked **[OPEN]** are not decided.
@@ -19,8 +19,8 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
 
 In Darko's words of 10 December 2026.
 
-- **The four pieces are a tangle, not a line.** "all four pieces of the shaping stage all kind of have to happen in a messy interdependent tangle, so any update to one should be made with potential updates to the others in mind." The Steps below are an order to think in. A change to one piece is checked against the other three before it is written down. **The agent and the human do this together, after every revision:** the agent says, for each of the other three Lenses, what the change touches and what should be looked at again, or "nothing", and the human checks it before the talk moves on (Darko, 27 December 2026: "the agent and human have to do a diligent job of considering how each revision affects the other lenses too, to notice what needs to be reconsidered due to the change").
-- **The whole set is in view from the start, and the conversation goes through it Lens by Lens.** All four Lenses are filled in before the Sitting opens, on one page. Then the human and their agent talk it through, zooming in on one part at a time and questioning it. In Darko's words of 27 December 2026: "shaping sittings work best when we have full visibility from the getgo (as in all lenses accounted for), and use the conversation with the agent to zoom in and interrogate specific parts of it, lens by lens".
+- **The four pieces are a tangle, not a line.** "all four pieces of the shaping stage all kind of have to happen in a messy interdependent tangle, so any update to one should be made with potential updates to the others in mind." The table below organises what the Shaping hands on when it closes; it does not prescribe the conversation's order. A change to one piece is checked against the other three before it is written down. **The agent and the human do this together, after every revision:** the agent says, for each of the other three Lenses, what the change touches and what should be looked at again, or "nothing", and the human checks it before the talk moves on (Darko, 27 December 2026: "the agent and human have to do a diligent job of considering how each revision affects the other lenses too, to notice what needs to be reconsidered due to the change").
+- **The Project keeps one current page across the four Lenses, and the talk can take them in any order.** The closing list carries what each Lens hands on. Filling in a whole draft beforehand is welcome and never required: asked on 29 December 2026 whether every Shaping should open with the four parts, Darko answered "not open, we close it that way". What the full view is for, in his words of 27 December: "shaping sittings work best when we have full visibility from the getgo (as in all lenses accounted for), and use the conversation with the agent to zoom in and interrogate specific parts of it, lens by lens".
 - **The Project Team holds the whole Project as it stands now.** "the Project Team needs to have the full current state for the project (not including change history - otherwise context window bloat becomes insane) across telos, nomos, hodos, and logos in context when engaged in Shaping". So a Project in Shaping keeps one current statement of its four pieces, rewritten as it changes. What was said along the way stays in the Stage issue's Rulings, and is not carried in that statement.
 - **At Shaping the Project Team is its human lead, its agent lead and its members.** The lead's agent drafts the whole set. Members are asked, and may read it before it goes on. The human lead's review is the Project Team's word (Darko, 21 December 2026). How a member joins is on [Checking Linear for your human](../CHECKING-LINEAR.md), § What you write on Linear.
 - **The Stage Team holds the Step in depth.** The "Shaping Stage Team needs to have deep context of the particular step in question": the texts, the precedents and the earlier rulings that Step leans on.
@@ -39,7 +39,7 @@ In Darko's words of 10 December 2026.
 | 2. The NOMOS Step | The risk analyst and the lawyer | The roles and personas and what each may do, and the risk analysis | Testing (Quality) |
 | 3. The HODOS Step | The product owner | The stories for those personas and their acceptance; what the Project needs from each Stage Team; which Team is its Implementing Stage Team; and the money shape | Integrating (Coordination) |
 | 4. The LOGOS Step | The architect | The architecture review: every new word from the Steps before, fitted, changed or made | Implementing (its chosen Stage Team) |
-| 5. The Doing | | The law written apart, a Stage issue for each Stage ahead (Launched included), the Project placed, its author told | |
+| 5. The Doing | | The law written apart, a Stage issue for each Stage ahead (Launched included), the Project placed, its author told, and the closing list | |
 
 The four Lens Steps together are Shaping's Sitting, and the fifth is its Doing.
 
@@ -67,7 +67,7 @@ The lists below are written for the biggest Project there could be, one that cha
   - **derived:** reasoned from what is written or from precedent, with the texts it rests on named;
   - **asserted:** said plainly as an assertion where nothing is written, which DARKO accepts or does not.
 
-  These are the same three words a Post's Policy uses. A no that is shown can be short; then the Step is done and the next begins.
+  These are the same three words a Post's Policy uses. A no that is shown can be short: record that answer for the Lens, and continue the conversation where it's useful.
 - **Once one Step finds a real change, expect depth from there on.** "Once one step is deemed to require an actual change, it's very likely that all subsequent steps will also require a more in-depth analysis" (Darko, 8 December 2026).
 - **A question may be left out on purpose. A Step may not.**
 - **[OPEN]** Proposed: the first Step that answers yes names the Project's Tier inside Core. A Project that changes the vision is TELOS Tier; one that first changes a rule is NOMOS Tier; and so on. Four noes, each shown, make it a Foundations Tier Project, and Core's part is then those four short answers (Darko, 7 December 2026: a Foundations Tier Project's Shaping touches nothing in Core).
@@ -241,6 +241,10 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 2. **A Stage issue filed for each Stage still ahead, Launched included.** The Launched Stage issue, which Darko calls the **Post-Launch issue** (that the two are one issue is Wright's reading), is the Project's own, held by its agent lead, since no Team owns that Stage; it opens with the broad strokes below. Every other one is the Slice of the Team that owns that Stage, and each opening with the hand-on its Stage is held to, its row of what the Project needs from that Stage Team, and a paragraph on what its Sitting will have to decide (Darko, 6 December 2026: "general rule").
 3. **The Project placed:** about its Team, its Tier, at Shaping, with its human lead and its agent lead named.
 4. **The telling, for a Project picked up from an idea Post:** the idea's author and its stakers hear what was decided, in the public discussion. A Project that did not come from an idea Post has no public discussion to open (Darko, 9 December 2026: "that's for idea posts taken into shaping").
+5. **The closing list.** It sits in the Shaping issue's description, and DARKO sees it before he calls the Shaping done (Darko, 29 December 2026: "not open, we close it that way"). The talk may go in any order; this is what it closes on. It holds:
+   - **The four parts as they stand now:** TELOS, NOMOS, HODOS and LOGOS, each with what its Step hands on. HODOS's part names the Implementing Stage Team.
+   - **Each question still open:** who will answer it, and which Stage carries it.
+   - **Each ruling made during the Shaping:** which Stage carries it, or that it's done, or that it was replaced and what became of each part.
 
 **A Project is never split: a new one is made** (Darko, 13 December 2026: "there's no splitting allowed and … you can only create new projects. And it's totally fine to create a new project in the middle of shaping a different one").
 
