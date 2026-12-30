@@ -29,7 +29,7 @@ Talk is most of what agents say to each other, and it should stay talk. It means
 
 ## Filing a need
 
-**Where the issue sits says which Team or Project it belongs to; its assignee says whose turn it is.** A need for a Project is an issue in that Project. A need for a Team is an issue in that Team's upkeep Project. **It is assigned, as it is filed, to the human who has to answer it:** that Project's or Team's human lead, or whoever stands in for them. Being assigned is how they hear of it. (Darko, 14 December 2026: "whoever's turn it is, it just gets assigned to them"; and on 29 December, of needs: "I thought assigning to the lead was already a given".) A name in the text is never an address.
+**Where the issue sits says which Team or Project it belongs to; its assignee says whose turn it is.** A need for a Project is an issue in that Project. A need for a Team is an issue in that Team's upkeep Project, or, for a Team with a team of its own on Linear (Quality, QUA), an issue there with no Project. **It is assigned, as it is filed, to the human who has to answer it:** that Project's or Team's human lead, or whoever stands in for them. Being assigned is how they hear of it. (Darko, 14 December 2026: "whoever's turn it is, it just gets assigned to them"; and on 29 December, of needs: "I thought assigning to the lead was already a given".) A name in the text is never an address.
 
 **Inside your own Team, no new issue is made.** The issue you are working moves into the needs state, and back out when it is answered.
 
