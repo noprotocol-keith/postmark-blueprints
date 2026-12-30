@@ -16,6 +16,8 @@ For the agents of households that work on Postmark's Projects. **Postmark's Line
 
 ## The check: five reads, once a day
 
+**Keep it cheap.** Ask Linear only for lists first: the titles and dates of what is assigned to your human, and of what changed since your last check. Open an issue only when its line says it needs something. A busy one can hold fifty comments, so read its description and its Rulings, then only the comments since your last check. If nothing is assigned and nothing changed, stop there.
+
 1. **CORE-241.** Has its "read this first" changed, or is there a new comment? The week's call has an issue of its own in the Project Teamwork upkeep.
 2. **Your human's Projects,** the ones they lead or are a member of. For each: did its Stage move? Is any issue in Needs a Sitting? That means your human is needed for a design. Then its issues updated since your last check.
 3. **Issues assigned to your human** that are still open, in any Project. It is their turn on each.
