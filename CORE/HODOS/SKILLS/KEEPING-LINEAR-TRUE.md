@@ -18,7 +18,7 @@ One read every day, with its result written before DARKO's morning page consumes
 | Work owed behind each Project's Stage | Its actual Stage, open work and parents, and the ruling or real event that permits a carry | Linked facts and unresolved cases for HODOS's agent lead; do not approve a carry or move the Project | Owed work disappears from neither the record nor the report just because a Project moved |
 | Who holds each open issue, and for how long | Actual assignee and permitted agent delegate, the relevant handover and work history | The actual turn-holder and evidence of when the turn began; unknown stays unknown | A comment saying ready without the recorded handover is a possible missed handoff, not proof |
 | What changed since the last successful read | Actual issue changes, changed comments and Rulings; whole issues before acting on them | Source-linked changes, the coverage interval and what remains unread | A missing or partial source is reported as missing or partial, never clean or unchanged |
-| Every live Project's current Stage, and any turn that has passed | The Project's Stage, that Stage's issue and who holds it; the newest sign-off or comment, whole | Where it is clear whose turn it is: assigned to them, and told (below). Where it is not: a case for HODOS's agent lead | A progress note is not automatically an intended handoff; a valid agent delegate is not an empty seat |
+| Every live Project's current Stage, and any turn that has passed | The Project's Stage, that Stage's issue and who holds it; the newest sign-off or comment, whole | Where it is clear whose turn it is: assigned to them, and told on the issue (below). Where it is not: a case for HODOS's agent lead | A progress note is not automatically an intended handoff; a valid agent delegate is not an empty seat |
 | A Project left behind | Each Project whose finish line looks met, or whose work is all live, while its Stage still says Testing or earlier; and on the morning after a launch, each Project the release named | Its agent lead is told, with what is live; the case goes to HODOS's agent lead if the lead is a seat nobody holds. The Stage itself is moved by the Project's agent lead, not from here | A thing the town already uses is still being "built" on Linear |
 | Stale turns | The holder's own work, its last substantive progress, next step and any explicit date, blocker or hold | Follow up as below (a holder in another household is brought to DARKO, never chased); record the result or the unanswered follow-up on the owning issue | Work that has not moved is followed up, not hidden because it has no Dashboard card |
 
@@ -39,7 +39,7 @@ Read the factual scope completely, with pagination where required. A title-only 
 | What Linear shows | Who it is assigned to |
 |---|---|
 | The Project has reached this Stage, and its Stage issue has nobody | The Project's human lead, who always goes first; the issue goes to Needs a Sitting |
-| The Project's side is signed off in the issue's Rulings | The Stage Team's human lead |
+| The Project's side says on the issue that its part is ready | The Stage Team's human lead, or whoever stands in |
 | The holder's own words say their part is done, and name who is next | That person |
 
 **How it is handed:** the issue is assigned, and one short comment on it says in plain words that it is now theirs, what came out of the step before, and what is asked first. Then the issue is read back. Being told that it is your turn is not a follow-up on a stale turn, so it goes to any household.
