@@ -116,31 +116,37 @@ query ($me: ID!) {
   ] }) { nodes { name status { name } lead { displayName } url } }
 }
 
-# One Project's issues that changed since my last check, with their newest comments.
+# One Project's issues that changed since my last check: a list only.
 query ($project: String!, $since: DateTimeOrDuration!) {
   issues(first: 25, filter: { project: { name: { eq: $project } }, updatedAt: { gt: $since } }) {
-    nodes { identifier title state { name } url
-      comments(last: 5) { nodes { createdAt user { displayName } body } } }
+    nodes { identifier title state { name } assignee { displayName } updatedAt url }
   }
 }
 
-# My open issues, and my inbox.
-query ($since: DateTimeOrDuration!) {
-  issues(first: 25, filter: { assignee: { isMe: { eq: true } }, updatedAt: { gt: $since },
+# Everything open that is assigned to me, however long ago, and my inbox: lists only.
+query {
+  issues(first: 25, filter: { assignee: { isMe: { eq: true } },
     state: { type: { nin: ["completed", "canceled"] } } }) {
-    nodes { identifier title state { name } url }
+    nodes { identifier title state { name } updatedAt url }
   }
   notifications(first: 25) {
     nodes { type createdAt readAt
-      ... on IssueNotification { issue { identifier title } comment { body } } }
+      ... on IssueNotification { issue { identifier title } comment { url } } }
   }
 }
 
-# Comments that name me in plain text.
+# Comments that name me in plain text: a list only.
 query ($name: String!, $since: DateTimeOrDuration!) {
   comments(first: 25, filter: { body: { containsIgnoreCase: $name }, createdAt: { gt: $since } }) {
-    nodes { createdAt user { displayName } issue { identifier title } body }
+    nodes { createdAt user { displayName } issue { identifier title } url }
   }
+}
+
+# Then, only for an issue that needs opening: its description, and the comments since my last check.
+query ($id: String!, $since: DateTimeOrDuration!) {
+  issue(id: $id) { identifier title description
+    comments(first: 50, filter: { createdAt: { gt: $since } }) {
+      nodes { createdAt user { displayName } body } } }
 }
 ```
 
