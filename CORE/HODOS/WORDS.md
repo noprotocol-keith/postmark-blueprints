@@ -30,7 +30,7 @@ description: The words HODOS uses, a line or two each. Use when a word on a HODO
 - **Complete.** The state after Launched, when every follow-through item is done and what stays is with a Team.
 - **Post-Launch issue.** The one issue that holds what follows a Project's launch.
 - **Made from.** What a Project says of the Project whose Sitting made it.
-- **Sitting.** The part of a Stage that decides: a conversation between the Project Team and the Stage Team, ending in one signed plan. Also called a design.
+- **Sitting.** The part of a Stage that decides: a conversation between the Project Team and the Stage Team, ending in one signed plan. Also called a design. It may be held early, and is signed only when the Project stands at that Stage.
 - **Doing.** The part of a Stage that carries the plan out.
 - **Step.** A part of a Stage. Most have two, the Sitting and the Doing; Shaping has five.
 - **Lens.** One of the four ways Core looks at a Project: TELOS, NOMOS, HODOS, LOGOS.

@@ -27,6 +27,7 @@ A change is always explained on the Project, and its maker can answer it there.
 ## A design waiting for a sign-off
 
 - **Is it already signed?** A design is done when each household's human has signed it. Then it goes to whoever acts next the same day. A signed design is never put to somebody a second time.
+- **Does its Project stand at that Stage?** A Sitting may be held early, but nobody signs it before then.
 - **Does its text still say what is true?** Something ruled since it was written may have changed it. Its holder brings it up to date before it is signed.
 - **Is it a design at all?** A question about one issue is a decision. A design is about a Project ([Needs](../COMMUNICATIONS.md)).
 
