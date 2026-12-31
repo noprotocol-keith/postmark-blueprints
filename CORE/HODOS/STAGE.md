@@ -106,7 +106,7 @@ A Sitting is short where there is little to decide. **Each Stage Team proposes h
 
 | Stage | Stage Team | The Teams a Project is split among | What it hands on (its acceptance) |
 |---|---|---|---|
-| [Shaping](STAGES/SHAPING.md) | Core | TELOS, NOMOS, HODOS, LOGOS | What the Project is, by all four Lenses; the law it changes, written apart; an issue for each Stage ahead; the Project placed, and its author told; the closing list |
+| [Shaping](STAGES/SHAPING.md) | Core | TELOS, NOMOS, HODOS, LOGOS | What the Project is, by all four Lenses; the law it changes, written apart; each later Stage's issue filled in; the Project placed, and its author told; the closing list |
 | [Implementing](STAGES/IMPLEMENTING.md) | The Team that best knows the build, chosen at Shaping; most often Platform | Backend, World Engine, Frontend, Operations | Every build merged into the Project's branch, and the Testing checklist brought up to it |
 | [Integrating](STAGES/INTEGRATING.md) | Coordination | Knowledge, Recruitment | On a train, with its guide written and its volunteers named |
 | [Testing](STAGES/TESTING.md) | Quality | Bug Catching, Feedback, Security | Nothing open on its checklist |

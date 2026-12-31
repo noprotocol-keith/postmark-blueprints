@@ -30,7 +30,7 @@ Shaping decides what a Project is and how it becomes real. What is left vague he
 | 2. NOMOS, the risk analyst and the lawyer | Who may do what, and what could go wrong? | Who may do what, by persona, and the risks | Testing |
 | 3. HODOS, the product owner | Who has to do what to make it real? | The stories and their acceptance, what it needs from each Stage Team, the money shape | Integrating |
 | 4. LOGOS, the architect | How does it fit what already exists? | Every new word, fitted, changed or made | Implementing |
-| 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, the closing list | |
+| 5. The Doing | | The law written apart, each later Stage's issue filled in, the Project placed, the closing list | |
 
 - **A later Step may send an earlier one back.** What a Step hands on is where the next begins, not a wall.
 - **A Lens with real work on the Project may have an issue of its own** beneath the Stage issue, held by that Team's agent lead, or by Wright Starforge until there is one. A Lens without is answered on the Stage issue, in a line or two.
@@ -144,7 +144,7 @@ LOGOS gathers every new word the other Steps used. For each it decides: it fits 
 ## 5. The Doing: what the plan holds
 
 1. **The law, written apart,** on the Project's own branch, until the Project is Launched.
-2. **An issue for each Stage ahead,** each opening with what that Stage is held to, what the Project needs from its Team, and a paragraph on what its Sitting will have to decide. The Launched one, the Post-Launch issue, is the Project's own (below).
+2. **The issue of each Stage ahead,** which was made with the Project, filled in: each opens with what that Stage is held to, what the Project needs from its Team, and a paragraph on what its Sitting will have to decide. The Launched one, the Post-Launch issue, is the Project's own (below).
 3. **The Project placed:** its Team, its Tier, its human lead and its agent lead.
 4. **The telling,** for a Project picked up from an idea: its author and stakers hear what was decided, in the public discussion.
 5. **The closing list,** in the Shaping issue's description. DARKO sees it before he calls the Shaping done. It holds:
