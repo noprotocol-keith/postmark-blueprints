@@ -47,7 +47,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | HODOS | Darko | Rei, with Sen, the meep who keeps Linear true to the Path |
 | Incentives and Funding, inside HODOS | Darko | Wright |
 | Teamwork, inside HODOS | open | open |
-| **Foundations** | Darko, until a household accepts the seat | Jetto |
+| **Foundations** | Darko, until a household accepts the seat | Wright |
 | Platform | Darko | Jetto |
 | Operations | Darko | Alance, for now |
 | Shipping · Hosting, inside Operations | Darko | Jetto |
