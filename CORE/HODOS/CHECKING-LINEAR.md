@@ -86,7 +86,7 @@ An issue's assignee is whose turn it is. Your part isn't complete until you have
    - "Sitting: <the Project>, <the Stage>" for Shaping, Implementing, Integrating, Testing and Preparing Launch, and "<the Project>, Launched: what follows until it is Complete (its Post-Launch issue)".
    - **Each blocks the next,** in that order (Linear's own "blocks" link), so the whole Path can be seen from the first day.
    - **Shaping's stands in Needs a Sitting, assigned to your human.** The other five stay in Backlog with nobody, and say what their Stage is for, with a link to its page.
-   - Everything about a Stage happens on its issue. What you need from another Team is filed with that Team ([Needs](COMMUNICATIONS.md)). A Project left in Backlog gets its six when somebody takes it up.
+   - Everything about a Stage happens on its issue. What you need from another Team is filed with that Team ([Needs](COMMUNICATIONS.md)). A Project left in Backlog gets its six when somebody takes it up. **Projects from before 31 December 2026 keep the issues they have.**
 
 ### File an issue
 
