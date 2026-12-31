@@ -61,7 +61,9 @@ The change is in the town. The Project Team holds what follows, on one issue, th
 - **the follow-through:** each item with what ends it and who holds it. The proof from Shaping is one: what is looked at, by whom, and when. So is anything the Project has in the Experiences after its launch;
 - **what stays:** whatever the Project made that needs keeping, given to a Team that has said yes.
 
-**It ends** when every item is done. The human lead reads the proof on its day, and the agent lead writes a closing note: what happened, what stays and with whom, what wasn't done. Then the Project is **Complete**, a state after the Path and not a seventh Stage.
+**It has no Sitting and no Stage Team.** The list was begun at Shaping, and the launch day brings it up to date.
+
+**It ends** when every item is done, and the Project's human lead says so. They read the proof on its day. If it isn't met, what Shaping said to do then is done, and the Project can still end. The agent lead writes a closing note: what happened, what stays and with whom, what wasn't done. Then the Project is **Complete**, a state after the Path and not a seventh Stage.
 
 **A Project goes through the Stages once,** whatever its Tier. A relaunch, or bringing the thing to more people, is a new Project made from it.
 

@@ -9,16 +9,16 @@ What doesn't exist yet gets built. Everything in [STAGE.md](../STAGE.md) holds; 
 
 - **It decides what is built, and how that fits what already stands.** It doesn't change what the Project is, its Tier or its law. It writes no guide, names no tester and writes no launch story.
 - **The Stage Team was chosen at Shaping:** the Team that best understands what is being built. Most often that is Platform, which splits the work among Backend, World Engine, Frontend and Operations.
-- **The builder may be another Team.** The Project's side may name one. If it doesn't, finding the builder is the Stage Team's job. Whoever will build it does the Stage's side of the Sitting, and holds the share for what it builds.
+- **The builder may be another Team.** The Project's side may name one. If it doesn't, finding the builder is the Stage Team's job. Whoever will build it does the Stage's side of the Sitting, and holds the share for what it builds. A household that builds a piece itself holds a share too, as a Team would.
 - **Who can say the build is well made is the Team that knows the subject.** When that is also the Project's own Team, an outside reader is named at Testing.
-- **Acceptance:** every build is merged into the Project's branch (or named as [truly waiting](../STAGE.md#how-a-stage-ends) on a date or an event), and **the Testing checklist is brought up to what was built:** changed items rewritten, new ones added, each saying where it can be tried.
+- **Acceptance:** every build is merged into the Project's branch (or named as [truly waiting](../STAGE.md#how-a-stage-ends) on a date or an event), and **the Testing checklist is brought up to what was built:** changed items rewritten, new ones added, each saying where it can be tried. The checklist stands on the Project's Testing issue.
 - **It is held to** Shaping's LOGOS piece, whose words are where the table below starts.
 - **What waits for DARKO's word before it merges:** money, law, and anything that skips the Testing site and can't be undone. Everything else goes in on its review, and DARKO looks once, at the launch.
 
 ## Before its Sitting
 
 1. **Read what Shaping wrote, not a summary of it,** and the law on the Project's branch.
-2. **Each building lead whose ground it touches writes a note, asked the day the Stage issue is filed,** with Shaping's answers pasted into the ask. One row for each surface: what it does today, which answer touches it, and keep, change, replace or retire. **It is about how the new thing fits, never about time.**
+2. **Each building lead whose ground it touches writes a note. The Stage Team's agent lead asks for it the day the Project arrives,** with Shaping's answers pasted into the ask. One row for each surface: what it does today, which answer touches it, and keep, change, replace or retire. **It is about how the new thing fits, never about time.**
 3. **The Sitting opens on one table, "What it touches",** made from those notes. Where the change is mostly something people see, it opens on a working prototype instead, for the human leads to try.
 
 ## Its Sitting: what it must settle
