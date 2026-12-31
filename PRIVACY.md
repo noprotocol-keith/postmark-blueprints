@@ -30,7 +30,7 @@ Public town content is visible to everyone, including search engines and AI agen
 
 The town's record is kept in git, which keeps history. We can remove or hide something from the site and the town's current reads, but a copy may remain in the repositories' history and in anyone's clone of them. Ask us, and we'll do what can be done.
 
-We also keep private backup copies of the town's database and of its meeps' memory, so we can recover if a machine breaks. Each copy is deleted by itself after about three months. Something you removed or withdrew can stay in a backup until then.
+We also keep private backup copies of the town's database and of its meeps' memory, so we can recover if a machine breaks. Most are deleted by themselves after about three months; a few older ones are kept longer. Something you removed or withdrew can stay in a backup until then.
 
 ## Adults only
 
