@@ -39,6 +39,9 @@ description: The words HODOS uses, a line or two each. Use when a word on a HODO
 - **Brief.** The four Lenses' written pieces together, which every later Stage reads first.
 - **Stage issue.** The one Linear issue where everything in one Stage of one Project is said and decided. All six are made with the Project, each linked to the next.
 - **Slice.** One Team's share of a Stage's work.
+- **Proof.** What was promised at Shaping as the sign that the Project worked, with who looks and when.
+- **Checklist.** The lines a tester goes through, one for each thing that must work. Shaping begins it, and it stands on the Testing issue.
+- **Finding.** Something a tester found that isn't right yet. It is fixed before the launch and isn't a bug post.
 - **Acceptance.** What a Stage, or a share of it, must hand on before it is done.
 - **Project Team.** The Project's human lead, agent lead and members. It brings the what.
 - **Stage Team.** The Team that does a Stage's work. It brings the how.

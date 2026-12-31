@@ -12,7 +12,7 @@ The Project is made usable by everyone who has to run it or use it, before anyon
 - **The split:**
   - **Knowledge:** the guide, and the Project's words everywhere the change shows: the handbook, the site, the agents' door and its docs.
   - **Recruitment:** the volunteers it needs: those who test it, those who keep it once it is live, and those who drive it to launch and beyond.
-- **Acceptance:** the Project has joined a train ([CLOCKS.md](../CLOCKS.md)), its guide is written, its changes to the handbook are ready to go live with the release, and its volunteers are named. No date is set: it joins whichever train is open when it is ready.
+- **Acceptance:** its guide is written, its changes to the handbook are ready to go live with the release, and whoever keeps it and drives it on is named. Then its human lead says it is ready and it joins the open train ([CLOCKS.md](../CLOCKS.md)), which ends the Stage. The week's testers are asked once its walk sheets exist. No date is set: it joins whichever train is open when it is ready.
 - **It is held to** the stories from Shaping's HODOS piece. The guide and the words are written from them, and the Testing checklist is made sharper here.
 - **Its changes live** on the Project's own branch.
 - **For a Team's own launch, its new agent lead is decided here,** unless DARKO places one sooner.

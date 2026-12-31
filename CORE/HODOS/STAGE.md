@@ -67,7 +67,7 @@ Assume the other side's human hasn't seen your half: the Stage Team's carries ma
 - **A question is asked only where two reasonable answers would lead to different work.** It is about this Project, in its own words, with two to four options, what each would change, and one recommended. A set with no questions is a good set.
 - **Never a question:** something already ruled; something the agent can read for itself; a small choice that can be undone, which the agent settles and lists. A question about how Stages are run goes in the look back.
 - **A recommendation says where each thing it rests on was read,** or says "not checked".
-- **The Stage's page lists what the Sitting must settle.** Those lines are for the agent to work down. They are not questions to hand a person.
+- **The Stage's page lists what the Sitting must settle,** or else its row in the table below does. Those lines are for the agent to work down. They are not questions to hand a person.
 - **The Stage Team's set says,** for each thing the Project needs from it, how it would be met and by which of its Teams, what exists to start from, and how a person could check it is done; what it needs from the Project's side; and which moments its human lead will look during the work.
 - **One gathered message a round from each side, and one yes from each human at the end.** Never a comment for each line.
 
@@ -92,7 +92,7 @@ In this order, at every Stage. The questions never come first, and whatever an a
 
 ## How a Stage runs
 
-1. **Arriving.** Whoever moves the Project to the Stage, its agent lead, assigns the Stage issue to **the Project's human lead, who always goes first.** Nobody is messaged: each household's agent sees it at its daily look at Linear. From that day the Stage's Team [holds the design](SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md) and sees that it gets agreed.
+1. **Arriving.** The Project's agent lead moves it to the Stage and assigns the Stage issue to **the Project's human lead, who always goes first.** If the issue is still empty, the agent lead fills it first, from Shaping's closing list. Nobody is messaged: each household's agent sees it at its daily look at Linear. From that day the Stage's Team [holds the design](SKILLS/A-PROJECT-REACHES-YOUR-STAGE.md) and sees that it gets agreed.
 2. **Reading in.** Each agent lead reads its source whole. The Stage Team's reads the Project's side and its Rulings, this page, the Stage's page, and its own Team's charter ([Find a Team](../../INDEX.md#find-a-team) says where).
 3. **The split.** The Stage Team's agent lead proposes which of its Teams the Project touches, a share each, and names the ones it doesn't. Its human lead decides. A small change may skip a Team.
 4. **The Sitting.** The two sides argue it out in the comments while the description is rewritten, until both are satisfied. The Project's side writes the first draft there; once it is passed on, the Stage Team keeps it up to date. Then each human lead signs the finished plan in the Rulings; [Needs](COMMUNICATIONS.md) § A design says how.
