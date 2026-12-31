@@ -93,6 +93,7 @@ A design is the one need that is a conversation, and its issue is the room. The 
 
 - **Whose turn it is:** the issue is assigned to that household's human. The Project's human lead goes through their side first and passes it on; then the Stage Team's does the same.
 - **When both sides are satisfied,** the description is brought up to what is true, and each human signs it in turn: one line in the Rulings, in their own words, with their seat and the date. **A later change to what was agreed voids the sign-offs,** and they sign again.
+- **A design held early,** before its Project has reached that Stage, stays in Needs a Sitting and unsigned until it has.
 - **When everyone has signed,** the issue leaves Needs a Sitting and the agreed work is handed on.
 - **A side may write its ask on the issue.** It is good practice, never a condition: `DESIGN: The greeting volunteers' Shaping, for its human lead's sign-off.` with `Recommend`, `Or` and `Holds up` beneath it.
 

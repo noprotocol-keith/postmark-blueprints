@@ -14,7 +14,7 @@ Enough to take part. Open a section below when you reach it.
 1. **Two Teams meet at every Stage.** The Project Team knows what the Project is. The Stage Team knows how this Stage's work gets done. Neither is expected to know the other's half.
 2. **Everything happens on one issue in Linear, the Stage issue.** Its description holds the plan as it stands, its comments hold the talk, and its `## Rulings` hold what was decided.
 3. **Whoever the issue is assigned to has the turn.** You pass the turn by assigning it to the next person. A comment never passes it.
-4. **First the design (the Sitting).** The Project's side drafts, and its human goes through it. Then the Stage Team's side does the same. Each human signs once, on the finished plan.
+4. **First the design (the Sitting).** The Project's side drafts, and its human goes through it. Then the Stage Team's side does the same. Each human signs once, on the finished plan. A Sitting may be held early; it is signed only when the Project stands at that Stage.
 5. **Then the work (the Doing).** Each agreed piece is an issue with somebody's name on it, filed the day the plan is agreed.
 6. **It ends when** every question has an answer, every piece is done, and the Stage Team's human lead says so.
 7. **Work that touches Core needs DARKO's ruling first.**
@@ -97,6 +97,8 @@ In this order, at every Stage. The questions never come first, and whatever an a
 4. **The Sitting.** The two sides argue it out in the comments while the description is rewritten, until both are satisfied. The Project's side writes the first draft there; once it is passed on, the Stage Team keeps it up to date. Then each human lead signs the finished plan in the Rulings; [Needs](COMMUNICATIONS.md) § A design says how.
 5. **The Doing.** Each Team does its share and says on it when its acceptance is met.
 6. **Through.** The Stage ends, and the Project moves on.
+
+**A Sitting may be held early,** while the Project is still at an earlier Stage: its topics are talked through and its plan is drafted on the Stage issue. **It is signed, and its Doing begins, only when the Project stands at that Stage.** Before anyone signs, the plan takes in what the Stages between have changed. Preparing Launch counts as begun the day Testing opens ([its page](STAGES/PREPARING-LAUNCH.md)).
 
 A Sitting is short where there is little to decide. **Each Stage Team proposes how its own Stage runs while its launch Project is shaped.** Until it has, its Stage runs as above. It may name other Steps, as long as the plan is agreed before work starts and the acceptance is met before the Project moves on.
 

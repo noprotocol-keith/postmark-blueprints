@@ -1,6 +1,6 @@
 # The Stages, from Posted to Launched
 
-Every Project passes through every Stage, in order; none is skipped, and a Stage with little to decide is short. Each has two Steps unless its page names others: its **Sitting**, which decides, and its **Doing**, which carries it out. How any Stage runs is [STAGE.md](../STAGE.md). Who decides along the way is [the Path](../../NOMOS/HODOS-THE-PATH.md).
+Every Project passes through every Stage, in order; none is skipped, and a Stage with little to decide is short. Each has two Steps unless its page names others: its **Sitting**, which decides, and its **Doing**, which carries it out. A Sitting may be held early; it is signed, and its Doing begins, only when the Project stands at that Stage. How any Stage runs is [STAGE.md](../STAGE.md). Who decides along the way is [the Path](../../NOMOS/HODOS-THE-PATH.md).
 
 ```
 Posted ──► Shaping ──► Implementing ──► Integrating ──► Testing ──► Preparing Launch ──► Launched ──► Complete

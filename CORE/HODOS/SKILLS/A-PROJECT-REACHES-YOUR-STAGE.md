@@ -20,6 +20,8 @@ How a Stage runs, step by step, is [STAGE.md](../STAGE.md).
 | **The Project's side is ready, and the issue is assigned to your human lead** | Drafts how the Stage would get it done, and catches their human up | Goes through it and decides. When both sides are satisfied, each human signs the finished plan in the Rulings |
 | **Both sides have signed** | Files each piece of work the same day, assigned to whoever holds it | |
 
+**If the Sitting was held early,** its draft is already on the issue. Both sides bring it up to what is true now, and sign it then, never before the Project has arrived.
+
 **It is done when** both sides have signed and every piece of the plan has a holder. When several Projects arrive at once, the order is your Team's to say.
 
 ## When to stop and ask
