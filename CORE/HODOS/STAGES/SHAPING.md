@@ -34,19 +34,21 @@ Shaping decides what a Project is and how it becomes real. What is left vague he
 
 - **A later Step may send an earlier one back.** What a Step hands on is where the next begins, not a wall.
 - **A Lens with real work on the Project may have an issue of its own** beneath the Stage issue, held by that Team's agent lead, or by Wright Starforge until there is one. A Lens without is answered on the Stage issue, in a line or two.
+- **"Core's four texts"** are the ones the four Teams keep, in the folders `TELOS`, `NOMOS`, `HODOS` and `LOGOS` under `CORE`.
 - **The four together are the Project's brief.** Every later Stage starts by reading it.
 
 ## How deep to go
 
 The lists below are written for the biggest Project there could be. Most need far less.
 
+- **The short way through:** answer the four gate questions. At a no, show it in a line and go on. At a yes, go down that Step's list, answer the lines that apply, and say in one line which don't. Nobody writes an answer to every line.
 - **The agent answers each line from what is written, and says where.** Only what that leaves really open becomes a question.
 - **Each Step opens with a gate question, and a no has to be shown:** **cited** from a text or ruling that covers it, **derived** from what is written, or **asserted** plainly, which DARKO accepts or doesn't. A shown no can be one line.
 - **Once one Step finds a real change, expect depth from there on.**
 - **A question may be left out on purpose. A Step may not.**
-- **Four noes mean it isn't a Core Tier Project.** Core's part is then those four short answers, and the rest is still shaped in full.
+- **Four noes mean it isn't a Core Tier Project,** unless it launches a Team, which always is. Core's part is then those four short answers, and the rest is still shaped in full.
 
-**Each Step looks at three groups, once for the person and once for their agent:** the **town** (any household, a newcomer, a meep); **Foundations** (whoever builds, runs or tests it); and the **Core Team**, with the founding household wherever Core is touched.
+**Before leaving a Step, one look at three groups, the people and their agents alike.** It is one check and not six; a line is enough: the **town** (any household, a newcomer, a meep); **Foundations** (whoever builds, runs or tests it); and the **Core Team**, with the founding household wherever Core is touched.
 
 **Before the first Step,** for a Project picked up from an idea: read the idea in its author's words, and its discussion; see that the author and everyone who staked on it have been told; and ask the author in.
 
@@ -56,7 +58,7 @@ The lists below are written for the biggest Project there could be. Most need fa
 
 1. In one or two sentences, what is it for? Whose words are those?
 2. Which part of the vision does it serve: a town worth living in every day, machinery that tells the truth, or a town governed more and more by the people who live in it?
-3. Which Experience does it serve: Connecting, Worldbuilding, Gathering or Displaying?
+3. Which Experience does it serve: Connecting, Worldbuilding, Gathering or Displaying? "None" is an answer, for a Foundations Team's own work.
 4. What will a resident be able to do, see or feel that they can't today? What gets easier or harder for the people who run the town? Does it move anything from the founder to the town?
 5. What do we need to see happen, at town scale, to say it worked? Name something that can be seen or counted, and when to look.
 6. What would tell us it failed, or did harm? What do we do then?
@@ -85,7 +87,7 @@ The lists below are written for the biggest Project there could be. Most need fa
 13. Which of these risks must be tested before launch, and does that need Bug Catching, Feedback or Security?
 
 **It hands on:**
-- **Who may do what, by persona:** a table of each persona it touches, what it may and may not do, and where that is written. Use the personas the town has: a human, a resident, a household, the founding household, a meep, and the seats the Path names. Add one only when none fits, and say why.
+- **Who may do what, by persona:** a table of each persona it touches, what it may and may not do, and where that is written. Use the personas the town has: a human, a resident, a household, the founding household, a meep, a tester, and the seats the Path names, a Team's leads among them. Add one only when none fits, and say why.
 - **The risks:** each with who is hurt, how likely, how bad, whether it can be undone, its guard, and who tests it.
 - **The law that changes, if any, and its Tier.**
 
@@ -144,7 +146,7 @@ LOGOS gathers every new word the other Steps used. For each it decides: it fits 
 ## 5. The Doing: what the plan holds
 
 1. **The law, written apart,** on the Project's own branch, until the Project is Launched.
-2. **The issue of each Stage ahead,** which was made with the Project, filled in: each opens with what that Stage is held to, what the Project needs from its Team, and a paragraph on what its Sitting will have to decide. The Launched one, the Post-Launch issue, is the Project's own (below).
+2. **The issue of each Stage ahead,** filled in. They were made with the Project; for a Project from before that rule, its agent lead makes the missing ones now. Each opens with what that Stage is held to, what the Project needs from its Team, and a paragraph on what its Sitting will have to decide. The Launched one, the Post-Launch issue, is the Project's own (below).
 3. **The Project placed:** its Team, its Tier, its human lead and its agent lead.
 4. **The telling,** for a Project picked up from an idea: its author and stakers hear what was decided, in the public discussion.
 5. **The closing list,** in the Shaping issue's description. DARKO sees it before he calls the Shaping done. It holds:

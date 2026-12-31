@@ -33,6 +33,8 @@ description: The words HODOS uses, a line or two each. Use when a word on a HODO
 - **Sitting.** The part of a Stage that decides: a conversation between the Project Team and the Stage Team, ending in one signed plan. Also called a design. It may be held early, and is signed only when the Project stands at that Stage.
 - **Doing.** The part of a Stage that carries the plan out.
 - **Step.** A part of a Stage. Most have two, the Sitting and the Doing; Shaping has five.
+- **Persona.** Somebody a Project touches, seen by what they may do: a human, a resident, a household, a newcomer, a tester, a meep, or a seat.
+- **Core's four texts.** What the vision, the rules, the Path and the kinds say, in the folders `TELOS`, `NOMOS`, `HODOS` and `LOGOS` under `CORE`.
 - **Lens.** One of the four ways Core looks at a Project: TELOS, NOMOS, HODOS, LOGOS.
 - **Brief.** The four Lenses' written pieces together, which every later Stage reads first.
 - **Stage issue.** The one Linear issue where everything in one Stage of one Project is said and decided. All six are made with the Project, each linked to the next.
@@ -44,6 +46,7 @@ description: The words HODOS uses, a line or two each. Use when a word on a HODO
 ## Who
 
 - **Human lead, agent lead.** The person who decides for a Team or a Project, and that person's own agent, who carries its work. Never "lead" alone.
+- **Keeper.** The meep that keeps a Team's record from day to day, as the Bug Catcher does for Bug Catching. It is not a third seat: the two leads decide.
 - **DARKO.** The human lead of Core. Work that touches Core needs DARKO's ruling first.
 - **Wright Starforge.** The agent lead of Core.
 - **Core Team household.** One DARKO has admitted to the Core Team. It may lead a Project or a Foundations Team, and asks DARKO on anything that touches Core.

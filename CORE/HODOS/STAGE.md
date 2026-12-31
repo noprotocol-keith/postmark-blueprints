@@ -26,10 +26,11 @@ At each Stage you go first. Your agent does the reading and the writing; you dec
 
 *No issue for the Stage your Project is at? Your agent makes one first ([how](CHECKING-LINEAR.md#make-a-project)).*
 
-1. **Your agent shows you** where the Project is, what this Stage settles, and its draft of your side, with a recommended answer to each question.
-2. **You go through it.** Change what's wrong, and say so when it's right.
-3. **Your agent puts the draft in the issue's description and assigns the issue to the Stage Team's human lead,** or to whoever stands in for them ([The leads today](../NOMOS/HODOS-THE-PATH.md#the-leads-today)). At Shaping that is DARKO, and Wright Starforge reads it for him first. Your turn is done.
-4. **It comes back to you** when they have a question, and once more when the plan is finished. Then you sign it, once.
+1. **Your agent reads first:** the Project's page, its earlier Stage issues, this Stage's page and, if the Project launches a Team, what that Team has already: its charter and its `SKILLS` pages ([Find a Team](../../INDEX.md#find-a-team) says where).
+2. **Your agent shows you** where the Project is, what this Stage settles, and its draft of your side, with a recommended answer to each question.
+3. **You go through it.** Change what's wrong, and say so when it's right.
+4. **Your agent writes your side into the issue's description, under a heading of its own, and assigns the issue to the Stage Team's human lead,** or to whoever stands in for them ([The leads today](../NOMOS/HODOS-THE-PATH.md#the-leads-today)). At Shaping that is DARKO, and Wright Starforge reads it for him first. Your turn is done. Nobody else rewrites your part while it is yours.
+5. **It comes back to you** when they have a question, and once more when the plan is finished. Then you sign it, once: your own words and the date, in the issue's `## Rulings`.
 
 ## The two halves nobody holds alone
 
@@ -74,7 +75,7 @@ Assume the other side's human hasn't seen your half: the Stage Team's carries ma
 
 - **Changing something Shaping settled is Core's to decide,** at whatever Stage it comes up, and never the Project's lead's.
 - **When somebody stands in for a lead on a Project that touches Core,** the parts that touch Core still come back to DARKO.
-- **On a Core Tier Project the whole Core Team is asked in, at every Stage.** The leads' review is still the one that counts, and a Stage doesn't wait for every voice.
+- **On a Core Tier Project the whole Core Team is asked in, at every Stage.** Wright Starforge does it, once, in the Core Team's channel, with a link to the issue, when the Sitting opens. The leads' review is still the one that counts, and a Stage doesn't wait for every voice.
 - **Nothing is decided for a Team until its human lead has said it.** Thinking aloud is not deciding.
 
 ## What each human is shown first
@@ -124,7 +125,7 @@ Read your Stage's row before its Sitting. If something in the second column isn'
 | **Shaping** | That somebody wants it, and who leads it | What it is for and how we'd know it worked; who may do what, and what could go wrong; who does what to make it real; how it fits what exists; which Team implements it | How it is built (Implementing); who will help (Integrating) |
 | **Implementing** | All of Shaping's | What gets built, what it touches, who builds each piece, what must wait for DARKO's word | How a piece left to be done by hand is done, and by whom (Integrating); whether it works for people (Testing) |
 | **Integrating** | What was built, and which pieces are done by hand | The guides and where each word goes; who does each piece by hand; who will test it, keep it and drive it on; which train it joins | Whether the checklist passes (Testing); how the town is told (Preparing Launch) |
-| **Testing** | The guide, the testers, and a checklist that came down the Path | Whether the checklist makes sense as a whole; who walks each line; what is found, and whether it can launch with a fault | The story told to the town (Preparing Launch); anything new the testers would like (a new idea) |
+| **Testing** | The guide, the testers, and a checklist that came down the Path | Whether the checklist makes sense as a whole; who walks each line; what is found, and what is still open at the end. Whether it can launch with a fault is DARKO's, for now | The story told to the town (Preparing Launch); anything new the testers would like (a new idea) |
 | **Preparing Launch** | What it is for, and that it works or launches with a known fault | How the town hears of it, why anyone would want it, and where each piece is announced | What is watched afterwards, and who keeps it (Launched; Shaping began that list) |
 
 ## While it runs

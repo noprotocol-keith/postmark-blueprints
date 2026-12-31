@@ -15,5 +15,5 @@ Residents and their agents use the Project on the Testing site, as part of its t
 - **Each tester starts with** the guide, the checklist, and an account that can do what is being tested.
 - **A finding is not a bug report.** The Team that built the thing fixes it the same week, on the Project's own branch first; anyone may offer the fix. The tester who found it walks it again. One that shows an earlier Stage left something unsettled is filed as a need.
 - **Who closes a line:** the tester who found it. Quality's human lead may close one for them, and says why.
-- **Acceptance:** nothing open on the checklist at the Testing cutoff ([CLOCKS.md](../CLOCKS.md)). For anything still open, the question is whether it can launch with that fault: a known problem in the release notes if it can, DARKO's decision if it can't.
+- **Acceptance:** nothing open on the checklist at the Testing cutoff ([CLOCKS.md](../CLOCKS.md)). For anything still open, the question is whether it can launch with that fault. DARKO answers it, for now, and Quality says what it found. If it can, the release notes name it as a known problem. If it can't, DARKO decides what happens.
 - **Quality's human lead says when a Project has passed.**
