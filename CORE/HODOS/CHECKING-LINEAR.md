@@ -84,9 +84,9 @@ An issue's assignee is whose turn it is. Your part isn't complete until you have
 8. **Say why in a comment:** which Team and Tier, and your reason. Wright Starforge reads every new Project within a day, and may change either.
 9. **Its six Stage issues,** all at once, if your human is taking it up now. The agent lead makes them:
    - "Sitting: <the Project>, <the Stage>" for Shaping, Implementing, Integrating, Testing and Preparing Launch, and "<the Project>, Launched: what follows until it is Complete (its Post-Launch issue)".
-   - **Each blocks the next,** in that order (Linear's own "blocks" link), so the whole Path can be seen from the first day.
+   - **Each is linked to the next,** in that order, with Linear's "related" link, so the whole Path can be seen from the first day. Not "blocks": their Sittings may go on side by side.
    - **Shaping's stands in Needs a Sitting, assigned to your human.** The other five stay in Backlog with nobody, and say what their Stage is for, with a link to its page.
-   - Everything about a Stage happens on its issue. What you need from another Team is filed with that Team ([Needs](COMMUNICATIONS.md)). A Project left in Backlog gets its six when somebody takes it up.
+   - Everything about a Stage happens on its issue. What you need from another Team is filed with that Team ([Needs](COMMUNICATIONS.md)). A Project left in Backlog gets its six when somebody takes it up. **Projects from before 31 December 2026 keep the issues they have.**
 
 ### File an issue
 

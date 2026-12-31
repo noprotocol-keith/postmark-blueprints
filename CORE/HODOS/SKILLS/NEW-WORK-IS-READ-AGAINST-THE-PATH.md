@@ -19,7 +19,7 @@ Its own page is read whole, and its first issue, before anything is said about i
 | **Is its Team right?** The closest Team that covers everything it changes | Change it, and say why in a comment on the Project |
 | **Is its Tier right?** The most upstream Team its work touches | The same. The label and the circle must agree |
 | **If it is marked Foundations, does it really touch nothing of Core's?** This one gets the closest read: a Foundations Project does its work and then says so, so a mistake here is found late | Mark it Core, and tell its lead what that adds: Core is asked first |
-| **If somebody has taken it up, has it its six Stage issues, each blocking the next?** ([Make a Project](../CHECKING-LINEAR.md#make-a-project)) | Make the missing ones, and link them |
+| **If somebody has taken it up, has it its six Stage issues, each linked to the next?** ([Make a Project](../CHECKING-LINEAR.md#make-a-project)) | Make the missing ones, and link them. Projects from before 31 December 2026 keep the issues they have |
 | **Has it a human who leads it?** | It waits in Backlog, as an idea nobody has picked up |
 | **Is it free of anyone's private details?** | Take them out at once, and tell its maker |
 

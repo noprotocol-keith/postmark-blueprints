@@ -98,7 +98,7 @@ In this order, at every Stage. The questions never come first, and whatever an a
 5. **The Doing.** Each Team does its share and says on it when its acceptance is met.
 6. **Through.** The Stage ends, and the Project moves on.
 
-**A Sitting may be held early,** while the Project is still at an earlier Stage: its topics are talked through and its plan is drafted on the Stage issue. **It is signed, and its Doing begins, only when the Project stands at that Stage.** Before anyone signs, the plan takes in what the Stages between have changed. Preparing Launch counts as begun the day Testing opens ([its page](STAGES/PREPARING-LAUNCH.md)).
+**A Sitting may be held early,** while the Project is still at an earlier Stage: its topics are talked through and its plan is drafted on the Stage issue. Several may go on side by side. **The signing goes in the Stages' order: a plan is signed, and its Doing begins, only when the Project stands at that Stage.** Before anyone signs, the plan takes in what the Stages between have changed. Preparing Launch counts as begun the day Testing opens ([its page](STAGES/PREPARING-LAUNCH.md)).
 
 A Sitting is short where there is little to decide. **Each Stage Team proposes how its own Stage runs while its launch Project is shaped.** Until it has, its Stage runs as above. It may name other Steps, as long as the plan is agreed before work starts and the acceptance is met before the Project moves on.
 
