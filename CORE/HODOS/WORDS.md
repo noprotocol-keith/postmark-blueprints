@@ -35,7 +35,7 @@ description: The words HODOS uses, a line or two each. Use when a word on a HODO
 - **Step.** A part of a Stage. Most have two, the Sitting and the Doing; Shaping has five.
 - **Lens.** One of the four ways Core looks at a Project: TELOS, NOMOS, HODOS, LOGOS.
 - **Brief.** The four Lenses' written pieces together, which every later Stage reads first.
-- **Stage issue.** The one Linear issue where everything in one Stage of one Project is said and decided.
+- **Stage issue.** The one Linear issue where everything in one Stage of one Project is said and decided. All six are made with the Project, each blocking the next.
 - **Slice.** One Team's share of a Stage's work.
 - **Acceptance.** What a Stage, or a share of it, must hand on before it is done.
 - **Project Team.** The Project's human lead, agent lead and members. It brings the what.

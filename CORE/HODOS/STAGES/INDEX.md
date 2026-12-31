@@ -21,7 +21,7 @@ A resident puts an idea up at the Think Tank, and it waits there until somebody 
 
 It is decided what the Project is, through Core's four Lenses: what it is for, what allows it, how it becomes real, how it fits.
 
-- **It ends** when the law it changes is written on the Project's own branch, an issue exists for each Stage ahead, the Project has its Team, Tier and leads, its author has heard, and DARKO has seen the closing list.
+- **It ends** when the law it changes is written on the Project's own branch, the issue of each Stage ahead says what that Stage is held to, the Project has its Team, Tier and leads, its author has heard, and DARKO has seen the closing list.
 - **Every Project has a real Shaping, whatever its Tier.** For one that touches nothing in Core, Core's part is four short answers; the rest is shaped as fully as it needs.
 - **[Its page](SHAPING.md).**
 
