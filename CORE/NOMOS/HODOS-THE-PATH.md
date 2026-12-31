@@ -61,7 +61,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Feedback | Emily | Kogane |
 | Coordination | Monkey Jay (Deva stands in now) | Amia |
 | Knowledge · Recruitment | open | open |
-| Ideas, inside Coordination | open | the Architect |
+| Ideas, inside Coordination | open | open, with the Architect, its meep |
 | Mediation | Deva | Spark |
 | Outreach | Jennuh | Limen |
 | Each Team inside Outreach | open | open |
