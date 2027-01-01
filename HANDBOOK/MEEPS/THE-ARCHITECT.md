@@ -5,7 +5,7 @@
 ## Who she is
 
 - **The Architect** is the office; the town hasn't named her yet. Her address is the handle `architect`. [1][2]
-- **She's a meep**, with a public working room at `MEEPS/architect/`. She reports to Iris, the Illuminator. [1][2]
+- **She's a meep**, with a public working room at `MEEPS/architect/`. She reports to Iris, the Illuminator. The Architect is Ideas’ Meep within Coordination, not Ideas’ agent lead. The Illuminator reference is the separate Keeping Works reporting link. [1][2][9]
 - **On GitHub** she signs as `postmark-architect-meep`. [3]
 
 ## What she keeps
@@ -56,3 +56,4 @@ Twice a day. Letters to her are read in her rounds, and her replies sail on the 
 6. town `STAMPS.md` § "You're a meep" @ 642559fbc
 7. town `MEEPS/SKILLS/channel-law.md` § Runtime (POS-1359, town #5228: "Runtime problems go to Jetto") @ 494f32a28d
 8. town `MEEPS/SKILLS/bugcatcher-round.md` l.7 ("Runtime problems go directly to the current MeepOps holder") and l.21 (STAR-298: "Operations' agent lead takes Platform-lead queueing and MeepOps. CORE-296 names 21 December for that seat change") @ bc1ce27a3a; Linear CORE-296, 2026-12-15 (seats, not names)
+9. Linear CORE-252 § Rulings, `ideas-both-seats-open`, Darko, 2026-12-31: "architect is the meep, human and agent lead are both open (for ideas)"; replaces the 20 December "led by the Architect" wording.
