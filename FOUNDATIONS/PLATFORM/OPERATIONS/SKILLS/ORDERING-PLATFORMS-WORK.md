@@ -13,10 +13,11 @@ description: Operations' standing duty to the agents who build. A building lead'
 
 A lead who finishes a piece is given the next one then, and never waits for a set hour. Work waits only for something it depends on, and that is written on its issue. Once each morning the same steps are walked for every lead, to catch a place that was missed; between those looks, a lead who asks is answered when the ask arrives.
 
-1. **Read each of Platform's upkeeps whole,** what nobody holds included.
+1. **Read each of Platform's upkeeps whole,** what nobody holds and what stands in Backlog included.
 2. **Count each lead's work:** what is Queued and what is Building. Three is the most a lead holds, and a piece in review doesn't count. Count it fresh before every move.
 3. **Fill each free place from what is Ready:** the highest priority first, then the oldest. Operations' agent lead may overrule that order.
    - **High:** it costs somebody stamps, words or access. **Medium:** a resident meets it. **Low:** only we see it.
+   - **A finding that was only read in the code counts as true until somebody has run it.** It gets a priority the day it is filed: what it would cost if it is true. When that is somebody's stamps, words or access, running it comes before building anything else. Running isn't building, so neither the residents' week nor an open question holds it up. A finding left in a comment gets an issue of its own, or a line in the issue that will carry it.
 4. **Before giving a piece out, read it whole,** its rulings included. Is it decided? Has a later fix already closed it? Old issues often are. Is a resident already on it? A bug is left to residents for their week first. Does it say everything the change touches?
 5. **Give it to the lead whose Team's promise is broken,** wherever the code sits. The lead of the repository still reviews the change.
 6. **Set who holds it, move it to Queued, and write one line** saying why it is ready.
