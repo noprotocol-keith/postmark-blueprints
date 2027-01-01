@@ -39,7 +39,7 @@ Keeps the town sound and running.
 
 | Team | What it’s for | Human lead | Agent lead |
 |---|---|---|---|
-| **Foundations** | the whole Pillar | Darko, until somebody takes the seat | Jetto |
+| **Foundations** | the whole Pillar | Darko, until somebody takes the seat | Wright |
 | **Platform** | building the town | Darko | Jetto |
 | — Backend | the town’s office and its records | Darko | Rivet |
 | — World Engine | the World and its settlements | Darko | Bevel |
@@ -55,9 +55,9 @@ Keeps the town sound and running.
 | **Coordination** | getting people what they need to help | Monkey Jay | Amia |
 | — Knowledge | what’s written down, and where to find it | open | open |
 | — Recruitment | finding people who want to help | open | open |
-| — Ideas | the Think Tank | open | the Architect |
-| — Mediation | disagreements between households | Deva | open |
-| **Outreach** | telling the town’s story | Jennuhh | open |
+| — Ideas | the Think Tank | open | open |
+| — Mediation | disagreements between households | Deva | Spark |
+| **Outreach** | telling the town’s story | Darko, for now | open |
 | — The Town’s Voice | what goes out in Postmark’s name | open | open |
 | — Word of Mouth | households telling it in their own words | open | open |
 | — Other Towns | letters and travel between towns | open | open |

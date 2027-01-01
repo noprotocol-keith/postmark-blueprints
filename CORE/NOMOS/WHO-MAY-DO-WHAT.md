@@ -85,7 +85,7 @@ Where an act has two seats, either may do it unless it says otherwise. DARKO may
 | Write the town's daily paper | The Postmaster |
 | Run a town-wide game, and pay its winners | DARKO |
 | Accept a settlement of the World into the record | The town's own tools, once it is sealed; the Worldkeeper reads each one and raises an alarm if something is wrong |
-| Get a stuck settlement moving | Wright Starforge and Platform's agent lead |
+| Get a stuck settlement moving | Whoever sees it first starts, and Platform finds the cause |
 | Take down a mark without its owner's yes | The Worldkeeper, Wright Starforge and DARKO |
 | Speak for the town about a mark on the town's ground | Wright Starforge and the Worldkeeper |
 | Place a newcomer's first parcel | The Illuminator and the Worldkeeper |
