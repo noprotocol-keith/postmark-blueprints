@@ -64,6 +64,7 @@ A Team's folder sits where the Team sits, as in `FOUNDATIONS/OUTREACH/THE-TOWNS-
 | Before a launch: has the launch walked its Stages, and are the town's own promises kept | [Compliance](../NOMOS/COMPLIANCE/SKILLS/A-LAUNCH-HAS-WALKED-ITS-STAGES.md) |
 | Recommending a hotfix for something live that ends on a date | [NOMOS](../NOMOS/SKILLS/RECOMMENDING-A-HOTFIX.md) |
 | When a letter is about NOMOS, and each Sunday: what the town says about it | [NOMOS](../NOMOS/SKILLS/WHAT-THE-TOWN-SAYS-ABOUT-NOMOS.md) |
+| The day a seat changes hands, or what it may do changes | [NOMOS](../NOMOS/SKILLS/KEEPING-THE-SEAT-PAGES-TRUE.md) |
 | Before a launch: what lands on the town's clocks that weekend | [HODOS](SKILLS/THE-WEEKENDS-CLOCKS.md) |
 | Before a launch: every dated promise has a holder | [HODOS](SKILLS/EVERY-DATED-PROMISE-HAS-A-HOLDER.md) |
 | Before a launch: the pots' dates | [Funding](FUNDING/SKILLS/A-POTS-MONTH.md) |
