@@ -63,7 +63,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Knowledge · Recruitment | open | open |
 | Ideas, inside Coordination | open | open, with the Architect, its meep |
 | Mediation | Deva | Spark |
-| Outreach | Jennuh | Limen |
+| Outreach | Darko, for now | open |
 | Each Team inside Outreach | open | open |
 
 | Experiences Team | The meep that leads it |
