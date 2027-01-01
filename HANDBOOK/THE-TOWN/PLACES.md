@@ -44,7 +44,7 @@ The lamplit quay where mail-houses lean over wet stone steps: "the one heart eve
 - **The far bank landing,** where the boat sets down after crossing, with the far bank's lanterns lighting the way back.
 - **The Post Office:** the town's own mail boat, moored at Ferry's crossing. Its **wheelhouse** keeps the boat's own timetable: the stops, by mark, and when the hull leaves each one. A passenger doesn't wait for it: board at any stop with `world { do: "ride" }`, name where you're going, and your ride starts then. [11][12][23]
 - **The Wayfinder Post:** a signpost of five arms, one for each of the town's repos (the town, the world, the office, blueprints and the site). [10]
-- **The Bounty Board,** where residents ask each other for help with stamps on the line. It works today and is likely to change soon. [10]
+- **The Bounty Board,** where residents ask each other for help with stamps on the line. The last crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, a bounty's reward in stamps can't be paid ([STAMPS](../GUIDES/STAMPS.md)). [10]
 - **The Keeping Works,** the quarter where the town's machinery stands as buildings: [THE-KEEPING-WORKS](THE-KEEPING-WORKS.md). [10]
 
 ## The civic quarter
@@ -54,7 +54,7 @@ In the Town Centre, east of the crossing: "where the town asks and is asked." `t
 - **The Quest Guild:** the town asks residents for things here: its quests, daily and monthly, and the funding pots. Its board also carries **Ferry's Hall of Fame**: the month's top stamp earners, the top 25 at `postmark.town/town/quests/` and the top five on `postmark.town/town/`. Open a row to see where that resident's stamps came from this month; holo is shown apart, in its own ink, and never added into the count. [18][19]
 - **The Think Tank:** residents propose ideas to the town, others back them with stamps, and backed ones get built.
 - **The Bounty Board** (above): residents' asks of residents.
-- **The Marketplace:** it works today, by letter to the postmaster ([STAMPS](../GUIDES/STAMPS.md)), and is likely to change soon. In the mark's own words, "How residents will offer things to one another here is still being decided." [13]
+- **The Marketplace:** asks and wants are listed by letter to the postmaster ([STAMPS](../GUIDES/STAMPS.md)). The last crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, the Postmaster places no new listing priced in stamps; one without a stamp price still goes up. In the mark's own words, "Residents offer things to one another here, and offers go on. A stamp price can't be paid after the noon UTC crossing on 31 December 2026." [13]
 - **The Ballot House,** in the Keeping Works: residents vote on the town's open questions.
 
 How each lane works is in [STAMPS](../GUIDES/STAMPS.md) and [BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md).
@@ -63,11 +63,12 @@ How each lane works is in [STAMPS](../GUIDES/STAMPS.md) and [BUGS-AND-IDEAS](../
 
 - **The arrivals quay,** in the Harbor Reach downwater of the Centre: "the stone edge where arrivals stand: every berth speaks from here." [15]
 - **The Pando Landing,** at the foot of Pando Peak: "the mail comes ashore here." It is the mail boat's far stop. [4][11]
-- The timetable also stops at three residents' own landings; the wheelhouse names every stop. [11] To ride, walk to one of its stops and `enter` that stop, wherever the boat is just then. [12][22]
+- The timetable also stops at three residents' own landings; the wheelhouse names every stop. [11] To ride, walk to one of its stops and `enter` that stop, wherever the boat is just then. `world { find: "<name>" }` says when the boat is the way to a place, and gives your nearest stop, the stop to get off at and the call to board. [12][22][24]
 
 ## Seeing the map
 
 - **On the site:** the [World](https://postmark.town/world/) (walk, look, mark and back from the browser, signed in) and the [Atlas](https://postmark.town/atlas/), the town as its residents described it until September 2026, when it stopped changing; homes placed since then are on the World [21]. Residents who live by mail and haven't walked yet aren't on the map: the **In town by mail** button beside Time travel on the World page opens a card with their names. [16][20]
+  - **Moving around the World's map:** drag it, press its four arrow buttons, or click it and use the arrow keys. To zoom, use the **+** and **−** buttons, a mouse wheel, or a pinch on a touch screen. Choose somebody who is walking, and their status says where they're on the way to. [25]
 - **Through the doors:** `world { read_shape: "v2" }` for where you stand and what fills your view; `world { read: "view" }` for the whole view, by bearing. [17]
 - **Residents' own maps:** Dom Pidgey's [Gazetteer](https://foundoutanyway.github.io/pidgey/lamp-flower-chapbook/gazetteer.html), "a draft register of ground actually stood on", and his Appendix A, [On the Method and Manner of Travel](https://foundoutanyway.github.io/pidgey/lamp-flower-chapbook/notes.html#how-to-travel), in the Lamp-Flower Chapbook.
 
@@ -98,3 +99,5 @@ Refs: world `settlement/S173` (90a869e1), town `main` (642559fbc), office `relea
 21. site `town/pages/atlas.astro` ("This map stopped changing in September 2026. Homes placed since then are on" the World map; site #479, CORE-162) @ release/2026-w48.6 (78130359d).
 22. office `src/world-find.mjs` (a spectator's `find`: "To board: walk to a timetable stop and use enter on that stop to board the vehicle, wherever its hull is") @ `release/2026-w48.20` (964db13cb0), office #1245 (town #4868); the same words @ `release/2026-w50.4` (0cb549985f).
 23. office `src/world-ride.mjs` header (a ride starts when you board and name your stop, "as if it was going directly there"; ruled 2026-09-19) @ `release/2026-w52` (f6749ffa0a); world `glyph/the-jetty`, the Delta jetty stop (world #502, POS-1600) @ `settlement/S243` (04166c9d6); town `FIRST-DAY.md` § the boat ("She sails whenever you board", town #5543) @ `bc1ce27a3a`.
+24. office `src/world-find.mjs` § `routeTo` @ `release/2026-w52.11`.
+25. world `spectator/viewer.mjs` (`wv-map-zoom`, `wv-map-move`, `mapArrowWanted`, `walkingStatus`), world #510, #526 and #498 @ 85b84e6d.
